@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:24:12.438149+00:00",
+    "generated_at": "2027-01-01T20:21:59.466069+00:00",
     "player_count": 26,
     "detected_crashes": 700
   },
@@ -268,13 +268,13 @@
           "id": "minecraft:grass_block",
           "name": "Grass Block",
           "count": 8191,
-          "icon": "assets/icons/block_minecraft_grass_block.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_shovel",
           "name": "Diamond Shovel",
           "count": 16430,
-          "icon": "assets/icons/item_minecraft_diamond_shovel.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -312,7 +312,7 @@
           "id": "minecraft:zombie",
           "name": "Zombie",
           "count": 43,
-          "icon": "assets/icons/entity_minecraft_zombie.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -691,13 +691,13 @@
           "id": "minecraft:grass_block",
           "name": "Grass Block",
           "count": 779,
-          "icon": "assets/icons/block_minecraft_grass_block.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_axe",
           "name": "Diamond Axe",
           "count": 2544,
-          "icon": "assets/icons/item_minecraft_diamond_axe.png"
+          "icon": null
         },
         "tools_broken": 15
       },
@@ -735,7 +735,7 @@
           "id": "minecraft:chicken",
           "name": "Chicken",
           "count": 55,
-          "icon": "assets/icons/entity_minecraft_chicken.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -858,13 +858,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 6630,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 10711,
-          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -896,7 +896,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 218,
-          "icon": "assets/icons/entity_minecraft_silverfish.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -978,13 +978,13 @@
           "id": "minecraft:short_grass",
           "name": "Short Grass",
           "count": 7,
-          "icon": "assets/icons/block_minecraft_short_grass.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_axe",
           "name": "Diamond Axe",
           "count": 1,
-          "icon": "assets/icons/item_minecraft_diamond_axe.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -1141,18 +1141,13 @@
       "time": {
         "playtime_seconds": 399626,
         "playtime_formatted": "111:00",
-        "days_active": 4,
-        "session_count": 17,
-        "avg_session_minutes": 391.8,
-        "best_streak_days": 3,
-        "time_of_day_vibe": "Evening Crew",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
         "crashes_survived": 0,
-        "calendar": {
-          "2026-01-23": 11798,
-          "2026-01-24": 8747,
-          "2026-01-25": 25702,
-          "2026-02-02": 6673
-        }
+        "calendar": {}
       },
       "crafting_and_blocks": {
         "total_mined": 27383,
@@ -1161,13 +1156,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 4076,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "create:wrench",
           "name": "Wrench",
           "count": 30321,
-          "icon": "assets/icons/item_create_wrench.png"
+          "icon": null
         },
         "tools_broken": 69
       },
@@ -1191,49 +1186,27 @@
         }
       },
       "combat_and_deaths": {
-        "total_deaths": 2,
-        "top_death_cause": "fall",
-        "top_killer_entity": "Pillager",
-        "sample_death_messages": [
-          "Randomness_png hit the ground too hard",
-          "Randomness_png was shot by Pillager"
-        ],
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
         "most_killed_mob": {
           "id": "minecraft:tropical_fish",
           "name": "Tropical Fish",
           "count": 266,
-          "icon": "assets/icons/entity_minecraft_tropical_fish.png"
+          "icon": null
         }
       },
       "advancements": {
-        "count": 9,
-        "first": {
-          "title": "Shutterbug",
-          "timestamp": "2026-01-23T18:52:38.854000+00:00"
-        },
-        "rarest": {
-          "title": "Shutterbug",
-          "holders_on_server": 2
-        }
+        "count": 0,
+        "first": null,
+        "rarest": null
       },
       "social_and_commands": {
-        "chat_messages": 35,
-        "top_whisper_target": {
-          "username": "OmegaSleepy",
-          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
-          "count": 4
-        },
-        "top_co_online_player": {
-          "username": "OmegaSleepy",
-          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
-          "overlap_minutes": 647
-        },
-        "top_commands": [
-          {
-            "command": "msg",
-            "count": 4
-          }
-        ],
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
         "waypoints_created": 0,
         "favorite_waypoint_dimension": null,
         "farthest_waypoint": null,
@@ -1473,13 +1446,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 14454,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 44435,
-          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 10
       },
@@ -1517,7 +1490,7 @@
           "id": "minecraft:slime",
           "name": "Slime",
           "count": 310,
-          "icon": "assets/icons/entity_minecraft_slime.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -1600,15 +1573,15 @@
         "total_placed": 3425,
         "most_mined_block": {
           "id": "minecraft:wheat",
-          "name": "Wheat Crops",
+          "name": "Wheat",
           "count": 1231,
-          "icon": "assets/icons/block_minecraft_wheat.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 1531,
-          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 4
       },
@@ -1646,7 +1619,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 1671,
-          "icon": "assets/icons/entity_minecraft_silverfish.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -1866,13 +1839,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 5069,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 12663,
-          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -1910,7 +1883,7 @@
           "id": "minecraft:enderman",
           "name": "Enderman",
           "count": 602,
-          "icon": "assets/icons/entity_minecraft_enderman.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -1994,13 +1967,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 3913,
-          "icon": "assets/icons/block_minecraft_netherrack.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 5742,
-          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 1
       },
@@ -2032,7 +2005,7 @@
           "id": "minecraft:creeper",
           "name": "Creeper",
           "count": 46,
-          "icon": "assets/icons/entity_minecraft_creeper.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -2359,13 +2332,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 17772,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 59832,
-          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -2403,7 +2376,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 195,
-          "icon": "assets/icons/entity_minecraft_silverfish.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -2502,13 +2475,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 1070,
-          "icon": "assets/icons/block_minecraft_netherrack.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 2944,
-          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 0
       },
@@ -2540,7 +2513,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 885,
-          "icon": "assets/icons/entity_minecraft_silverfish.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -2801,13 +2774,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 36814,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 230084,
-          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 2
       },
@@ -2845,7 +2818,7 @@
           "id": "minecraft:blaze",
           "name": "Blaze",
           "count": 892,
-          "icon": "assets/icons/entity_minecraft_blaze.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -2969,13 +2942,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 7663,
-          "icon": "assets/icons/block_minecraft_netherrack.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 10046,
-          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 1
       },
@@ -3011,7 +2984,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 682,
-          "icon": "assets/icons/entity_minecraft_silverfish.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -3110,13 +3083,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 1030,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:iron_pickaxe",
           "name": "Iron Pickaxe",
           "count": 2613,
-          "icon": "assets/icons/item_minecraft_iron_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 18
       },
@@ -3154,7 +3127,7 @@
           "id": "minecraft:zombie",
           "name": "Zombie",
           "count": 18,
-          "icon": "assets/icons/entity_minecraft_zombie.png"
+          "icon": null
         }
       },
       "advancements": {
@@ -3215,13 +3188,17 @@
       "time": {
         "playtime_seconds": 234044,
         "playtime_formatted": "65:00",
-        "days_active": 19,
-        "session_count": 63,
-        "avg_session_minutes": 61.9,
+        "days_active": 23,
+        "session_count": 80,
+        "avg_session_minutes": 48.8,
         "best_streak_days": 3,
         "time_of_day_vibe": "Afternoon Regular",
         "crashes_survived": 0,
         "calendar": {
+          "2026-01-23": 11798,
+          "2026-01-24": 8747,
+          "2026-01-25": 25702,
+          "2026-02-02": 6673,
           "2026-08-23": 6123,
           "2026-08-24": 50,
           "2026-09-11": 29834,
@@ -3250,13 +3227,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 7103,
-          "icon": "assets/icons/block_minecraft_stone.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 7901,
-          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+          "icon": null
         },
         "tools_broken": 11
       },
@@ -3280,43 +3257,52 @@
         }
       },
       "combat_and_deaths": {
-        "total_deaths": 32,
+        "total_deaths": 34,
         "top_death_cause": "fall",
         "top_killer_entity": "Skeleton",
         "sample_death_messages": [
           "AbsoluteTrainiac hit the ground too hard",
           "AbsoluteTrainiac hit the ground too hard",
-          "AbsoluteTrainiac experienced kinetic energy",
           "AbsoluteTrainiac hit the ground too hard",
-          "AbsoluteTrainiac drowned"
+          "AbsoluteTrainiac experienced kinetic energy",
+          "AbsoluteTrainiac hit the ground too hard"
         ],
         "most_killed_mob": {
           "id": "minecraft:salmon",
           "name": "Salmon",
           "count": 66,
-          "icon": "assets/icons/entity_minecraft_salmon.png"
+          "icon": null
         }
       },
       "advancements": {
-        "count": 24,
+        "count": 33,
         "first": {
-          "title": "Fruits of the Field",
-          "timestamp": "2026-08-23T16:46:45.210000+00:00"
+          "title": "Shutterbug",
+          "timestamp": "2026-01-23T18:52:38.854000+00:00"
         },
         "rarest": {
-          "title": "Light as a Rabbit",
+          "title": "Shutterbug",
           "holders_on_server": 2
         }
       },
       "social_and_commands": {
-        "chat_messages": 418,
-        "top_whisper_target": null,
+        "chat_messages": 453,
+        "top_whisper_target": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "count": 4
+        },
         "top_co_online_player": {
           "username": "OmegaSleepy",
           "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
-          "overlap_minutes": 2179
+          "overlap_minutes": 2826
         },
-        "top_commands": [],
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 4
+          }
+        ],
         "waypoints_created": 2,
         "favorite_waypoint_dimension": "Overworld",
         "farthest_waypoint": {
@@ -3359,7 +3345,7 @@
           "id": "minecraft:torch",
           "name": "Torch",
           "count": 1,
-          "icon": "assets/icons/block_minecraft_torch.png"
+          "icon": null
         },
         "most_used_tool": {
           "id": "",

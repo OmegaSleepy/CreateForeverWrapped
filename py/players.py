@@ -315,13 +315,16 @@ def build(sources_dir: Path, assets_dir: Path | None, out_dir: Path) -> None:
         cache_key = f"{kind}:{mc_id.lower()}"
         if cache_key in copied_icons:
             return copied_icons[cache_key]
-        src_png = find_icon_for_id(mc_id, kind, assets_root, tex_map)
-        if not src_png:
-            return None
         safe_name = re.sub(r"[^a-zA-Z0-9_-]", "_", f"{kind}_{mc_id.lower()}") + ".png"
         dst_png = out_icons / safe_name
-        shutil.copy2(src_png, dst_png)
         rel_path = f"assets/icons/{safe_name}"
+        src_png = find_icon_for_id(mc_id, kind, assets_root, tex_map)
+        if not src_png:
+            if dst_png.is_file():
+                copied_icons[cache_key] = rel_path
+                return rel_path
+            return None
+        shutil.copy2(src_png, dst_png)
         copied_icons[cache_key] = rel_path
         return rel_path
 
