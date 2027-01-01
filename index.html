@@ -8,7 +8,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -40,8 +40,8 @@
       position: relative;
       isolation: isolate;
       background:
-        radial-gradient(ellipse at 50% -20%, rgba(16, 185, 129, 0.15), transparent 48%),
-        linear-gradient(160deg, #080c12 0%, #0b111a 50%, #080c12 100%);
+              radial-gradient(ellipse at 50% -20%, rgba(16, 185, 129, 0.15), transparent 48%),
+              linear-gradient(160deg, #080c12 0%, #0b111a 50%, #080c12 100%);
     }
 
     body::before {
@@ -99,11 +99,11 @@
     }
 
     #cardStage[data-card="blocks"] {
-      --chapter-glow: rgba(20, 184, 166, 0.24);
+      --chapter-glow: rgba(20, 184, 166, 0.28);
     }
 
     #cardStage[data-card="travel"] {
-      --chapter-glow: rgba(59, 130, 246, 0.22);
+      --chapter-glow: rgba(59, 130, 246, 0.28);
     }
 
     #cardStage[data-card="combat"] {
@@ -150,6 +150,21 @@
       letter-spacing: -0.085em;
       text-wrap: balance;
       text-shadow: 0 8px 40px rgba(16, 185, 129, 0.2);
+    }
+
+    .travel-hero-stat {
+      font-size: clamp(3.5rem, 11vw, 7rem);
+      line-height: 0.88;
+      letter-spacing: -0.08em;
+      text-wrap: balance;
+      text-shadow: 0 12px 48px rgba(59, 130, 246, 0.32), 0 0 28px rgba(45, 212, 191, 0.16);
+    }
+
+    .blocks-hero-stat {
+      font-size: clamp(2.85rem, 8.5vw, 5.25rem);
+      line-height: 0.9;
+      letter-spacing: -0.075em;
+      text-shadow: 0 10px 42px rgba(20, 184, 166, 0.28);
     }
 
     #slideContent h2 {
@@ -255,13 +270,13 @@
       body.recap-active #cardStage {
         flex: 1;
         min-height: 0;
-        padding: 0.75rem 0.25rem;
+        padding: 0.65rem 0.2rem;
       }
 
       body.recap-active #slideContent {
         min-height: 0;
-        padding-left: 1.1rem;
-        padding-right: 1.1rem;
+        padding-left: 0.95rem;
+        padding-right: 0.95rem;
       }
 
       body.recap-active .story-footer,
@@ -391,85 +406,101 @@
       body.recap-active #cardStage[data-card="travel"] #slideContent > div {
         height: 100%;
         justify-content: center;
-        gap: 0.6rem;
+        gap: 0.5rem;
       }
 
-      body.recap-active #cardStage[data-card="travel"] .hero-stat {
-        font-size: clamp(2.75rem, 13vw, 4.5rem);
+      body.recap-active #cardStage[data-card="travel"] .travel-hero-stat {
+        font-size: clamp(2.65rem, 12.5vw, 4.25rem);
       }
 
-      body.recap-active #cardStage[data-card="travel"] #slideContent > div > div:last-child {
+      body.recap-active #cardStage[data-card="travel"] .travel-hero-card {
+        padding: 0.75rem;
+      }
+
+      body.recap-active #cardStage[data-card="travel"] .travel-modes-card {
         padding: 0.65rem;
-        gap: 0.4rem;
+        gap: 0.35rem;
       }
 
-      body.recap-active #cardStage[data-card="travel"] #slideContent > div > div:last-child > div {
-        gap: 0.2rem;
+      body.recap-active #cardStage[data-card="travel"] .travel-modes-card > div {
+        gap: 0.15rem;
       }
 
       body.recap-active #cardStage[data-card="blocks"] #slideContent > div {
         height: 100%;
         justify-content: center;
-        gap: 0.65rem;
-      }
-
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(2) {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.4rem;
-      }
-
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(2) > div {
-        padding: 0.55rem;
-      }
-
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(2) > div > div:nth-child(2) {
-        font-size: 1.1rem;
-      }
-
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(3) {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.45rem;
-      }
-
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(3) > div {
-        padding: 0.55rem;
         gap: 0.5rem;
       }
 
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(3) img,
-      body.recap-active #cardStage[data-card="blocks"] #slideContent > div > .grid:nth-child(3) > div > div:first-child {
-        width: 2.25rem;
-        height: 2.25rem;
-        padding: 0.25rem;
+      body.recap-active #cardStage[data-card="blocks"] .blocks-hero-card {
+        padding: 0.75rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-hero-stat {
+        font-size: clamp(2.25rem, 10.5vw, 3.4rem);
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-stats-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.35rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-stats-grid > div {
+        padding: 0.5rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-stats-grid > div > div:nth-child(2) {
+        font-size: 1rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-spotlights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.4rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-spotlights-grid > div {
+        padding: 0.5rem;
+        gap: 0.45rem;
+      }
+
+      body.recap-active #cardStage[data-card="blocks"] .blocks-spotlights-grid img,
+      body.recap-active #cardStage[data-card="blocks"] .blocks-spotlights-grid > div > div:first-child {
+        width: 2.1rem;
+        height: 2.1rem;
+        padding: 0.2rem;
         flex: none;
       }
 
       body.recap-active #cardStage[data-card="social"] #slideContent > div {
         height: 100%;
         justify-content: center;
-        gap: 0.65rem;
+        gap: 0.5rem;
       }
 
-      body.recap-active #cardStage[data-card="social"] #slideContent > div > .grid:nth-child(2) {
+      body.recap-active #cardStage[data-card="social"] .social-top-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.4rem;
+        gap: 0.35rem;
       }
 
-      body.recap-active #cardStage[data-card="social"] #slideContent > div > .grid:nth-child(2) > div {
+      body.recap-active #cardStage[data-card="social"] .social-top-grid > div {
         grid-column: auto;
-        padding: 0.55rem;
+        padding: 0.5rem;
       }
 
-      body.recap-active #cardStage[data-card="social"] #slideContent > div > .grid:nth-child(2) > div > div:nth-child(2) {
-        font-size: 1.25rem;
+      body.recap-active #cardStage[data-card="social"] .social-top-grid > div > div:nth-child(2) {
+        font-size: 1.15rem;
       }
 
-      body.recap-active #cardStage[data-card="social"] #slideContent > div > .grid:nth-child(3) {
+      body.recap-active #cardStage[data-card="social"] .social-mid-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.4rem;
+        gap: 0.35rem;
       }
 
-      body.recap-active #cardStage[data-card="social"] #slideContent > div > .grid:nth-child(3) > div {
+      body.recap-active #cardStage[data-card="social"] .social-mid-grid > div {
+        padding: 0.5rem;
+      }
+
+      body.recap-active #cardStage[data-card="social"] .social-commands-card {
         padding: 0.55rem;
       }
 
@@ -500,12 +531,22 @@
       body.recap-active #cardStage[data-card="poster"] #slideContent > div {
         height: 100%;
         justify-content: center;
-        gap: 0.6rem;
+        gap: 0.55rem;
       }
 
-      body.recap-active #cardStage[data-card="poster"] #slideContent > div > div:nth-child(2) {
-        padding: 0.8rem;
-        gap: 0.6rem;
+      body.recap-active #cardStage[data-card="poster"] .poster-preview {
+        padding: 0.7rem;
+        gap: 0.5rem;
+      }
+
+      body.recap-active #cardStage[data-card="poster"] .poster-actions {
+        gap: 0.45rem;
+      }
+
+      body.recap-active #cardStage[data-card="poster"] .poster-download,
+      body.recap-active #cardStage[data-card="poster"] .poster-exit-btn {
+        padding: 0.55rem 0.9rem;
+        font-size: 0.85rem;
       }
     }
 
@@ -543,1470 +584,1514 @@
 </head>
 
 <body class="text-slate-100 min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-200">
-  <header class="w-full border-b border-white/5 bg-slate-950/40 backdrop-blur-xl">
-    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <img src="./icon.png" alt="" class="w-10 h-10 rounded-xl object-cover shadow-lg shadow-emerald-500/20" />
-        <div>
-          <div class="font-extrabold tracking-[0.16em] text-sm text-white">CREATE FOREVER</div>
-          <div class="text-[10px] font-mono uppercase tracking-[0.28em] text-emerald-300/75">A year in your world</div>
-        </div>
-      </div>
-      <div class="text-right">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-slate-500">Wrapped</div>
-        <span id="metaYearBadge" class="font-mono text-sm font-bold text-white">2026</span>
+<header class="w-full border-b border-white/5 bg-slate-950/40 backdrop-blur-xl">
+  <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <img src="./icon.png" alt="" class="w-10 h-10 rounded-xl object-cover shadow-lg shadow-emerald-500/20" />
+      <div>
+        <div class="font-extrabold tracking-[0.16em] text-sm text-white">CREATE FOREVER</div>
+        <div class="text-[10px] font-mono uppercase tracking-[0.28em] text-emerald-300/75">A year in your world</div>
       </div>
     </div>
-  </header>
-
-  <!-- Toast / Status Banner (non-blocking, replaces alert) -->
-  <div id="toastBanner" class="hidden max-w-6xl w-full mx-auto px-4 pt-3 z-20">
-    <div id="toastInner" class="rounded-xl px-4 py-2.5 text-xs sm:text-sm flex items-center justify-between gap-3 border">
-      <span id="toastText"></span>
-      <button id="toastCloseBtn" type="button" class="text-xs opacity-75 hover:opacity-100 font-mono">✕</button>
+    <div class="text-right">
+      <div class="text-[10px] uppercase tracking-[0.25em] text-slate-500">Wrapped</div>
+      <span id="metaYearBadge" class="font-mono text-sm font-bold text-white">2026</span>
     </div>
   </div>
+</header>
 
-  <!-- Greeting Screen ("Who are you?") -->
-  <section id="greetingScreen" class="flex-1 max-w-5xl w-full mx-auto px-4 py-10 sm:py-16 flex flex-col justify-center">
-    <div class="relative overflow-hidden bg-slate-900/60 border border-white/10 rounded-[2rem] p-6 sm:p-12 shadow-2xl shadow-black/30 backdrop-blur-xl space-y-8">
-      <div class="absolute -top-24 -right-20 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
-      <div class="relative space-y-4 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200 text-[11px] font-mono tracking-[0.16em]">
-          <span>YOUR <span id="greetingYear">2026</span> ON CREATE FOREVER</span>
-        </div>
-        <h2 class="text-4xl sm:text-6xl font-black text-white tracking-[-0.06em] leading-[0.95]">Your year.<br class="sm:hidden" /> Your world.</h2>
-        <p class="text-sm sm:text-base text-slate-300/80 max-w-xl mx-auto leading-relaxed">
-          The hours, builds, close calls, and people that made this world yours. Find yourself to begin.
-        </p>
+<!-- Toast / Status Banner (non-blocking, replaces alert) -->
+<div id="toastBanner" class="hidden max-w-6xl w-full mx-auto px-4 pt-3 z-20">
+  <div id="toastInner" class="rounded-xl px-4 py-2.5 text-xs sm:text-sm flex items-center justify-between gap-3 border">
+    <span id="toastText"></span>
+    <button id="toastCloseBtn" type="button" class="text-xs opacity-75 hover:opacity-100 font-mono">✕</button>
+  </div>
+</div>
+
+<!-- Greeting Screen ("Who are you?") -->
+<section id="greetingScreen" class="flex-1 max-w-5xl w-full mx-auto px-4 py-10 sm:py-16 flex flex-col justify-center">
+  <div class="relative overflow-hidden bg-slate-900/60 border border-white/10 rounded-[2rem] p-6 sm:p-12 shadow-2xl shadow-black/30 backdrop-blur-xl space-y-8">
+    <div class="absolute -top-24 -right-20 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
+    <div class="relative space-y-4 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200 text-[11px] font-mono tracking-[0.16em]">
+        <span>YOUR <span id="greetingYear">2026</span> ON CREATE FOREVER</span>
       </div>
+      <h2 class="text-4xl sm:text-6xl font-black text-white tracking-[-0.06em] leading-[0.95]">Your year.<br class="sm:hidden" /> Your world.</h2>
+      <p class="text-sm sm:text-base text-slate-300/80 max-w-xl mx-auto leading-relaxed">
+        The hours, builds, close calls, and people that made this world yours. Find yourself to begin.
+      </p>
+    </div>
 
-      <!-- Username Search / Direct Launch Form -->
-      <form id="greetingForm" class="relative max-w-2xl mx-auto w-full flex flex-col sm:flex-row gap-3">
-        <input
-          id="greetingUsernameInput"
-          type="text"
-          autocomplete="off"
-          placeholder="Enter your username (e.g., OmegaSleepy)..."
-          class="flex-1 rounded-2xl bg-black/30 border border-white/10 focus:border-emerald-400/60 focus:outline-none focus:ring-4 focus:ring-emerald-400/10 px-5 py-4 text-sm sm:text-base text-white placeholder-slate-500 transition"
-        />
-        <button
-          type="submit"
-          class="px-7 py-4 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/20 transition shrink-0"
-        >
-          Start My Recap
-        </button>
-      </form>
+    <!-- Username Search / Direct Launch Form -->
+    <form id="greetingForm" class="relative max-w-2xl mx-auto w-full flex flex-col sm:flex-row gap-3">
+      <input
+              id="greetingUsernameInput"
+              type="text"
+              autocomplete="off"
+              placeholder="Enter your username (e.g., OmegaSleepy)..."
+              class="flex-1 rounded-2xl bg-black/30 border border-white/10 focus:border-emerald-400/60 focus:outline-none focus:ring-4 focus:ring-emerald-400/10 px-5 py-4 text-sm sm:text-base text-white placeholder-slate-500 transition"
+      />
+      <button
+              type="submit"
+              class="px-7 py-4 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/20 transition shrink-0"
+      >
+        Start My Recap
+      </button>
+    </form>
 
-      <!-- Filter & Quick Face Chips -->
-      <div class="relative space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-slate-400">Or choose your skin</span>
+    <!-- Filter & Quick Face Chips -->
+    <div class="relative space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-slate-400">Or choose your skin</span>
+      </div>
+      <div id="greetingPlayerGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 max-h-72 overflow-y-auto pr-1"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Main Recap Workspace (Shown after picking a player) -->
+<main id="recapWorkspace" class="hidden flex-1 w-full max-w-6xl mx-auto px-4 py-6 sm:py-10 flex flex-col items-center justify-center">
+  <div id="storyContainer" class="w-full max-w-4xl border rounded-[2rem] shadow-2xl overflow-hidden">
+    <!-- Top Progress Bars -->
+    <div id="progressBars" class="grid gap-1.5 px-4 pt-4 pb-2 bg-obsidian/50"></div>
+
+    <!-- Card Header Bar -->
+    <div class="story-header px-5 sm:px-8 py-4 flex items-center justify-between border-b border-white/5 bg-black/15">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <canvas id="headerSkinCanvas" width="32" height="32" class="w-9 h-9 pixelated bg-slate-800 border border-white/10 shrink-0"></canvas>
+        <div class="min-w-0">
+          <span id="headerUsername" class="block font-bold text-sm text-white truncate">OmegaSleepy</span>
+          <span id="headerCardLabel" class="block text-[10px] font-mono uppercase tracking-[0.16em] text-slate-400 truncate"></span>
         </div>
-        <div id="greetingPlayerGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 max-h-72 overflow-y-auto pr-1"></div>
+      </div>
+      <div class="text-xs font-mono text-emerald-200 shrink-0">
+        <span id="cardIndexDisplay">1 / 8</span>
       </div>
     </div>
-  </section>
 
-  <!-- Main Recap Workspace (Shown after picking a player) -->
-  <main id="recapWorkspace" class="hidden flex-1 w-full max-w-6xl mx-auto px-4 py-6 sm:py-10 flex flex-col items-center justify-center">
-      <div id="storyContainer" class="w-full max-w-4xl border rounded-[2rem] shadow-2xl overflow-hidden">
-        <!-- Top Progress Bars -->
-        <div id="progressBars" class="grid gap-1.5 px-4 pt-4 pb-2 bg-obsidian/50"></div>
+    <!-- Interactive Card Stage (tap left/right to navigate) -->
+    <div id="cardStage" data-card="intro" class="relative min-h-[500px] sm:min-h-[600px] p-5 sm:p-10 flex flex-col justify-between select-none">
+      <!-- Left / Right subtle tap zones -->
+      <button
+              id="prevZoneBtn"
+              type="button"
+              aria-label="Previous card"
+              class="group absolute inset-y-0 left-0 w-12 sm:w-16 z-10 flex items-center justify-start pl-2 sm:pl-3 text-slate-500 hover:text-white transition focus:outline-none"
+      >
+        <span class="w-8 h-8 rounded-full bg-slate-900/70 group-hover:bg-slate-800 border border-slate-700/70 flex items-center justify-center text-sm">‹</span>
+      </button>
 
-        <!-- Card Header Bar -->
-        <div class="story-header px-5 sm:px-8 py-4 flex items-center justify-between border-b border-white/5 bg-black/15">
-          <div class="flex items-center gap-2.5 min-w-0">
-            <canvas id="headerSkinCanvas" width="32" height="32" class="w-9 h-9 pixelated bg-slate-800 border border-white/10 shrink-0"></canvas>
-            <div class="min-w-0">
-              <span id="headerUsername" class="block font-bold text-sm text-white truncate">OmegaSleepy</span>
-              <span id="headerCardLabel" class="block text-[10px] font-mono uppercase tracking-[0.16em] text-slate-400 truncate"></span>
-            </div>
-          </div>
-          <div class="text-xs font-mono text-emerald-200 shrink-0">
-            <span id="cardIndexDisplay">1 / 8</span>
-          </div>
-        </div>
+      <button
+              id="nextZoneBtn"
+              type="button"
+              aria-label="Next card"
+              class="group absolute inset-y-0 right-0 w-12 sm:w-16 z-10 flex items-center justify-end pr-2 sm:pr-3 text-slate-500 hover:text-white transition focus:outline-none"
+      >
+        <span class="w-8 h-8 rounded-full bg-slate-900/70 group-hover:bg-slate-800 border border-slate-700/70 flex items-center justify-center text-sm">›</span>
+      </button>
 
-        <!-- Interactive Card Stage (tap left/right to navigate) -->
-        <div id="cardStage" data-card="intro" class="relative min-h-[500px] sm:min-h-[600px] p-5 sm:p-10 flex flex-col justify-between select-none">
-          <!-- Left / Right subtle tap zones -->
-          <button
-            id="prevZoneBtn"
-            type="button"
-            aria-label="Previous card"
-            class="group absolute inset-y-0 left-0 w-12 sm:w-16 z-10 flex items-center justify-start pl-2 sm:pl-3 text-slate-500 hover:text-white transition focus:outline-none"
-          >
-            <span class="w-8 h-8 rounded-full bg-slate-900/70 group-hover:bg-slate-800 border border-slate-700/70 flex items-center justify-center text-sm">‹</span>
-          </button>
+      <!-- Dynamic Slide Body -->
+      <div id="slideContent" aria-live="polite" class="relative z-20 px-6 sm:px-10 flex-1 flex flex-col justify-center card-animate"></div>
+    </div>
 
-          <button
-            id="nextZoneBtn"
-            type="button"
-            aria-label="Next card"
-            class="group absolute inset-y-0 right-0 w-12 sm:w-16 z-10 flex items-center justify-end pr-2 sm:pr-3 text-slate-500 hover:text-white transition focus:outline-none"
-          >
-            <span class="w-8 h-8 rounded-full bg-slate-900/70 group-hover:bg-slate-800 border border-slate-700/70 flex items-center justify-center text-sm">›</span>
-          </button>
-
-          <!-- Dynamic Slide Body -->
-          <div id="slideContent" aria-live="polite" class="relative z-20 px-6 sm:px-10 flex-1 flex flex-col justify-center card-animate"></div>
-        </div>
-
-        <!-- Bottom Navigation Controls -->
-        <div class="story-footer px-4 sm:px-7 py-4 bg-black/20 border-t border-white/5 flex items-center justify-between gap-3">
-          <button id="backToGreetingBtn" type="button" class="text-xs text-slate-400 hover:text-white font-medium transition">
-            Change player
-          </button>
-          <div class="text-[10px] text-slate-500 hidden sm:block">
-            USE <span class="text-slate-300">← →</span> OR SWIPE
-          </div>
-        </div>
+    <!-- Bottom Navigation Controls -->
+    <div class="story-footer px-4 sm:px-7 py-4 bg-black/20 border-t border-white/5 flex items-center justify-between gap-3">
+      <button id="backToGreetingBtn" type="button" class="text-xs text-slate-400 hover:text-white font-medium transition">
+        Change player
+      </button>
+      <div class="text-[10px] text-slate-500 hidden sm:block">
+        USE <span class="text-slate-300">← →</span> OR SWIPE
       </div>
-  </main>
+    </div>
+  </div>
+</main>
 
-  <!-- Hidden Offscreen Canvas for Poster Export -->
-  <canvas id="posterExportCanvas" width="1080" height="1350" class="hidden"></canvas>
+<!-- Hidden Offscreen Canvas for Poster Export -->
+<canvas id="posterExportCanvas" width="1080" height="1350" class="hidden"></canvas>
 
-  <script>
-
-    // =========================================================================
-    // 0. PATH & ASSET NORMALIZATION FOR ./py/dist/...
-    // =========================================================================
-    function normalizeAssetPath(rawPath, kind) {
-      if (!rawPath || typeof rawPath !== 'string') return '';
-      let p = rawPath.trim().replace(/^\.?\//, '');
-      // Map legacy "assets/..." or "py/dist/assets/..." cleanly to "./py/dist/assets/..."
-      if (p.startsWith('py/dist/')) {
-        return `./${p}`;
-      }
-      if (p.startsWith('assets/')) {
-        return `./py/dist/${p}`;
-      }
-      if (kind === 'skin') {
-        const fileName = p.split('/').pop();
-        return fileName ? `./py/dist/assets/skins/${fileName}` : '';
-      }
-      if (kind === 'icon') {
-        const fileName = p.split('/').pop();
-        return fileName ? `./py/dist/assets/icons/${fileName}` : '';
-      }
+<script>
+  // =========================================================================
+  // 0. PATH & ASSET NORMALIZATION FOR ./py/dist/...
+  // =========================================================================
+  function normalizeAssetPath(rawPath, kind) {
+    if (!rawPath || typeof rawPath !== 'string') return '';
+    let p = rawPath.trim().replace(/^\.?\//, '');
+    // Map legacy "assets/..." or "py/dist/assets/..." cleanly to "./py/dist/assets/..."
+    if (p.startsWith('py/dist/')) {
+      return `./${p}`;
+    }
+    if (p.startsWith('assets/')) {
       return `./py/dist/${p}`;
     }
-
-    function iconPathForId(id, kind) {
-      if (typeof id !== 'string' || !kind) return '';
-      const match = /^(?:([a-z0-9_.-]+):)?([a-z0-9_.-]+)$/i.exec(id.trim());
-      if (!match) return '';
-      const namespace = (match[1] || 'minecraft').toLowerCase();
-      const name = match[2].toLowerCase();
-      return `./py/dist/assets/icons/${kind}_${namespace}_${name}.png`;
+    if (kind === 'skin') {
+      const fileName = p.split('/').pop();
+      return fileName ? `./py/dist/assets/skins/${fileName}` : '';
     }
+    if (kind === 'icon') {
+      const fileName = p.split('/').pop();
+      return fileName ? `./py/dist/assets/icons/${fileName}` : '';
+    }
+    return `./py/dist/${p}`;
+  }
 
-    // =========================================================================
-    // 1. FALLBACK SAMPLE DATA (Matches OmegaSleepy schema + quiet player example)
-    // =========================================================================
-    const SAMPLE_DATA = {
-      meta: {
-        generated_at: '2027-01-01T19:10:19.793339+00:00',
-        year: 2026,
-        player_count: 3,
-        detected_crashes: 23,
-      },
-      players: {
-        'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe': {
-          uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
-          username: 'OmegaSleepy',
-          skin: './py/dist/assets/skins/e0c70ba2-9e0c-3d78-9466-f3afa0f36afe.png',
-          time: {
-            playtime_seconds: 3456038,
-            playtime_formatted: '960:00',
-            days_active: 204,
-            session_count: 985,
-            avg_session_minutes: 58.5,
-            best_streak_days: 16,
-            time_of_day_vibe: 'Afternoon Regular',
-            crashes_survived: 23,
-            calendar: {
-              '2026-01-23': 16790,
-              '2026-01-24': 22411,
-              '2026-01-25': 25645,
-              '2026-01-29': 6687,
-              '2026-01-30': 55205,
-              '2026-01-31': 39908,
-              '2026-02-01': 36830,
-              '2026-02-02': 26948,
-              '2026-02-14': 18400,
-              '2026-02-21': 35828,
-              '2026-03-01': 44718,
-              '2026-03-14': 45640,
-              '2026-03-28': 86400,
-              '2026-04-04': 42713,
-              '2026-04-05': 35240,
-              '2026-04-06': 44400,
-              '2026-04-07': 43557,
-              '2026-04-08': 38481,
-              '2026-05-06': 17727,
-              '2026-06-14': 42942,
-              '2026-07-21': 16771,
-              '2026-08-01': 25564,
-              '2026-08-09': 24041,
-              '2026-09-06': 29119,
-              '2026-09-09': 35159,
-              '2026-10-03': 36923,
-              '2026-10-31': 42342,
-              '2026-11-01': 49782,
-              '2026-11-07': 41308,
-              '2026-12-05': 42765,
-              '2026-12-20': 44717,
-              '2026-12-28': 36057,
-              '2026-12-30': 42220,
-              '2026-12-31': 23314,
-            },
-          },
-          crafting_and_blocks: {
-            total_mined: 333944,
-            total_placed: 319094,
-            most_mined_block: {
-              id: 'minecraft:stone',
-              name: 'Stone',
-              count: 36814,
-              icon: './py/dist/assets/icons/block_minecraft_stone.png',
-            },
-            most_used_tool: {
-              id: 'minecraft:netherite_pickaxe',
-              name: 'Netherite Pickaxe',
-              count: 230084,
-              icon: './py/dist/assets/icons/item_minecraft_netherite_pickaxe.png',
-            },
-            tools_broken: 2,
-          },
-          travel: {
-            total_blocks: 138627.6,
-            by_mode_blocks: {
-              aviate: 66127.1,
-              fly: 39643.8,
-              sprint: 17360.7,
-              walk: 5618.9,
-              boat: 3468.8,
-              fall: 3368.3,
-              crouch: 1207.6,
-              walk_under_water: 552.4,
-              climb: 403.7,
-              swim: 369.0,
-              walk_on_water: 342.1,
-              horse: 162.3,
-              minecart: 2.5,
-              pig: 0.4,
-            },
-          },
-          combat_and_deaths: {
-            total_deaths: 27,
-            top_death_cause: 'fall',
-            top_killer_entity: 'DayDoubloon4007',
-            sample_death_messages: [
-              'OmegaSleepy hit the ground too hard',
-              'OmegaSleepy experienced kinetic energy',
-              'OmegaSleepy experienced kinetic energy',
-            ],
-            most_killed_mob: {
-              id: 'minecraft:blaze',
-              name: 'Blaze',
-              count: 892,
-              icon: './py/dist/assets/icons/entity_minecraft_blaze.png',
-            },
-          },
-          advancements: {
-            count: 81,
-            first: {
-              title: 'Smells Interesting',
-              timestamp: '2026-01-23T20:30:25.834000+00:00',
-            },
-            rarest: {
-              title: 'You Need a Mint',
-              holders_on_server: 1,
-            },
-          },
-          social_and_commands: {
-            chat_messages: 1841,
-            top_whisper_target: {
-              username: 'Neptune4918',
-              uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
-              count: 13,
-            },
-            top_co_online_player: {
-              username: 'Neptune4918',
-              uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
-              overlap_minutes: 13763,
-            },
-            top_commands: [
-              { command: 'neoforge', count: 75 },
-              { command: 'skin', count: 37 },
-              { command: 'w', count: 16 },
-              { command: 'kick', count: 1 },
-              { command: 'tps', count: 1 },
-            ],
-            waypoints_created: 76,
-            favorite_waypoint_dimension: 'Overworld',
-            farthest_waypoint: {
-              name: 'Far Outpost',
-              dimension: 'Overworld',
-              x: 4210,
-              y: 74,
-              z: -3190,
-              dist_xz: 5281.4,
-            },
-            pictures_taken: 173,
-          },
-          archetype: {
-            id: 'shutterbug',
-            title: 'The Shutterbug',
-            tagline: 'Documented the year through dozens of snapshots.',
+  function iconPathForId(id, kind) {
+    if (typeof id !== 'string' || !kind) return '';
+    const match = /^(?:([a-z0-9_.-]+):)?([a-z0-9_.-]+)$/i.exec(id.trim());
+    if (!match) return '';
+    const namespace = (match[1] || 'minecraft').toLowerCase();
+    const name = match[2].toLowerCase();
+    return `./py/dist/assets/icons/${kind}_${namespace}_${name}.png`;
+  }
+
+  // =========================================================================
+  // 1. FALLBACK SAMPLE DATA (Matches OmegaSleepy schema + quiet player example)
+  // =========================================================================
+  const SAMPLE_DATA = {
+    meta: {
+      generated_at: '2027-01-01T19:10:19.793339+00:00',
+      year: 2026,
+      player_count: 3,
+      detected_crashes: 23,
+    },
+    players: {
+      'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe': {
+        uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
+        username: 'OmegaSleepy',
+        skin: './py/dist/assets/skins/e0c70ba2-9e0c-3d78-9466-f3afa0f36afe.png',
+        time: {
+          playtime_seconds: 3456038,
+          playtime_formatted: '960:00',
+          days_active: 204,
+          session_count: 985,
+          avg_session_minutes: 58.5,
+          best_streak_days: 16,
+          time_of_day_vibe: 'Afternoon Regular',
+          crashes_survived: 23,
+          calendar: {
+            '2026-01-23': 16790,
+            '2026-01-24': 22411,
+            '2026-01-25': 25645,
+            '2026-01-29': 6687,
+            '2026-01-30': 55205,
+            '2026-01-31': 39908,
+            '2026-02-01': 36830,
+            '2026-02-02': 26948,
+            '2026-02-14': 18400,
+            '2026-02-21': 35828,
+            '2026-03-01': 44718,
+            '2026-03-14': 45640,
+            '2026-03-28': 86400,
+            '2026-04-04': 42713,
+            '2026-04-05': 35240,
+            '2026-04-06': 44400,
+            '2026-04-07': 43557,
+            '2026-04-08': 38481,
+            '2026-05-06': 17727,
+            '2026-06-14': 42942,
+            '2026-07-21': 16771,
+            '2026-08-01': 25564,
+            '2026-08-09': 24041,
+            '2026-09-06': 29119,
+            '2026-09-09': 35159,
+            '2026-10-03': 36923,
+            '2026-10-31': 42342,
+            '2026-11-01': 49782,
+            '2026-11-07': 41308,
+            '2026-12-05': 42765,
+            '2026-12-20': 44717,
+            '2026-12-28': 36057,
+            '2026-12-30': 42220,
+            '2026-12-31': 23314,
           },
         },
-        'a124d299-2202-375c-a1ce-17e5dd896a31': {
-          uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
-          username: 'Neptune4918',
-          skin: './py/dist/assets/skins/a124d299-2202-375c-a1ce-17e5dd896a31.png',
-          time: {
-            playtime_seconds: 1182960,
-            playtime_formatted: '328:36',
-            days_active: 112,
-            session_count: 340,
-            avg_session_minutes: 58.0,
-            best_streak_days: 11,
-            time_of_day_vibe: 'Evening Crew',
-            crashes_survived: 9,
-            calendar: {
-              '2026-01-23': 14200,
-              '2026-01-24': 19800,
-              '2026-02-02': 22100,
-              '2026-03-01': 31200,
-              '2026-04-06': 27400,
-              '2026-05-10': 16500,
-              '2026-08-08': 24900,
-              '2026-10-12': 19200,
-              '2026-11-21': 28500,
-              '2026-12-27': 33100,
-            },
+        crafting_and_blocks: {
+          total_mined: 333944,
+          total_placed: 319094,
+          most_mined_block: {
+            id: 'minecraft:stone',
+            name: 'Stone',
+            count: 36814,
+            icon: './py/dist/assets/icons/block_minecraft_stone.png',
           },
-          crafting_and_blocks: {
-            total_mined: 142890,
-            total_placed: 198420,
-            most_mined_block: {
-              id: 'minecraft:deepslate',
-              name: 'Deepslate',
-              count: 49210,
-              icon: './py/dist/assets/icons/block_minecraft_deepslate.png',
-            },
-            most_used_tool: {
-              id: 'minecraft:netherite_shovel',
-              name: 'Netherite Shovel',
-              count: 84120,
-              icon: './py/dist/assets/icons/item_minecraft_netherite_shovel.png',
-            },
-            tools_broken: 1,
+          most_used_tool: {
+            id: 'minecraft:netherite_pickaxe',
+            name: 'Netherite Pickaxe',
+            count: 230084,
+            icon: './py/dist/assets/icons/item_minecraft_netherite_pickaxe.png',
           },
-          travel: {
-            total_blocks: 98420.2,
-            by_mode_blocks: {
-              sprint: 34210.0,
-              aviate: 29110.2,
-              walk: 19400.0,
-              boat: 8900.0,
-              swim: 3200.0,
-              crouch: 2100.0,
-              climb: 1500.0,
-            },
-          },
-          combat_and_deaths: {
-            total_deaths: 12,
-            top_death_cause: 'fall',
-            top_killer_entity: 'Skeleton',
-            sample_death_messages: [
-              'Neptune4918 hit the ground too hard',
-              'Neptune4918 was shot by Skeleton',
-            ],
-            most_killed_mob: {
-              id: 'minecraft:zombie',
-              name: 'Zombie',
-              count: 614,
-              icon: './py/dist/assets/icons/entity_minecraft_zombie.png',
-            },
-          },
-          advancements: {
-            count: 54,
-            first: {
-              title: 'Stone Age',
-              timestamp: '2026-01-20T18:10:00.000000+00:00',
-            },
-            rarest: {
-              title: 'Subspace Bubble',
-              holders_on_server: 4,
-            },
-          },
-          social_and_commands: {
-            chat_messages: 924,
-            top_whisper_target: {
-              username: 'OmegaSleepy',
-              uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
-              count: 19,
-            },
-            top_co_online_player: {
-              username: 'OmegaSleepy',
-              uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
-              overlap_minutes: 13763,
-            },
-            top_commands: [
-              { command: 'w', count: 24 },
-              { command: 'skin', count: 12 },
-            ],
-            waypoints_created: 28,
-            favorite_waypoint_dimension: 'The Nether',
-            farthest_waypoint: {
-              name: 'Nether Hub',
-              dimension: 'The Nether',
-              x: -617,
-              y: 57,
-              z: -164,
-              dist_xz: 638.4,
-            },
-            pictures_taken: 18,
-          },
-          archetype: {
-            id: 'architect',
-            title: 'The Architect',
-            tagline: 'Shaped the world one placed block at a time.',
+          tools_broken: 2,
+        },
+        travel: {
+          total_blocks: 138627.6,
+          by_mode_blocks: {
+            aviate: 66127.1,
+            fly: 39643.8,
+            sprint: 17360.7,
+            walk: 5618.9,
+            boat: 3468.8,
+            fall: 3368.3,
+            crouch: 1207.6,
+            walk_under_water: 552.4,
+            climb: 403.7,
+            swim: 369.0,
+            walk_on_water: 342.1,
+            horse: 162.3,
+            minecart: 2.5,
+            pig: 0.4,
           },
         },
-        '4223a76c-5f0a-353d-bb5d-300cf3c7eb81': {
-          uuid: '4223a76c-5f0a-353d-bb5d-300cf3c7eb81',
-          username: 'Matko',
-          skin: './py/dist/assets/skins/4223a76c-5f0a-353d-bb5d-300cf3c7eb81.png',
-          time: {
-            playtime_seconds: 0,
-            playtime_formatted: '0:00',
-            days_active: 0,
-            session_count: 0,
-            avg_session_minutes: 0,
-            best_streak_days: 0,
-            time_of_day_vibe: 'Explorer',
-            crashes_survived: 0,
-            calendar: {},
+        combat_and_deaths: {
+          total_deaths: 27,
+          top_death_cause: 'fall',
+          top_killer_entity: 'DayDoubloon4007',
+          sample_death_messages: [
+            'OmegaSleepy hit the ground too hard',
+            'OmegaSleepy experienced kinetic energy',
+            'OmegaSleepy experienced kinetic energy',
+          ],
+          most_killed_mob: {
+            id: 'minecraft:blaze',
+            name: 'Blaze',
+            count: 892,
+            icon: './py/dist/assets/icons/entity_minecraft_blaze.png',
           },
-          crafting_and_blocks: {
-            total_mined: 0,
-            total_placed: 0,
-            most_mined_block: { id: '', name: 'None', count: 0, icon: null },
-            most_used_tool: { id: '', name: 'None', count: 0, icon: null },
-            tools_broken: 0,
+        },
+        advancements: {
+          count: 81,
+          first: {
+            title: 'Smells Interesting',
+            timestamp: '2026-01-23T20:30:25.834000+00:00',
           },
-          travel: { total_blocks: 0, by_mode_blocks: {} },
-          combat_and_deaths: {
-            total_deaths: 0,
-            top_death_cause: null,
-            top_killer_entity: null,
-            sample_death_messages: [],
-            most_killed_mob: { id: '', name: 'None', count: 0, icon: null },
+          rarest: {
+            title: 'You Need a Mint',
+            holders_on_server: 1,
           },
-          advancements: { count: 0, first: null, rarest: null },
-          social_and_commands: {
-            chat_messages: 4,
-            top_whisper_target: null,
-            top_co_online_player: null,
-            top_commands: [],
-            waypoints_created: 0,
-            favorite_waypoint_dimension: null,
-            farthest_waypoint: null,
-            pictures_taken: 0,
+        },
+        social_and_commands: {
+          chat_messages: 1841,
+          top_whisper_target: {
+            username: 'Neptune4918',
+            uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
+            count: 13,
           },
-          archetype: {
-            id: 'steady_hand',
-            title: 'The Steady Hand',
-            tagline: "A reliable presence across the year's adventures.",
+          top_co_online_player: {
+            username: 'Neptune4918',
+            uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
+            overlap_minutes: 13763,
           },
+          top_commands: [
+            { command: 'neoforge', count: 75 },
+            { command: 'skin', count: 37 },
+            { command: 'w', count: 16 },
+            { command: 'kick', count: 1 },
+            { command: 'tps', count: 1 },
+          ],
+          waypoints_created: 76,
+          favorite_waypoint_dimension: 'Overworld',
+          farthest_waypoint: {
+            name: 'Far Outpost',
+            dimension: 'Overworld',
+            x: 4210,
+            y: 74,
+            z: -3190,
+            dist_xz: 5281.4,
+          },
+          pictures_taken: 173,
+        },
+        archetype: {
+          id: 'shutterbug',
+          title: 'The Shutterbug',
+          tagline: 'Documented the year through dozens of snapshots.',
         },
       },
+      'a124d299-2202-375c-a1ce-17e5dd896a31': {
+        uuid: 'a124d299-2202-375c-a1ce-17e5dd896a31',
+        username: 'Neptune4918',
+        skin: './py/dist/assets/skins/a124d299-2202-375c-a1ce-17e5dd896a31.png',
+        time: {
+          playtime_seconds: 1182960,
+          playtime_formatted: '328:36',
+          days_active: 112,
+          session_count: 340,
+          avg_session_minutes: 58.0,
+          best_streak_days: 11,
+          time_of_day_vibe: 'Evening Crew',
+          crashes_survived: 9,
+          calendar: {
+            '2026-01-23': 14200,
+            '2026-01-24': 19800,
+            '2026-02-02': 22100,
+            '2026-03-01': 31200,
+            '2026-04-06': 27400,
+            '2026-05-10': 16500,
+            '2026-08-08': 24900,
+            '2026-10-12': 19200,
+            '2026-11-21': 28500,
+            '2026-12-27': 33100,
+          },
+        },
+        crafting_and_blocks: {
+          total_mined: 142890,
+          total_placed: 198420,
+          most_mined_block: {
+            id: 'minecraft:deepslate',
+            name: 'Deepslate',
+            count: 49210,
+            icon: './py/dist/assets/icons/block_minecraft_deepslate.png',
+          },
+          most_used_tool: {
+            id: 'minecraft:netherite_shovel',
+            name: 'Netherite Shovel',
+            count: 84120,
+            icon: './py/dist/assets/icons/item_minecraft_netherite_shovel.png',
+          },
+          tools_broken: 1,
+        },
+        travel: {
+          total_blocks: 98420.2,
+          by_mode_blocks: {
+            sprint: 34210.0,
+            aviate: 29110.2,
+            walk: 19400.0,
+            boat: 8900.0,
+            swim: 3200.0,
+            crouch: 2100.0,
+            climb: 1500.0,
+          },
+        },
+        combat_and_deaths: {
+          total_deaths: 12,
+          top_death_cause: 'fall',
+          top_killer_entity: 'Skeleton',
+          sample_death_messages: [
+            'Neptune4918 hit the ground too hard',
+            'Neptune4918 was shot by Skeleton',
+          ],
+          most_killed_mob: {
+            id: 'minecraft:zombie',
+            name: 'Zombie',
+            count: 614,
+            icon: './py/dist/assets/icons/entity_minecraft_zombie.png',
+          },
+        },
+        advancements: {
+          count: 54,
+          first: {
+            title: 'Stone Age',
+            timestamp: '2026-01-20T18:10:00.000000+00:00',
+          },
+          rarest: {
+            title: 'Subspace Bubble',
+            holders_on_server: 4,
+          },
+        },
+        social_and_commands: {
+          chat_messages: 924,
+          top_whisper_target: {
+            username: 'OmegaSleepy',
+            uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
+            count: 19,
+          },
+          top_co_online_player: {
+            username: 'OmegaSleepy',
+            uuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
+            overlap_minutes: 13763,
+          },
+          top_commands: [
+            { command: 'w', count: 24 },
+            { command: 'skin', count: 12 },
+          ],
+          waypoints_created: 28,
+          favorite_waypoint_dimension: 'The Nether',
+          farthest_waypoint: {
+            name: 'Nether Hub',
+            dimension: 'The Nether',
+            x: -617,
+            y: 57,
+            z: -164,
+            dist_xz: 638.4,
+          },
+          pictures_taken: 18,
+        },
+        archetype: {
+          id: 'architect',
+          title: 'The Architect',
+          tagline: 'Shaped the world one placed block at a time.',
+        },
+      },
+      '4223a76c-5f0a-353d-bb5d-300cf3c7eb81': {
+        uuid: '4223a76c-5f0a-353d-bb5d-300cf3c7eb81',
+        username: 'Matko',
+        skin: './py/dist/assets/skins/4223a76c-5f0a-353d-bb5d-300cf3c7eb81.png',
+        time: {
+          playtime_seconds: 0,
+          playtime_formatted: '0:00',
+          days_active: 0,
+          session_count: 0,
+          avg_session_minutes: 0,
+          best_streak_days: 0,
+          time_of_day_vibe: 'Explorer',
+          crashes_survived: 0,
+          calendar: {},
+        },
+        crafting_and_blocks: {
+          total_mined: 0,
+          total_placed: 0,
+          most_mined_block: { id: '', name: 'None', count: 0, icon: null },
+          most_used_tool: { id: '', name: 'None', count: 0, icon: null },
+          tools_broken: 0,
+        },
+        travel: { total_blocks: 0, by_mode_blocks: {} },
+        combat_and_deaths: {
+          total_deaths: 0,
+          top_death_cause: null,
+          top_killer_entity: null,
+          sample_death_messages: [],
+          most_killed_mob: { id: '', name: 'None', count: 0, icon: null },
+        },
+        advancements: { count: 0, first: null, rarest: null },
+        social_and_commands: {
+          chat_messages: 4,
+          top_whisper_target: null,
+          top_co_online_player: null,
+          top_commands: [],
+          waypoints_created: 0,
+          favorite_waypoint_dimension: null,
+          farthest_waypoint: null,
+          pictures_taken: 0,
+        },
+        archetype: {
+          id: 'steady_hand',
+          title: 'The Steady Hand',
+          tagline: "A reliable presence across the year's adventures.",
+        },
+      },
+    },
+  };
+
+  // =========================================================================
+  // 2. APPLICATION STATE & CARD DEFINITIONS
+  // =========================================================================
+  const CARDS = [
+    { id: 'intro', label: 'Intro & Archetype' },
+    { id: 'time', label: 'Time & Presence' },
+    { id: 'calendar', label: 'Calendar Heatmap' },
+    { id: 'blocks', label: 'Blocks & Tools' },
+    { id: 'travel', label: 'Travel' },
+    { id: 'combat', label: 'Combat, Deaths & Advancements' },
+    { id: 'social', label: 'Social, Commands & Quirks' },
+    { id: 'poster', label: 'Summary Poster' },
+  ];
+
+  const state = {
+    dataset: SAMPLE_DATA,
+    hasChosenPlayer: false,
+    selectedUuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
+    cardIndex: 0,
+    greetingQuery: '',
+    loadedSkinImages: new Map(), // src -> HTMLImageElement
+  };
+
+  // =========================================================================
+  // 3. UI & TOAST HELPERS
+  // =========================================================================
+  function showToast(message, tone = 'info') {
+    const banner = document.getElementById('toastBanner');
+    const inner = document.getElementById('toastInner');
+    const text = document.getElementById('toastText');
+    text.textContent = message;
+
+    inner.className = 'rounded-xl px-4 py-2.5 text-xs sm:text-sm flex items-center justify-between gap-3 border ';
+    if (tone === 'error') {
+      inner.className += 'bg-rose-950/80 border-rose-700/70 text-rose-200';
+    } else if (tone === 'success') {
+      inner.className += 'bg-emerald-950/80 border-emerald-700/70 text-emerald-200';
+    } else {
+      inner.className += 'bg-slate-900/90 border-slate-700 text-slate-200';
+    }
+    banner.classList.remove('hidden');
+  }
+
+  function hideToast() {
+    document.getElementById('toastBanner').classList.add('hidden');
+  }
+
+  function fmtNum(n) {
+    return Number(n || 0).toLocaleString('en-US');
+  }
+
+  function animatePlaytimeHours(hours) {
+    const numberEl = document.getElementById('playtimeHours');
+    if (!numberEl) return;
+    const target = Math.max(0, Math.floor(Number(hours) || 0));
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || target === 0) {
+      numberEl.textContent = fmtNum(target);
+      return;
+    }
+
+    const start = performance.now();
+    const duration = 1500;
+    const tick = (now) => {
+      if (!numberEl.isConnected) return;
+      const progress = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - progress, 4);
+      numberEl.textContent = fmtNum(Math.floor(target * eased));
+      if (progress < 1) requestAnimationFrame(tick);
     };
+    requestAnimationFrame(tick);
+  }
 
-    // =========================================================================
-    // 2. APPLICATION STATE & CARD DEFINITIONS
-    // =========================================================================
-    const CARDS = [
-      { id: 'intro', label: 'Intro & Archetype' },
-      { id: 'time', label: 'Time & Presence' },
-      { id: 'calendar', label: 'Calendar Heatmap' },
-      { id: 'blocks', label: 'Blocks & Tools' },
-      { id: 'travel', label: 'Travel' },
-      { id: 'combat', label: 'Combat, Deaths & Advancements' },
-      { id: 'social', label: 'Social, Commands & Quirks' },
-      { id: 'poster', label: 'Summary Poster' },
-    ];
+  function escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
 
-    const state = {
-      dataset: SAMPLE_DATA,
-      hasChosenPlayer: false,
-      selectedUuid: 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe',
-      cardIndex: 0,
-      greetingQuery: '',
-      loadedSkinImages: new Map(), // src -> HTMLImageElement
-    };
+  function exitToFrontPage() {
+    state.hasChosenPlayer = false;
+    state.cardIndex = 0;
+    renderAll();
+    document.getElementById('greetingUsernameInput')?.focus();
+  }
 
-    // =========================================================================
-    // 3. UI & TOAST HELPERS
-    // =========================================================================
-    function showToast(message, tone = 'info') {
-      const banner = document.getElementById('toastBanner');
-      const inner = document.getElementById('toastInner');
-      const text = document.getElementById('toastText');
-      text.textContent = message;
+  // =========================================================================
+  // 4. SKIN FACE RENDERING (64x64 / 64x32 head + hat overlay fallback)
+  // =========================================================================
+  function drawFallbackSteveFace(ctx, size) {
+    ctx.fillStyle = '#c68652';
+    ctx.fillRect(0, 0, size, size);
+    ctx.fillStyle = '#3b2414';
+    ctx.fillRect(0, 0, size, size * 0.25);
+    ctx.fillStyle = '#24150b';
+    ctx.fillRect(size * 0.18, size * 0.45, size * 0.14, size * 0.14);
+    ctx.fillRect(size * 0.68, size * 0.45, size * 0.14, size * 0.14);
+    ctx.fillStyle = '#7c4727';
+    ctx.fillRect(size * 0.34, size * 0.72, size * 0.32, size * 0.12);
+  }
 
-      inner.className = 'rounded-xl px-4 py-2.5 text-xs sm:text-sm flex items-center justify-between gap-3 border ';
-      if (tone === 'error') {
-        inner.className += 'bg-rose-950/80 border-rose-700/70 text-rose-200';
-      } else if (tone === 'success') {
-        inner.className += 'bg-emerald-950/80 border-emerald-700/70 text-emerald-200';
-      } else {
-        inner.className += 'bg-slate-900/90 border-slate-700 text-slate-200';
-      }
-      banner.classList.remove('hidden');
-    }
+  function renderSkinFaceToCanvas(canvas, skinPath, withHatLayer = true) {
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const size = canvas.width;
+    ctx.imageSmoothingEnabled = false;
+    ctx.clearRect(0, 0, size, size);
+    drawFallbackSteveFace(ctx, size);
 
-    function hideToast() {
-      document.getElementById('toastBanner').classList.add('hidden');
-    }
+    if (!skinPath) return;
 
-    function fmtNum(n) {
-      return Number(n || 0).toLocaleString('en-US');
-    }
-
-    function animatePlaytimeHours(hours) {
-      const numberEl = document.getElementById('playtimeHours');
-      if (!numberEl) return;
-      const target = Math.max(0, Math.floor(Number(hours) || 0));
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || target === 0) {
-        numberEl.textContent = fmtNum(target);
-        return;
-      }
-
-      const start = performance.now();
-      const duration = 1500;
-      const tick = (now) => {
-        if (!numberEl.isConnected) return;
-        const progress = Math.min(1, (now - start) / duration);
-        const eased = 1 - Math.pow(1 - progress, 4);
-        numberEl.textContent = fmtNum(Math.floor(target * eased));
-        if (progress < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    }
-
-    function escapeHtml(str) {
-      return String(str ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    // =========================================================================
-    // 4. SKIN FACE RENDERING (64x64 / 64x32 head + hat overlay fallback)
-    // =========================================================================
-    function drawFallbackSteveFace(ctx, size) {
-      // Classic warm skin tone + dark hair/eyes fallback
-      ctx.fillStyle = '#c68652';
-      ctx.fillRect(0, 0, size, size);
-      ctx.fillStyle = '#3b2414';
-      ctx.fillRect(0, 0, size, size * 0.25);
-      ctx.fillStyle = '#24150b';
-      ctx.fillRect(size * 0.18, size * 0.45, size * 0.14, size * 0.14);
-      ctx.fillRect(size * 0.68, size * 0.45, size * 0.14, size * 0.14);
-      ctx.fillStyle = '#7c4727';
-      ctx.fillRect(size * 0.34, size * 0.72, size * 0.32, size * 0.12);
-    }
-
-    function renderSkinFaceToCanvas(canvas, skinPath, withHatLayer = true) {
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      const size = canvas.width;
+    const resolvedSrc = normalizeAssetPath(skinPath, 'skin');
+    const cached = state.loadedSkinImages.get(resolvedSrc);
+    const paint = (img) => {
       ctx.imageSmoothingEnabled = false;
       ctx.clearRect(0, 0, size, size);
-      drawFallbackSteveFace(ctx, size);
-
-      if (!skinPath) return;
-
-      const resolvedSrc = normalizeAssetPath(skinPath, 'skin');
-      const cached = state.loadedSkinImages.get(resolvedSrc);
-      const paint = (img) => {
-        ctx.imageSmoothingEnabled = false;
-        ctx.clearRect(0, 0, size, size);
-        // Base head is at (8, 8) size 8x8 in standard 64x64 / 64x32 skins
-        ctx.drawImage(img, 8, 8, 8, 8, 0, 0, size, size);
-        // Hat/overlay layer is at (40, 8) size 8x8 in 64x64 skins
-        if (withHatLayer && img.height >= 64) {
-          ctx.drawImage(img, 40, 8, 8, 8, 0, 0, size, size);
-        }
-      };
-
-      if (cached) {
-        if (cached.complete && cached.naturalWidth > 0) {
-          paint(cached);
-        }
-        return;
+      ctx.drawImage(img, 8, 8, 8, 8, 0, 0, size, size);
+      if (withHatLayer && img.height >= 64) {
+        ctx.drawImage(img, 40, 8, 8, 8, 0, 0, size, size);
       }
+    };
 
-      const img = new Image();
-      img.onload = () => {
-        state.loadedSkinImages.set(resolvedSrc, img);
-        paint(img);
-      };
-      img.onerror = () => {
-        // Keep fallback face cleanly drawn without throwing
-      };
-      img.src = resolvedSrc;
+    if (cached) {
+      if (cached.complete && cached.naturalWidth > 0) {
+        paint(cached);
+      }
+      return;
     }
 
-    function iconHtml(iconPath, altText, sizeClass = 'w-11 h-11', fallbackId = '', kind = '') {
-      const directIcon = normalizeAssetPath(iconPath, 'icon');
-      const fallbackIcon = iconPathForId(fallbackId, kind);
-      const resolvedIcon = directIcon || fallbackIcon;
-      if (!resolvedIcon) {
-        return `<div class="${sizeClass} bg-slate-800/90 border border-slate-700 flex items-center justify-center text-slate-400 font-mono text-xs shrink-0">MC</div>`;
-      }
-      return `
-        <div class="${sizeClass} bg-slate-900/90 border border-slate-700/80 p-1.5 flex items-center justify-center shrink-0">
-          <img
-            src="${escapeHtml(resolvedIcon)}"
-            data-fallback="${escapeHtml(directIcon && fallbackIcon && directIcon !== fallbackIcon ? fallbackIcon : '')}"
-            alt="${escapeHtml(altText)}"
-            class="w-full h-full object-contain pixelated"
-            onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.parentElement.innerHTML='<span class=\\'text-xs font-mono text-slate-400\\'>MC</span>'}"
-          />
+    const img = new Image();
+    img.onload = () => {
+      state.loadedSkinImages.set(resolvedSrc, img);
+      paint(img);
+    };
+    img.onerror = () => {
+      // Keep fallback face cleanly drawn without throwing
+    };
+    img.src = resolvedSrc;
+  }
+
+  function iconHtml(iconPath, altText, sizeClass = 'w-11 h-11', fallbackId = '', kind = '') {
+    const directIcon = normalizeAssetPath(iconPath, 'icon');
+    const fallbackIcon = iconPathForId(fallbackId, kind);
+    const resolvedIcon = directIcon || fallbackIcon;
+    if (!resolvedIcon) {
+      return `<div class="${sizeClass} rounded-xl bg-slate-800/90 border border-slate-700 flex items-center justify-center text-slate-400 font-mono text-xs shrink-0">MC</div>`;
+    }
+    return `
+      <div class="${sizeClass} rounded-xl bg-slate-900/90 border border-slate-700/80 p-1.5 flex items-center justify-center shrink-0 shadow-inner">
+        <img
+          src="${escapeHtml(resolvedIcon)}"
+          data-fallback="${escapeHtml(directIcon && fallbackIcon && directIcon !== fallbackIcon ? fallbackIcon : '')}"
+          alt="${escapeHtml(altText)}"
+          class="w-full h-full object-contain pixelated"
+          onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.parentElement.innerHTML='<span class=\\'text-xs font-mono text-slate-400\\'>MC</span>'}"
+        />
+      </div>
+    `;
+  }
+
+  // =========================================================================
+  // 5. PLAYER LIST, GREETING SCREEN & SELECTION
+  // =========================================================================
+  function getPlayersArray() {
+    const rawPlayers = state.dataset?.players || {};
+    return Object.values(rawPlayers).filter((p) => p && p.username);
+  }
+
+  function getFilteredPlayers(query = '') {
+    const q = String(query || '').trim().toLowerCase();
+    return getPlayersArray()
+      .filter((p) => {
+        if (Number(p.time?.playtime_seconds || 0) < 3600) return false;
+        if (q && !p.username.toLowerCase().includes(q)) return false;
+        return true;
+      })
+      .sort((a, b) => a.username.localeCompare(b.username));
+  }
+
+  function getCurrentPlayer() {
+    const all = getPlayersArray();
+    if (!all.length) return null;
+    return all.find((p) => p.uuid === state.selectedUuid) || all[0];
+  }
+
+  function launchPlayerRecap(uuid) {
+    const all = getPlayersArray();
+    const target = all.find((p) => p.uuid === uuid);
+    if (!target) return false;
+    state.selectedUuid = target.uuid;
+    state.cardIndex = 0;
+    state.hasChosenPlayer = true;
+    renderAll();
+    return true;
+  }
+
+  function renderGreetingScreen() {
+    const year = state.dataset?.meta?.year || 2026;
+    document.getElementById('greetingYear').textContent = String(year);
+
+    const gridEl = document.getElementById('greetingPlayerGrid');
+    const candidates = getFilteredPlayers(state.greetingQuery);
+
+    if (!candidates.length) {
+      gridEl.innerHTML = `
+        <div class="col-span-full rounded-2xl border border-dashed border-slate-800 p-6 text-center text-xs text-slate-400">
+          No players with at least 1 hour of playtime match that name.
         </div>
       `;
+      return;
     }
 
-    // =========================================================================
-    // 5. PLAYER LIST, GREETING SCREEN & SELECTION
-    // =========================================================================
-    function getPlayersArray() {
-      const rawPlayers = state.dataset?.players || {};
-      return Object.values(rawPlayers).filter((p) => p && p.username);
+    gridEl.innerHTML = candidates
+      .map((p) => {
+        const archetype = escapeHtml(p.archetype?.title || 'Explorer');
+        return `
+          <button
+            type="button"
+            data-uuid="${escapeHtml(p.uuid)}"
+            class="greeting-chip w-full text-left flex items-center gap-3 p-3 rounded-2xl bg-white/[0.035] hover:bg-emerald-400/[0.08] border border-white/10 hover:border-emerald-300/40 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-emerald-950/30 transition group"
+          >
+            <canvas data-skin="${escapeHtml(p.skin || '')}" width="48" height="48" class="greeting-face w-12 h-12 pixelated bg-slate-800 border border-white/10 shrink-0"></canvas>
+            <div class="min-w-0 flex-1">
+              <div class="font-semibold text-sm text-white group-hover:text-emerald-200 truncate">${escapeHtml(p.username)}</div>
+              <div class="text-xs text-slate-400 truncate">${archetype}</div>
+            </div>
+          </button>
+        `;
+      })
+      .join('');
+
+    gridEl.querySelectorAll('canvas.greeting-face').forEach((cvs) => {
+      renderSkinFaceToCanvas(cvs, cvs.getAttribute('data-skin'), true);
+    });
+
+    gridEl.querySelectorAll('button.greeting-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        launchPlayerRecap(btn.getAttribute('data-uuid'));
+      });
+    });
+  }
+
+  // =========================================================================
+  // 6. STORY CARD RENDERERS (Non-competitive, personal & quirky)
+  // =========================================================================
+  function renderProgressBars() {
+    const barsEl = document.getElementById('progressBars');
+    barsEl.style.gridTemplateColumns = `repeat(${CARDS.length}, minmax(0, 1fr))`;
+    barsEl.innerHTML = CARDS.map((c, idx) => {
+      const done = idx < state.cardIndex;
+      const curr = idx === state.cardIndex;
+      const fillClass = curr
+        ? 'bg-emerald-400'
+        : done
+        ? 'bg-emerald-500/75'
+        : 'bg-slate-800';
+      return `<div class="h-1.5 rounded-full overflow-hidden bg-slate-800/90"><div class="h-full w-full ${fillClass} transition-all duration-200"></div></div>`;
+    }).join('');
+  }
+
+  function buildCalendarHtml(calendarObj) {
+    const entries = Object.entries(calendarObj || {}).sort(([a], [b]) => a.localeCompare(b));
+    const year = Number(state.dataset?.meta?.year) || Number(entries[0]?.[0]?.slice(0, 4)) || 2026;
+    const calMap = new Map(entries.map(([d, secs]) => [d, Number(secs || 0)]));
+    const maxSecs = Math.max(...Array.from(calMap.values()), 1);
+
+    function levelColor(secs) {
+      if (secs <= 0) return 'bg-slate-800/75';
+      const ratio = secs / maxSecs;
+      if (ratio < 0.2) return 'bg-emerald-950 border border-emerald-800/40';
+      if (ratio < 0.45) return 'bg-emerald-800/80';
+      if (ratio < 0.75) return 'bg-emerald-600';
+      return 'bg-emerald-400';
     }
 
-    function getFilteredPlayers(query = '') {
-      const q = String(query || '').trim().toLowerCase();
-      return getPlayersArray()
-        .filter((p) => {
-          if (Number(p.time?.playtime_seconds || 0) < 3600) return false;
-          if (q && !p.username.toLowerCase().includes(q)) return false;
-          return true;
-        })
-        .sort((a, b) => a.username.localeCompare(b.username));
+    const weekdays = ['M', 'T', 'W', 'T', 'F', 'S', 'S']
+      .map((day) => `<span>${day}</span>`)
+      .join('');
+    const months = Array.from({ length: 12 }, (_, month) => {
+      const firstWeekday = new Date(Date.UTC(year, month, 1)).getUTCDay();
+      const leadingDays = (firstWeekday + 6) % 7;
+      const daysInMonth = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+      const cells = [];
+
+      for (let i = 0; i < leadingDays; i += 1) {
+        cells.push('<span class="calendar-empty"></span>');
+      }
+      for (let day = 1; day <= daysInMonth; day += 1) {
+        const isoDate = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+        const seconds = calMap.get(isoDate) || 0;
+        const activity = seconds > 0 ? `${Math.round(seconds / 60)} minutes played` : 'No playtime';
+        cells.push(
+          `<span class="calendar-day ${seconds > 0 ? '' : 'inactive'} ${levelColor(seconds)}" title="${isoDate}: ${activity}" aria-label="${isoDate}: ${activity}">${day}</span>`
+        );
+      }
+
+      const monthName = new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' })
+        .format(new Date(Date.UTC(year, month, 1)));
+      return `
+        <section class="calendar-month">
+          <h3 class="text-[9px] sm:text-[10px] font-mono uppercase tracking-wider text-slate-300 mb-1">${monthName}</h3>
+          <div class="calendar-weekdays">${weekdays}</div>
+          <div class="calendar-days">${cells.join('')}</div>
+        </section>
+      `;
+    }).join('');
+
+    return `
+      <div class="calendar-grid" aria-label="${year} activity calendar">${months}</div>
+    `;
+  }
+
+  function renderSlide(player) {
+    const slideEl = document.getElementById('slideContent');
+    slideEl.classList.remove('card-animate');
+    void slideEl.offsetWidth; // trigger reflow for smooth card entrance
+    slideEl.classList.add('card-animate');
+
+    if (!player) {
+      slideEl.innerHTML = `<div class="text-center text-slate-400 text-sm">No player data available.</div>`;
+      return;
     }
 
-    function getCurrentPlayer() {
-      const all = getPlayersArray();
-      if (!all.length) return null;
-      return all.find((p) => p.uuid === state.selectedUuid) || all[0];
-    }
+    const card = CARDS[state.cardIndex];
+    document.getElementById('cardStage').dataset.card = card.id;
+    const year = state.dataset?.meta?.year || 2026;
+    const t = player.time || {};
+    const cb = player.crafting_and_blocks || {};
+    const tr = player.travel || {};
+    const cd = player.combat_and_deaths || {};
+    const adv = player.advancements || {};
+    const soc = player.social_and_commands || {};
+    const arch = player.archetype || { title: 'Explorer', tagline: 'A year in the world.' };
 
-    function launchPlayerRecap(uuid) {
-      const all = getPlayersArray();
-      const target = all.find((p) => p.uuid === uuid);
-      if (!target) return false;
-      state.selectedUuid = target.uuid;
-      state.cardIndex = 0;
-      state.hasChosenPlayer = true;
-      renderAll();
-      return true;
-    }
-
-    function renderGreetingScreen() {
-      const year = state.dataset?.meta?.year || 2026;
-      document.getElementById('greetingYear').textContent = String(year);
-
-      const gridEl = document.getElementById('greetingPlayerGrid');
-      const candidates = getFilteredPlayers(state.greetingQuery);
-
-      if (!candidates.length) {
-        gridEl.innerHTML = `
-          <div class="col-span-full rounded-2xl border border-dashed border-slate-800 p-6 text-center text-xs text-slate-400">
-            No players with at least 1 hour of playtime match that name.
+    switch (card.id) {
+      case 'intro': {
+        slideEl.innerHTML = `
+          <div class="text-center space-y-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200 text-[11px] font-mono tracking-[0.18em]">
+              <span>${year} · YOUR STORY</span>
+            </div>
+            <div class="flex justify-center">
+              <canvas id="introSkinCanvas" width="160" height="160" class="w-32 h-32 sm:w-40 sm:h-40 pixelated bg-slate-800 border-2 border-emerald-300/40 shadow-2xl shadow-emerald-950/60"></canvas>
+            </div>
+            <div class="space-y-1.5">
+              <p class="text-[11px] uppercase tracking-[0.3em] text-emerald-200/70">This one is yours</p>
+              <h2 class="text-4xl sm:text-6xl font-black text-white tracking-[-0.06em]">${escapeHtml(player.username)}</h2>
+            </div>
+            <div class="max-w-lg mx-auto rounded-2xl bg-white/[0.04] border border-white/10 p-5">
+              <div class="text-[10px] font-mono text-amethyst uppercase tracking-[0.22em] mb-2">Your world remembers you as</div>
+              <div class="text-2xl sm:text-3xl font-black text-white">${escapeHtml(arch.title)}</div>
+              <p class="text-sm text-slate-300/80 mt-1.5">${escapeHtml(arch.tagline)}</p>
+            </div>
           </div>
         `;
-        return;
+        renderSkinFaceToCanvas(document.getElementById('introSkinCanvas'), player.skin, true);
+        break;
       }
 
-      gridEl.innerHTML = candidates
-        .map((p) => {
-          const archetype = escapeHtml(p.archetype?.title || 'Explorer');
-          return `
-            <button
-              type="button"
-              data-uuid="${escapeHtml(p.uuid)}"
-              class="greeting-chip w-full text-left flex items-center gap-3 p-3 rounded-2xl bg-white/[0.035] hover:bg-emerald-400/[0.08] border border-white/10 hover:border-emerald-300/40 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-emerald-950/30 transition group"
-            >
-              <canvas data-skin="${escapeHtml(p.skin || '')}" width="48" height="48" class="greeting-face w-12 h-12 pixelated bg-slate-800 border border-white/10 shrink-0"></canvas>
-              <div class="min-w-0 flex-1">
-                <div class="font-semibold text-sm text-white group-hover:text-emerald-200 truncate">${escapeHtml(p.username)}</div>
-                <div class="text-xs text-slate-400 truncate">${archetype}</div>
+      case 'time': {
+        const totalHours = Math.floor((Number(t.playtime_seconds) || 0) / 3600);
+        slideEl.innerHTML = `
+          <div class="time-slide space-y-5">
+            <div>
+              <p class="text-xs font-mono text-emerald-400 uppercase tracking-[0.2em]">Time & Presence</p>
+              <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">A year inside your world</h2>
+            </div>
+
+            <div class="rounded-3xl bg-gradient-to-br from-emerald-400/15 via-teal-500/5 to-transparent border border-emerald-300/20 p-5 sm:p-8 text-center">
+              <div class="text-[10px] font-mono uppercase tracking-[0.28em] text-emerald-200/70">You spent</div>
+              <div id="playtimeHours" class="playtime-number font-extrabold font-sans text-white mt-5">${fmtNum(totalHours)}</div>
+              <div class="text-xs sm:text-sm font-mono uppercase tracking-[0.28em] text-emerald-200 mt-3">hours here</div>
+              <div class="text-[11px] text-slate-400 mt-4">${escapeHtml(t.time_of_day_vibe || 'Explorer')} · YOUR KIND OF PLACE</div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
+                <div class="text-xs text-slate-400">Days Active</div>
+                <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.days_active)}</div>
               </div>
-            </button>
-          `;
-        })
-        .join('');
-
-      gridEl.querySelectorAll('canvas.greeting-face').forEach((cvs) => {
-        renderSkinFaceToCanvas(cvs, cvs.getAttribute('data-skin'), true);
-      });
-
-      gridEl.querySelectorAll('button.greeting-chip').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          launchPlayerRecap(btn.getAttribute('data-uuid'));
-        });
-      });
-    }
-
-    // =========================================================================
-    // 6. STORY CARD RENDERERS (Non-competitive, personal & quirky)
-    // =========================================================================
-    function renderProgressBars() {
-      const barsEl = document.getElementById('progressBars');
-      barsEl.style.gridTemplateColumns = `repeat(${CARDS.length}, minmax(0, 1fr))`;
-      barsEl.innerHTML = CARDS.map((c, idx) => {
-        const done = idx < state.cardIndex;
-        const curr = idx === state.cardIndex;
-        const fillClass = curr
-          ? 'bg-emerald-400'
-          : done
-          ? 'bg-emerald-500/75'
-          : 'bg-slate-800';
-        return `<div class="h-1.5 rounded-full overflow-hidden bg-slate-800/90"><div class="h-full w-full ${fillClass} transition-all duration-200"></div></div>`;
-      }).join('');
-    }
-
-    function buildCalendarHtml(calendarObj) {
-      const entries = Object.entries(calendarObj || {}).sort(([a], [b]) => a.localeCompare(b));
-      const year = Number(state.dataset?.meta?.year) || Number(entries[0]?.[0]?.slice(0, 4)) || 2026;
-      const calMap = new Map(entries.map(([d, secs]) => [d, Number(secs || 0)]));
-      const maxSecs = Math.max(...Array.from(calMap.values()), 1);
-
-      function levelColor(secs) {
-        if (secs <= 0) return 'bg-slate-800/75';
-        const ratio = secs / maxSecs;
-        if (ratio < 0.2) return 'bg-emerald-950 border border-emerald-800/40';
-        if (ratio < 0.45) return 'bg-emerald-800/80';
-        if (ratio < 0.75) return 'bg-emerald-600';
-        return 'bg-emerald-400';
-      }
-
-      const weekdays = ['M', 'T', 'W', 'T', 'F', 'S', 'S']
-        .map((day) => `<span>${day}</span>`)
-        .join('');
-      const months = Array.from({ length: 12 }, (_, month) => {
-        const firstWeekday = new Date(Date.UTC(year, month, 1)).getUTCDay();
-        const leadingDays = (firstWeekday + 6) % 7;
-        const daysInMonth = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
-        const cells = [];
-
-        for (let i = 0; i < leadingDays; i += 1) {
-          cells.push('<span class="calendar-empty"></span>');
-        }
-        for (let day = 1; day <= daysInMonth; day += 1) {
-          const isoDate = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
-          const seconds = calMap.get(isoDate) || 0;
-          const activity = seconds > 0 ? `${Math.round(seconds / 60)} minutes played` : 'No playtime';
-          cells.push(
-            `<span class="calendar-day ${seconds > 0 ? '' : 'inactive'} ${levelColor(seconds)}" title="${isoDate}: ${activity}" aria-label="${isoDate}: ${activity}">${day}</span>`
-          );
-        }
-
-        const monthName = new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' })
-          .format(new Date(Date.UTC(year, month, 1)));
-        return `
-          <section class="calendar-month">
-            <h3 class="text-[9px] sm:text-[10px] font-mono uppercase tracking-wider text-slate-300 mb-1">${monthName}</h3>
-            <div class="calendar-weekdays">${weekdays}</div>
-            <div class="calendar-days">${cells.join('')}</div>
-          </section>
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
+                <div class="text-xs text-slate-400">Sessions</div>
+                <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.session_count)}</div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
+                <div class="text-xs text-slate-400">Avg Session</div>
+                <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.avg_session_minutes)}<span class="text-xs font-medium text-slate-400">m</span></div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
+                <div class="text-xs text-slate-400">Crashes Survived</div>
+                <div class="text-3xl font-extrabold font-sans tabular-nums text-amber-300 mt-1">${fmtNum(t.crashes_survived)}</div>
+              </div>
+            </div>
+          </div>
         `;
-      }).join('');
-
-      return `
-        <div class="calendar-grid" aria-label="${year} activity calendar">${months}</div>
-      `;
-    }
-
-    function renderSlide(player) {
-      const slideEl = document.getElementById('slideContent');
-      slideEl.classList.remove('card-animate');
-      void slideEl.offsetWidth; // trigger reflow for smooth card entrance
-      slideEl.classList.add('card-animate');
-
-      if (!player) {
-        slideEl.innerHTML = `<div class="text-center text-slate-400 text-sm">No player data available.</div>`;
-        return;
+        animatePlaytimeHours(totalHours);
+        break;
       }
 
-      const card = CARDS[state.cardIndex];
-      document.getElementById('cardStage').dataset.card = card.id;
-      const year = state.dataset?.meta?.year || 2026;
-      const t = player.time || {};
-      const cb = player.crafting_and_blocks || {};
-      const tr = player.travel || {};
-      const cd = player.combat_and_deaths || {};
-      const adv = player.advancements || {};
-      const soc = player.social_and_commands || {};
-      const arch = player.archetype || { title: 'Explorer', tagline: 'A year in the world.' };
-
-      switch (card.id) {
-        case 'intro': {
-          slideEl.innerHTML = `
-            <div class="text-center space-y-7">
-              <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200 text-[11px] font-mono tracking-[0.18em]">
-                <span>${year} · YOUR STORY</span>
-              </div>
-              <div class="flex justify-center">
-                <canvas id="introSkinCanvas" width="160" height="160" class="w-32 h-32 sm:w-40 sm:h-40 pixelated bg-slate-800 border-2 border-emerald-300/40 shadow-2xl shadow-emerald-950/60"></canvas>
-              </div>
-              <div class="space-y-1.5">
-                <p class="text-[11px] uppercase tracking-[0.3em] text-emerald-200/70">This one is yours</p>
-                <h2 class="text-4xl sm:text-6xl font-black text-white tracking-[-0.06em]">${escapeHtml(player.username)}</h2>
-              </div>
-              <div class="max-w-lg mx-auto rounded-2xl bg-white/[0.04] border border-white/10 p-5">
-                <div class="text-[10px] font-mono text-amethyst uppercase tracking-[0.22em] mb-2">Your world remembers you as</div>
-                <div class="text-2xl sm:text-3xl font-black text-white">${escapeHtml(arch.title)}</div>
-                <p class="text-sm text-slate-300/80 mt-1.5">${escapeHtml(arch.tagline)}</p>
-              </div>
-            </div>
-          `;
-          renderSkinFaceToCanvas(document.getElementById('introSkinCanvas'), player.skin, true);
-          break;
-        }
-
-        case 'time': {
-          const totalHours = Math.floor((Number(t.playtime_seconds) || 0) / 3600);
-          slideEl.innerHTML = `
-            <div class="time-slide space-y-5">
+      case 'calendar': {
+        slideEl.innerHTML = `
+          <div class="space-y-4">
+            <div class="calendar-header flex items-center justify-between gap-2">
               <div>
-                <p class="text-xs font-mono text-emerald-400 uppercase tracking-[0.2em]">Time & Presence</p>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">A year inside your world</h2>
+                <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Calendar Heatmap</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Your ${year} Activity Grid</h2>
               </div>
-
-              <div class="rounded-3xl bg-gradient-to-br from-emerald-400/15 via-teal-500/5 to-transparent border border-emerald-300/20 p-5 sm:p-8 text-center">
-                <div class="text-[10px] font-mono uppercase tracking-[0.28em] text-emerald-200/70">You spent</div>
-                <div id="playtimeHours" class="playtime-number font-extrabold font-sans text-white mt-5">${fmtNum(totalHours)}</div>
-                <div class="text-xs sm:text-sm font-mono uppercase tracking-[0.28em] text-emerald-200 mt-3">hours here</div>
-                <div class="text-[11px] text-slate-400 mt-4">${escapeHtml(t.time_of_day_vibe || 'Explorer')} · YOUR KIND OF PLACE</div>
-              </div>
-
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Days Active</div>
-                  <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.days_active)}</div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Sessions</div>
-                  <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.session_count)}</div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Avg Session</div>
-                  <div class="text-3xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(t.avg_session_minutes)}<span class="text-xs font-medium text-slate-400">m</span></div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Crashes Survived</div>
-                  <div class="text-3xl font-extrabold font-sans tabular-nums text-amber-300 mt-1">${fmtNum(t.crashes_survived)}</div>
-                </div>
+              <div class="calendar-streak rounded-xl bg-obsidian/80 border border-slate-800 px-3.5 py-2 text-right">
+                <div class="calendar-streak-label text-[11px] text-slate-400">Streak</div>
+                <div class="calendar-streak-value text-3xl font-extrabold font-sans tabular-nums text-emerald-300">${fmtNum(t.best_streak_days)}<span class="text-xs font-medium text-slate-400"> days</span></div>
               </div>
             </div>
-          `;
-          animatePlaytimeHours(totalHours);
-          break;
-        }
+            ${buildCalendarHtml(t.calendar)}
+          </div>
+        `;
+        break;
+      }
 
-        case 'calendar': {
-          slideEl.innerHTML = `
-            <div class="space-y-4">
-              <div class="calendar-header flex items-center justify-between gap-2">
+      case 'blocks': {
+        const mined = Number(cb.total_mined || 0);
+        const placed = Number(cb.total_placed || 0);
+        const totalShaped = mined + placed;
+        const netDelta = placed - mined;
+        const netLabel = netDelta >= 0
+          ? `+${fmtNum(netDelta)} net placed`
+          : `-${fmtNum(Math.abs(netDelta))} net excavated`;
+        const topBlock = cb.most_mined_block || {};
+        const topTool = cb.most_used_tool || {};
+
+        slideEl.innerHTML = `
+          <div class="space-y-4 sm:space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <p class="text-[11px] font-mono text-sculk uppercase tracking-[0.22em]">Blocks & Tools · Terrain & Architecture</p>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">Shaping & Mining the World</h2>
+              </div>
+              <span class="hidden sm:inline-flex items-center px-3 py-1 rounded-full bg-teal-400/10 border border-teal-300/20 text-teal-200 text-[11px] font-mono">
+                ${escapeHtml(netLabel)}
+              </span>
+            </div>
+
+            <div class="blocks-hero-card relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal-400/20 via-emerald-500/10 to-slate-950/80 border border-teal-300/25 p-5 sm:p-7 shadow-xl shadow-teal-950/30">
+              <div class="relative flex flex-col sm:flex-row sm:items-end justify-between gap-3">
                 <div>
-                  <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Calendar Heatmap</p>
-                  <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Your ${year} Activity Grid</h2>
-                </div>
-                <div class="calendar-streak rounded-xl bg-obsidian/80 border border-slate-800 px-3.5 py-2 text-right">
-                  <div class="calendar-streak-label text-[11px] text-slate-400">Streak</div>
-                  <div class="calendar-streak-value text-3xl font-extrabold font-sans tabular-nums text-emerald-300">${fmtNum(t.best_streak_days)}<span class="text-xs font-medium text-slate-400"> days</span></div>
-                </div>
-              </div>
-              ${buildCalendarHtml(t.calendar)}
-            </div>
-          `;
-          break;
-        }
-
-        case 'blocks': {
-          const topBlock = cb.most_mined_block || {};
-          const topTool = cb.most_used_tool || {};
-          slideEl.innerHTML = `
-            <div class="space-y-5">
-              <div>
-                <p class="text-xs font-mono text-sculk uppercase tracking-wider">Blocks & Tools</p>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Shaping & Mining the World</h2>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4">
-                  <div class="text-xs text-slate-400">Blocks Mined</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(cb.total_mined)}</div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4">
-                  <div class="text-xs text-slate-400">Blocks Placed</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(cb.total_placed)}</div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4">
-                  <div class="text-xs text-slate-400">Tools Broken</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-amber-300 mt-1">${fmtNum(cb.tools_broken)}</div>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex items-center gap-3.5">
-                  ${iconHtml(topBlock.icon, topBlock.name || 'Block', 'w-14 h-14', topBlock.id, 'block')}
-                  <div class="min-w-0">
-                    <div class="text-xs text-slate-400">Most Mined Block</div>
-                    <div class="font-bold text-base text-white truncate">${escapeHtml(topBlock.name || 'None')}</div>
-                    <div class="text-xs font-mono text-emerald-400 mt-0.5">${fmtNum(topBlock.count)} broken</div>
+                  <div class="text-[10px] sm:text-xs font-mono uppercase tracking-[0.24em] text-teal-200/80">Total World-Shaping Footprint</div>
+                  <div class="blocks-hero-stat font-black font-sans tabular-nums text-white mt-2">${fmtNum(totalShaped)}</div>
+                  <div class="text-xs sm:text-sm text-slate-300/85 mt-2">
+                    Carved, quarried, and laid down across ${year} to reshape the landscape.
                   </div>
                 </div>
-
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex items-center gap-3.5">
-                  ${iconHtml(topTool.icon, topTool.name || 'Tool', 'w-14 h-14', topTool.id, 'item')}
-                  <div class="min-w-0">
-                    <div class="text-xs text-slate-400">Most Used Tool</div>
-                    <div class="font-bold text-base text-white truncate">${escapeHtml(topTool.name || 'None')}</div>
-                    <div class="text-xs font-mono text-sculk mt-0.5">${fmtNum(topTool.count)} uses</div>
-                  </div>
+                <div class="sm:text-right shrink-0">
+                  <span class="inline-block px-3 py-1 rounded-xl bg-black/30 border border-white/10 text-[11px] font-mono text-teal-200">
+                    ${escapeHtml(netLabel)}
+                  </span>
                 </div>
               </div>
             </div>
-          `;
-          break;
-        }
 
-        case 'travel': {
-          const modes = Object.entries(tr.by_mode_blocks || {})
-            .map(([mode, blocks]) => [mode, Number(blocks || 0)])
-            .filter(([, blocks]) => blocks > 0)
-            .sort(([, a], [, b]) => b - a);
-          const topModes = modes.slice(0, 4);
-          const maxMode = topModes.length ? topModes[0][1] : 1;
+            <div class="blocks-stats-grid grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+              <div class="rounded-2xl bg-obsidian/85 border border-teal-500/20 p-4 sm:p-5">
+                <div class="text-xs font-mono uppercase tracking-wider text-teal-300/80">Blocks Mined</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(mined)}</div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/85 border border-emerald-500/20 p-4 sm:p-5">
+                <div class="text-xs font-mono uppercase tracking-wider text-emerald-300/80">Blocks Placed</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(placed)}</div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/85 border border-amber-500/20 p-4 sm:p-5">
+                <div class="text-xs font-mono uppercase tracking-wider text-amber-300/80">Tools Broken</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-amber-300 mt-1">${fmtNum(cb.tools_broken)}</div>
+              </div>
+            </div>
 
-          const modeRows = topModes.length
-            ? topModes
-                .map(([mode, blocks]) => {
-                  const pct = Math.max(4, Math.round((blocks / maxMode) * 100));
-                  const label = mode.replace(/_/g, ' ');
-                  return `
-                    <div class="space-y-1">
-                      <div class="flex items-center justify-between text-xs">
-                        <span class="capitalize font-medium text-slate-200">${escapeHtml(label)}</span>
-                        <span class="font-mono text-slate-400">${fmtNum(blocks)} blocks</span>
-                      </div>
-                      <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
-                        <div class="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400" style="width: ${pct}%"></div>
-                      </div>
+            <div class="blocks-spotlights-grid grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+              <div class="rounded-2xl bg-gradient-to-br from-slate-900/95 to-obsidian border border-emerald-400/20 p-4 sm:p-5 flex items-center gap-4 shadow-lg shadow-emerald-950/20">
+                ${iconHtml(topBlock.icon, topBlock.name || 'Block', 'w-14 h-14 sm:w-16 sm:h-16', topBlock.id, 'block')}
+                <div class="min-w-0">
+                  <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-emerald-300/80">Signature Quarry Block</div>
+                  <div class="font-extrabold text-base sm:text-lg text-white truncate mt-0.5">${escapeHtml(topBlock.name || 'None')}</div>
+                  <div class="text-xs sm:text-sm font-mono text-emerald-400 mt-0.5">${fmtNum(topBlock.count)} broken</div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-gradient-to-br from-slate-900/95 to-obsidian border border-teal-400/20 p-4 sm:p-5 flex items-center gap-4 shadow-lg shadow-teal-950/20">
+                ${iconHtml(topTool.icon, topTool.name || 'Tool', 'w-14 h-14 sm:w-16 sm:h-16', topTool.id, 'item')}
+                <div class="min-w-0">
+                  <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-teal-300/80">Workhorse Instrument</div>
+                  <div class="font-extrabold text-base sm:text-lg text-white truncate mt-0.5">${escapeHtml(topTool.name || 'None')}</div>
+                  <div class="text-xs sm:text-sm font-mono text-sculk mt-0.5">${fmtNum(topTool.count)} uses</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        break;
+      }
+
+      case 'travel': {
+        const totalBlocks = Number(tr.total_blocks || 0);
+        const modes = Object.entries(tr.by_mode_blocks || {})
+          .map(([mode, blocks]) => [mode, Number(blocks || 0)])
+          .filter(([, blocks]) => blocks > 0)
+          .sort(([, a], [, b]) => b - a);
+        const topModes = modes.slice(0, 4);
+        const maxMode = topModes.length ? topModes[0][1] : 1;
+        const denom = totalBlocks > 0 ? totalBlocks : modes.reduce((acc, [, b]) => acc + b, 0) || 1;
+        const leadModeName = topModes.length ? topModes[0][0].replace(/_/g, ' ') : 'every path';
+
+        const modeRows = topModes.length
+          ? topModes
+              .map(([mode, blocks]) => {
+                const pctBar = Math.max(5, Math.round((blocks / maxMode) * 100));
+                const sharePct = ((blocks / denom) * 100).toFixed(1);
+                const label = mode.replace(/_/g, ' ');
+                return `
+                  <div class="space-y-1.5">
+                    <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+                      <span class="capitalize font-semibold text-slate-100">${escapeHtml(label)}</span>
+                      <span class="font-mono text-xs text-blue-200/85 tabular-nums">${fmtNum(blocks)} blks <span class="text-slate-400">(${sharePct}%)</span></span>
                     </div>
-                  `;
-                })
-                .join('')
-            : `<div class="text-xs text-slate-400 py-4 text-center">No travel distance recorded.</div>`;
+                    <div class="h-2.5 rounded-full bg-slate-800/90 overflow-hidden">
+                      <div class="h-full rounded-full bg-gradient-to-r from-sky-400 via-blue-400 to-teal-300" style="width: ${pctBar}%"></div>
+                    </div>
+                  </div>
+                `;
+              })
+              .join('')
+          : `<div class="text-xs text-slate-400 py-4 text-center">No travel distance recorded.</div>`;
 
-          slideEl.innerHTML = `
-            <div class="space-y-4">
-              <div class="flex flex-wrap items-end justify-between gap-2">
-                <div>
-                  <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Travel</p>
-                  <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Distance Across Dimensions</h2>
+        slideEl.innerHTML = `
+          <div class="space-y-4 sm:space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <p class="text-[11px] font-mono text-sky-300 uppercase tracking-[0.22em]">Travel · Horizons & Dimensions</p>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">Sweeping Across the World</h2>
+              </div>
+              <span class="hidden sm:inline-flex items-center px-3 py-1 rounded-full bg-blue-400/10 border border-blue-300/20 text-blue-200 text-[11px] font-mono capitalize">
+                Led by ${escapeHtml(leadModeName)}
+              </span>
+            </div>
+
+            <div class="travel-hero-card rounded-3xl bg-gradient-to-br from-blue-500/20 via-sky-500/10 to-slate-950/85 border border-blue-300/25 p-5 sm:p-7 shadow-xl shadow-blue-950/30">
+              <div class="text-[10px] sm:text-xs font-mono uppercase tracking-[0.26em] text-sky-200/80">A long way from spawn · ${fmtNum(modes.length)} movement modes</div>
+              <div class="travel-hero-stat font-black font-sans tabular-nums text-white mt-3">${fmtNum(totalBlocks)}</div>
+              <div class="text-xs sm:text-sm font-mono uppercase tracking-[0.2em] text-blue-100/75 mt-3">blocks traveled across overworld, nether &amp; end</div>
+            </div>
+
+            <div class="travel-modes-card rounded-2xl bg-white/[0.04] border border-white/10 p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.18em] text-slate-400">
+                <span>Primary Modes of Motion</span>
+                <span>Share of Journey</span>
+              </div>
+              ${modeRows}
+            </div>
+          </div>
+        `;
+        break;
+      }
+
+      case 'combat': {
+        const mob = cd.most_killed_mob || {};
+        const msgs = Array.isArray(cd.sample_death_messages) ? cd.sample_death_messages.slice(0, 3) : [];
+        slideEl.innerHTML = `
+          <div class="space-y-4">
+            <div>
+              <p class="text-xs font-mono text-amethyst uppercase tracking-wider">Combat, Deaths & Advancements</p>
+              <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Encounters & Milestones</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex items-center gap-3.5">
+                ${iconHtml(mob.icon, mob.name || 'Mob', 'w-12 h-12', mob.id, 'entity')}
+                <div class="min-w-0">
+                  <div class="text-xs text-slate-400">Most Encountered Target</div>
+                  <div class="font-bold text-base text-white truncate">${escapeHtml(mob.name || 'None')}</div>
+                  <div class="text-xs font-mono text-emerald-400">${fmtNum(mob.count)} recorded</div>
                 </div>
               </div>
 
-              <div class="rounded-3xl bg-gradient-to-br from-blue-500/15 via-slate-900/50 to-transparent border border-blue-300/15 p-5 sm:p-6">
-                <div class="text-[10px] font-mono uppercase tracking-[0.24em] text-blue-200/70">A long way from spawn</div>
-                <div class="hero-stat font-extrabold font-sans tabular-nums text-white mt-4">${fmtNum(tr.total_blocks)}</div>
-                <div class="text-xs font-mono uppercase tracking-[0.18em] text-blue-100/60 mt-3">blocks traveled across your world</div>
-              </div>
-
-              <div class="rounded-2xl bg-white/[0.035] border border-white/10 p-4 space-y-2.5">
-                ${modeRows}
+              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4">
+                <div class="text-xs text-slate-400">Total Deaths</div>
+                <div class="text-5xl font-extrabold font-sans tabular-nums text-rose-300 mt-0.5">${fmtNum(cd.total_deaths)}</div>
+                <div class="text-xs text-slate-400 mt-1 truncate">
+                  Top cause: <span class="text-slate-200 font-mono">${escapeHtml(cd.top_death_cause || 'none')}</span>
+                  ${cd.top_killer_entity ? ` · <span class="text-slate-200">${escapeHtml(cd.top_killer_entity)}</span>` : ''}
+                </div>
               </div>
             </div>
-          `;
-          break;
-        }
 
-        case 'combat': {
-          const mob = cd.most_killed_mob || {};
-          const msgs = Array.isArray(cd.sample_death_messages) ? cd.sample_death_messages.slice(0, 3) : [];
-          slideEl.innerHTML = `
-            <div class="space-y-4">
+            ${
+              msgs.length
+                ? `<div class="rounded-2xl bg-obsidian/70 border border-slate-800/90 p-3.5 space-y-1">
+                    <div class="text-[11px] font-mono text-slate-400 uppercase">Notable Death Log Notes</div>
+                    ${msgs.map((m) => `<div class="text-xs text-slate-300 truncate">• ${escapeHtml(m)}</div>`).join('')}
+                  </div>`
+                : ''
+            }
+
+            <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex flex-wrap items-center justify-between gap-3">
               <div>
-                <p class="text-xs font-mono text-amethyst uppercase tracking-wider">Combat, Deaths & Advancements</p>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Encounters & Milestones</h2>
+                <div class="text-xs text-slate-400">Advancements Unlocked</div>
+                <div class="text-4xl font-extrabold font-sans tabular-nums text-white">${fmtNum(adv.count)}</div>
+                ${adv.first ? `<div class="text-xs text-slate-400 mt-0.5">First: <span class="text-slate-200">${escapeHtml(adv.first.title)}</span></div>` : ''}
               </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex items-center gap-3.5">
-                  ${iconHtml(mob.icon, mob.name || 'Mob', 'w-12 h-12', mob.id, 'entity')}
-                  <div class="min-w-0">
-                    <div class="text-xs text-slate-400">Most Encountered Target</div>
-                    <div class="font-bold text-base text-white truncate">${escapeHtml(mob.name || 'None')}</div>
-                    <div class="text-xs font-mono text-emerald-400">${fmtNum(mob.count)} recorded</div>
-                  </div>
-                </div>
-
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4">
-                  <div class="text-xs text-slate-400">Total Deaths</div>
-                  <div class="text-5xl font-extrabold font-sans tabular-nums text-rose-300 mt-0.5">${fmtNum(cd.total_deaths)}</div>
-                  <div class="text-xs text-slate-400 mt-1 truncate">
-                    Top cause: <span class="text-slate-200 font-mono">${escapeHtml(cd.top_death_cause || 'none')}</span>
-                    ${cd.top_killer_entity ? ` · <span class="text-slate-200">${escapeHtml(cd.top_killer_entity)}</span>` : ''}
-                  </div>
-                </div>
-              </div>
-
               ${
-                msgs.length
-                  ? `<div class="rounded-2xl bg-obsidian/70 border border-slate-800/90 p-3.5 space-y-1">
-                      <div class="text-[11px] font-mono text-slate-400 uppercase">Notable Death Log Notes</div>
-                      ${msgs.map((m) => `<div class="text-xs text-slate-300 truncate">• ${escapeHtml(m)}</div>`).join('')}
+                adv.rarest
+                  ? `<div class="sm:text-right rounded-xl bg-amethyst/10 border border-amethyst/30 px-3.5 py-2">
+                      <div class="text-[11px] font-mono text-amethyst uppercase">Server-Rare Milestone</div>
+                      <div class="text-sm font-bold text-white">${escapeHtml(adv.rarest.title)}</div>
+                      <div class="text-xs font-mono text-slate-300">Earned by ${fmtNum(adv.rarest.holders_on_server)} ${Number(adv.rarest.holders_on_server) === 1 ? 'player' : 'players'}</div>
                     </div>`
                   : ''
               }
+            </div>
+          </div>
+        `;
+        break;
+      }
 
-              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-4 flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <div class="text-xs text-slate-400">Advancements Unlocked</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-white">${fmtNum(adv.count)}</div>
-                  ${adv.first ? `<div class="text-xs text-slate-400 mt-0.5">First: <span class="text-slate-200">${escapeHtml(adv.first.title)}</span></div>` : ''}
-                </div>
-                ${
-                  adv.rarest
-                    ? `<div class="sm:text-right rounded-xl bg-amethyst/10 border border-amethyst/30 px-3.5 py-2">
-                        <div class="text-[11px] font-mono text-amethyst uppercase">Server-Rare Milestone</div>
-                        <div class="text-sm font-bold text-white">${escapeHtml(adv.rarest.title)}</div>
-                        <div class="text-xs font-mono text-slate-300">Earned by ${fmtNum(adv.rarest.holders_on_server)} ${Number(adv.rarest.holders_on_server) === 1 ? 'player' : 'players'}</div>
-                      </div>`
-                    : ''
-                }
+      case 'social': {
+        const cmds = Array.isArray(soc.top_commands) ? soc.top_commands.slice(0, 5) : [];
+        const whisper = soc.top_whisper_target;
+        const coOnline = soc.top_co_online_player;
+        slideEl.innerHTML = `
+          <div class="max-w-3xl mx-auto w-full space-y-4 sm:space-y-5">
+            <div class="text-center">
+              <p class="text-[11px] font-mono text-goldMC uppercase tracking-[0.22em]">Social, Commands &amp; Quirks</p>
+              <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Connections &amp; Little Habits</h2>
+            </div>
+
+            <div class="social-top-grid grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4">
+              <div class="rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center flex flex-col justify-center">
+                <div class="text-xs text-slate-400">Chat Messages</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-white mt-1.5">${fmtNum(soc.chat_messages)}</div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center flex flex-col justify-center">
+                <div class="text-xs text-slate-400">Waypoints</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-white mt-1.5">${fmtNum(soc.waypoints_created)}</div>
+                <div class="text-[11px] text-slate-400 truncate mt-1">${escapeHtml(soc.favorite_waypoint_dimension || '—')}</div>
+              </div>
+              <div class="rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center flex flex-col justify-center">
+                <div class="text-xs text-slate-400">Pictures Taken</div>
+                <div class="text-3xl sm:text-4xl font-extrabold font-sans tabular-nums text-emerald-400 mt-1.5">${fmtNum(soc.pictures_taken)}</div>
               </div>
             </div>
-          `;
-          break;
-        }
 
-        case 'social': {
-          const cmds = Array.isArray(soc.top_commands) ? soc.top_commands.slice(0, 5) : [];
-          const whisper = soc.top_whisper_target;
-          const coOnline = soc.top_co_online_player;
-          slideEl.innerHTML = `
-            <div class="space-y-4">
-              <div>
-                <p class="text-xs font-mono text-goldMC uppercase tracking-wider">Social, Commands & Quirks</p>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Connections & Little Habits</h2>
-              </div>
-
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Chat Messages</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(soc.chat_messages)}</div>
-                </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Waypoints</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-white mt-1">${fmtNum(soc.waypoints_created)}</div>
-                  <div class="text-[11px] text-slate-400 truncate">${escapeHtml(soc.favorite_waypoint_dimension || '—')}</div>
-                </div>
-                <div class="col-span-2 sm:col-span-1 rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Pictures Taken</div>
-                  <div class="text-4xl font-extrabold font-sans tabular-nums text-emerald-400 mt-1">${fmtNum(soc.pictures_taken)}</div>
+            <div class="social-mid-grid grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+              <div class="rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center flex flex-col justify-center">
+                <div class="text-xs text-slate-400">Most Whispered</div>
+                <div class="font-bold text-base sm:text-lg text-white mt-1.5 truncate">
+                  ${whisper ? `${escapeHtml(whisper.username)} <span class="text-xs font-mono text-amber-300">(${fmtNum(whisper.count)})</span>` : 'None recorded'}
                 </div>
               </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Most Whispered</div>
-                  <div class="font-bold text-base text-white mt-0.5">
-                    ${whisper ? `${escapeHtml(whisper.username)} <span class="text-xs font-mono text-slate-400">(${fmtNum(whisper.count)})</span>` : 'None recorded'}
-                  </div>
+              <div class="rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center flex flex-col justify-center">
+                <div class="text-xs text-slate-400">Most Time Online Together</div>
+                <div class="font-bold text-base sm:text-lg text-white mt-1.5 truncate">
+                  ${coOnline ? `${escapeHtml(coOnline.username)} <span class="text-xs font-mono text-emerald-400">(${fmtNum(coOnline.overlap_minutes)}m)</span>` : 'None recorded'}
                 </div>
-                <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                  <div class="text-xs text-slate-400">Most Time Online Together</div>
-                  <div class="font-bold text-base text-white mt-0.5">
-                    ${coOnline ? `${escapeHtml(coOnline.username)} <span class="text-xs font-mono text-emerald-400">(${fmtNum(coOnline.overlap_minutes)}m)</span>` : 'None recorded'}
-                  </div>
-                </div>
-              </div>
-
-              <div class="rounded-2xl bg-obsidian/80 border border-slate-800 p-3.5">
-                <div class="text-xs text-slate-400 mb-2">Frequent Commands</div>
-                ${
-                  cmds.length
-                    ? `<div class="flex flex-wrap gap-2">
-                        ${cmds.map((c) => `<span class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs font-mono text-slate-200">/${escapeHtml(c.command)} <span class="text-emerald-400">×${fmtNum(c.count)}</span></span>`).join('')}
-                      </div>`
-                    : `<div class="text-xs text-slate-500">No commands logged.</div>`
-                }
               </div>
             </div>
-          `;
-          break;
-        }
 
-        case 'poster':
-        default: {
-          slideEl.innerHTML = `
-            <div class="text-center space-y-5">
-              <div>
-                <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Shareable Keepsake</p>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">${escapeHtml(player.username)}'s ${year} Poster</h2>
-                <p class="text-xs sm:text-sm text-slate-400 mt-1">Export a clean summary card with your skin head, archetype, and highlights.</p>
-              </div>
+            <div class="social-commands-card rounded-2xl bg-obsidian/85 border border-slate-800 p-4 sm:p-5 text-center">
+              <div class="text-xs text-slate-400 mb-3">Frequent Commands</div>
+              ${
+                cmds.length
+                  ? `<div class="flex flex-wrap items-center justify-center gap-2.5">
+                      ${cmds.map((c) => `<span class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700/80 text-xs font-mono text-slate-200">/${escapeHtml(c.command)} <span class="text-emerald-400">×${fmtNum(c.count)}</span></span>`).join('')}
+                    </div>`
+                  : `<div class="text-xs text-slate-500">No commands logged.</div>`
+              }
+            </div>
+          </div>
+        `;
+        break;
+      }
 
-              <div class="poster-preview w-full max-w-md mx-auto min-w-0 rounded-2xl bg-gradient-to-b from-slate-900 to-obsidian border border-slate-700/80 p-5 text-left space-y-4 shadow-xl">
-                <div class="flex items-center gap-3.5">
-                  <canvas id="posterPreviewHeadCanvas" width="64" height="64" class="w-16 h-16 pixelated bg-slate-800 border border-emerald-500/40 shrink-0"></canvas>
-                  <div class="min-w-0">
-                    <div class="text-xs font-mono text-amethyst">${escapeHtml(arch.title)}</div>
-                    <div class="text-xl font-extrabold text-white truncate">${escapeHtml(player.username)}</div>
-                    <div class="text-xs text-slate-400 truncate">${escapeHtml(arch.tagline)}</div>
-                  </div>
-                </div>
+      case 'poster':
+      default: {
+        slideEl.innerHTML = `
+          <div class="text-center space-y-5">
+            <div>
+              <p class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Shareable Keepsake</p>
+              <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">${escapeHtml(player.username)}'s ${year} Poster</h2>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">Export a clean summary card with your skin head, archetype, and highlights.</p>
+            </div>
 
-                <div class="grid grid-cols-2 gap-2.5 text-xs">
-                  <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
-                    <div class="text-slate-400">Playtime</div>
-                    <div class="font-sans font-extrabold tabular-nums text-base text-emerald-400 mt-0.5">${fmtNum(Math.floor((Number(t.playtime_seconds) || 0) / 3600))}h</div>
-                  </div>
-                  <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
-                    <div class="text-slate-400">Active Days</div>
-                    <div class="font-sans font-extrabold tabular-nums text-base text-white mt-0.5">${fmtNum(t.days_active)}d <span class="text-xs font-normal text-slate-400">(${fmtNum(t.best_streak_days)}d streak)</span></div>
-                  </div>
-                  <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
-                    <div class="text-slate-400">Mined / Placed</div>
-                    <div class="font-sans font-extrabold tabular-nums text-sm text-white mt-0.5">${fmtNum(cb.total_mined)} / ${fmtNum(cb.total_placed)}</div>
-                  </div>
-                  <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
-                    <div class="text-slate-400">Advancements / Pics</div>
-                    <div class="font-sans font-extrabold tabular-nums text-sm text-white mt-0.5">${fmtNum(adv.count)} / ${fmtNum(soc.pictures_taken)}</div>
-                  </div>
+            <div class="poster-preview w-full max-w-md mx-auto min-w-0 rounded-2xl bg-gradient-to-b from-slate-900 to-obsidian border border-slate-700/80 p-5 text-left space-y-4 shadow-xl">
+              <div class="flex items-center gap-3.5">
+                <canvas id="posterPreviewHeadCanvas" width="64" height="64" class="w-16 h-16 pixelated bg-slate-800 border border-emerald-500/40 shrink-0"></canvas>
+                <div class="min-w-0">
+                  <div class="text-xs font-mono text-amethyst">${escapeHtml(arch.title)}</div>
+                  <div class="text-xl font-extrabold text-white truncate">${escapeHtml(player.username)}</div>
+                  <div class="text-xs text-slate-400 truncate">${escapeHtml(arch.tagline)}</div>
                 </div>
               </div>
 
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+                  <div class="text-slate-400">Playtime</div>
+                  <div class="font-sans font-extrabold tabular-nums text-base text-emerald-400 mt-0.5">${fmtNum(Math.floor((Number(t.playtime_seconds) || 0) / 3600))}h</div>
+                </div>
+                <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+                  <div class="text-slate-400">Active Days</div>
+                  <div class="font-sans font-extrabold tabular-nums text-base text-white mt-0.5">${fmtNum(t.days_active)}d <span class="text-xs font-normal text-slate-400">(${fmtNum(t.best_streak_days)}d streak)</span></div>
+                </div>
+                <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+                  <div class="text-slate-400">Mined / Placed</div>
+                  <div class="font-sans font-extrabold tabular-nums text-sm text-white mt-0.5">${fmtNum(cb.total_mined)} / ${fmtNum(cb.total_placed)}</div>
+                </div>
+                <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+                  <div class="text-slate-400">Advancements / Pics</div>
+                  <div class="font-sans font-extrabold tabular-nums text-sm text-white mt-0.5">${fmtNum(adv.count)} / ${fmtNum(soc.pictures_taken)}</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="poster-actions flex flex-col sm:flex-row items-center justify-center gap-3">
               <button
                 id="downloadPosterBtn"
                 type="button"
-                class="poster-download inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-sans font-extrabold text-lg shadow-lg shadow-emerald-500/20 transition"
+                class="poster-download w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-sans font-extrabold text-base sm:text-lg shadow-lg shadow-emerald-500/20 transition"
               >
                 Download Poster PNG
               </button>
+              <button
+                id="exitPosterToFrontBtn"
+                type="button"
+                class="poster-exit-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-slate-800/90 hover:bg-slate-700/90 border border-white/15 text-white font-sans font-bold text-sm sm:text-base transition"
+              >
+                Back to Front Page
+              </button>
             </div>
-          `;
-          renderSkinFaceToCanvas(document.getElementById('posterPreviewHeadCanvas'), player.skin, true);
-          document.getElementById('downloadPosterBtn')?.addEventListener('click', () => {
-            exportPosterPng(player);
-          });
-          break;
-        }
+          </div>
+        `;
+        renderSkinFaceToCanvas(document.getElementById('posterPreviewHeadCanvas'), player.skin, true);
+        document.getElementById('downloadPosterBtn')?.addEventListener('click', () => {
+          exportPosterPng(player);
+        });
+        document.getElementById('exitPosterToFrontBtn')?.addEventListener('click', () => {
+          exitToFrontPage();
+        });
+        break;
       }
     }
+  }
 
-    // =========================================================================
-    // 7. POSTER PNG EXPORT ON HTML5 CANVAS (CORS-safe local rendering)
-    // =========================================================================
-    function roundRectPath(ctx, x, y, w, h, r) {
-      const radius = Math.min(r, w / 2, h / 2);
-      ctx.beginPath();
-      ctx.moveTo(x + radius, y);
-      ctx.arcTo(x + w, y, x + w, y + h, radius);
-      ctx.arcTo(x + w, y + h, x, y + h, radius);
-      ctx.arcTo(x, y + h, x, y, radius);
-      ctx.arcTo(x, y, x + w, y, radius);
-      ctx.closePath();
-    }
+  // =========================================================================
+  // 7. POSTER PNG EXPORT ON HTML5 CANVAS (CORS-safe local rendering)
+  // =========================================================================
+  function roundRectPath(ctx, x, y, w, h, r) {
+    const radius = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.arcTo(x + w, y, x + w, y + h, radius);
+    ctx.arcTo(x + w, y + h, x, y + h, radius);
+    ctx.arcTo(x, y + h, x, y, radius);
+    ctx.arcTo(x, y, x + w, y, radius);
+    ctx.closePath();
+  }
 
-    function exportPosterPng(player) {
-      try {
-        const canvas = document.getElementById('posterExportCanvas');
-        const ctx = canvas.getContext('2d');
-        const W = canvas.width;
-        const H = canvas.height;
-        const year = state.dataset?.meta?.year || 2026;
+  function exportPosterPng(player) {
+    try {
+      const canvas = document.getElementById('posterExportCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width;
+      const H = canvas.height;
+      const year = state.dataset?.meta?.year || 2026;
 
-        // Background gradient
-        const grad = ctx.createLinearGradient(0, 0, W, H);
-        grad.addColorStop(0, '#0b0e14');
-        grad.addColorStop(0.55, '#121a28');
-        grad.addColorStop(1, '#0d151f');
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, W, H);
+      const grad = ctx.createLinearGradient(0, 0, W, H);
+      grad.addColorStop(0, '#0b0e14');
+      grad.addColorStop(0.55, '#121a28');
+      grad.addColorStop(1, '#0d151f');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
 
-        // Decorative border card
-        roundRectPath(ctx, 48, 48, W - 96, H - 96, 36);
-        ctx.fillStyle = 'rgba(20, 28, 42, 0.92)';
+      roundRectPath(ctx, 48, 48, W - 96, H - 96, 36);
+      ctx.fillStyle = 'rgba(20, 28, 42, 0.92)';
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = 'rgba(34, 197, 94, 0.35)';
+      ctx.stroke();
+
+      ctx.fillStyle = '#4ade80';
+      ctx.font = 'bold 24px "JetBrains Mono", monospace';
+      ctx.fillText(`MINECRAFT SMP WRAPPED · ${year}`, 96, 126);
+
+      const headCanvas = document.createElement('canvas');
+      headCanvas.width = 128;
+      headCanvas.height = 128;
+      renderSkinFaceToCanvas(headCanvas, player.skin, true);
+      ctx.save();
+      roundRectPath(ctx, 96, 162, 144, 144, 24);
+      ctx.clip();
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(headCanvas, 96, 162, 144, 144);
+      ctx.restore();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '800 54px Inter, sans-serif';
+      ctx.fillText(String(player.username || 'Player'), 270, 222);
+
+      const archTitle = player.archetype?.title || 'Explorer';
+      const archTag = player.archetype?.tagline || '';
+      ctx.fillStyle = '#c084fc';
+      ctx.font = 'bold 28px "JetBrains Mono", monospace';
+      ctx.fillText(archTitle, 270, 270);
+
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '22px Inter, sans-serif';
+      ctx.fillText(archTag.slice(0, 56), 270, 308);
+
+      const t = player.time || {};
+      const cb = player.crafting_and_blocks || {};
+      const tr = player.travel || {};
+      const adv = player.advancements || {};
+      const soc = player.social_and_commands || {};
+
+      const tiles = [
+        { label: 'PLAYTIME', value: String(t.playtime_formatted || '0:00'), accent: '#4ade80' },
+        { label: 'DAYS ACTIVE', value: `${fmtNum(t.days_active)} (${fmtNum(t.best_streak_days)}d streak)`, accent: '#f8fafc' },
+        { label: 'BLOCKS MINED', value: fmtNum(cb.total_mined), accent: '#2dd4bf' },
+        { label: 'BLOCKS PLACED', value: fmtNum(cb.total_placed), accent: '#f8fafc' },
+        { label: 'DISTANCE TRAVELED', value: `${fmtNum(tr.total_blocks)} blks`, accent: '#f8fafc' },
+        { label: 'ADVANCEMENTS / PICS', value: `${fmtNum(adv.count)} / ${fmtNum(soc.pictures_taken)}`, accent: '#eab308' },
+      ];
+
+      const startX = 96;
+      const startY = 360;
+      const colW = 424;
+      const rowH = 185;
+      const gap = 40;
+
+      tiles.forEach((tile, i) => {
+        const col = i % 2;
+        const row = Math.floor(i / 2);
+        const x = startX + col * (colW + gap);
+        const y = startY + row * (rowH + gap);
+
+        roundRectPath(ctx, x, y, colW, rowH, 24);
+        ctx.fillStyle = 'rgba(11, 14, 20, 0.85)';
         ctx.fill();
-        ctx.lineWidth = 3;
-        ctx.strokeStyle = 'rgba(34, 197, 94, 0.35)';
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = 'rgba(51, 65, 85, 0.8)';
         ctx.stroke();
 
-        // Top tag
-        ctx.fillStyle = '#4ade80';
-        ctx.font = 'bold 24px "JetBrains Mono", monospace';
-        ctx.fillText(`MINECRAFT SMP WRAPPED · ${year}`, 96, 126);
-
-        // Skin head square
-        const headCanvas = document.createElement('canvas');
-        headCanvas.width = 128;
-        headCanvas.height = 128;
-        renderSkinFaceToCanvas(headCanvas, player.skin, true);
-        ctx.save();
-        roundRectPath(ctx, 96, 162, 144, 144, 24);
-        ctx.clip();
-        ctx.imageSmoothingEnabled = false;
-        ctx.drawImage(headCanvas, 96, 162, 144, 144);
-        ctx.restore();
-
-        // Username & Archetype
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '800 54px Inter, sans-serif';
-        ctx.fillText(String(player.username || 'Player'), 270, 222);
-
-        const archTitle = player.archetype?.title || 'Explorer';
-        const archTag = player.archetype?.tagline || '';
-        ctx.fillStyle = '#c084fc';
-        ctx.font = 'bold 28px "JetBrains Mono", monospace';
-        ctx.fillText(archTitle, 270, 270);
-
         ctx.fillStyle = '#94a3b8';
-        ctx.font = '22px Inter, sans-serif';
-        ctx.fillText(archTag.slice(0, 56), 270, 308);
+        ctx.font = 'bold 20px "JetBrains Mono", monospace';
+        ctx.fillText(tile.label, x + 28, y + 54);
 
-        // Stat tiles
-        const t = player.time || {};
-        const cb = player.crafting_and_blocks || {};
-        const tr = player.travel || {};
-        const adv = player.advancements || {};
-        const soc = player.social_and_commands || {};
+        ctx.fillStyle = tile.accent;
+        ctx.font = '800 38px "JetBrains Mono", monospace';
+        ctx.fillText(tile.value.slice(0, 22), x + 28, y + 124);
+      });
 
-        const tiles = [
-          { label: 'PLAYTIME', value: String(t.playtime_formatted || '0:00'), accent: '#4ade80' },
-          { label: 'DAYS ACTIVE', value: `${fmtNum(t.days_active)} (${fmtNum(t.best_streak_days)}d streak)`, accent: '#f8fafc' },
-          { label: 'BLOCKS MINED', value: fmtNum(cb.total_mined), accent: '#2dd4bf' },
-          { label: 'BLOCKS PLACED', value: fmtNum(cb.total_placed), accent: '#f8fafc' },
-          { label: 'DISTANCE TRAVELED', value: `${fmtNum(tr.total_blocks)} blks`, accent: '#f8fafc' },
-          { label: 'ADVANCEMENTS / PICS', value: `${fmtNum(adv.count)} / ${fmtNum(soc.pictures_taken)}`, accent: '#eab308' },
-        ];
+      ctx.fillStyle = '#64748b';
+      ctx.font = '20px "JetBrains Mono", monospace';
+      ctx.fillText('Personal SMP Memory Card · No Leaderboards', 96, H - 86);
 
-        const startX = 96;
-        const startY = 360;
-        const colW = 424;
-        const rowH = 185;
-        const gap = 40;
+      const dataUrl = canvas.toDataURL('image/png');
+      const link = document.createElement('a');
+      link.download = `${(player.username || 'player').toLowerCase()}-smp-wrapped-${year}.png`;
+      link.href = dataUrl;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
 
-        tiles.forEach((tile, i) => {
-          const col = i % 2;
-          const row = Math.floor(i / 2);
-          const x = startX + col * (colW + gap);
-          const y = startY + row * (rowH + gap);
+      showToast(`Downloaded poster PNG for ${player.username}.`, 'success');
+    } catch (err) {
+      showToast(`Could not export PNG: ${err.message || 'Canvas error'}`, 'error');
+    }
+  }
 
-          roundRectPath(ctx, x, y, colW, rowH, 24);
-          ctx.fillStyle = 'rgba(11, 14, 20, 0.85)';
-          ctx.fill();
-          ctx.lineWidth = 2;
-          ctx.strokeStyle = 'rgba(51, 65, 85, 0.8)';
-          ctx.stroke();
+  // =========================================================================
+  // 8. NAVIGATION & DATA LOADING
+  // =========================================================================
+  function setCardIndex(nextIdx) {
+    const clamped = Math.max(0, Math.min(CARDS.length - 1, nextIdx));
+    state.cardIndex = clamped;
+    renderStoryChrome();
+    renderSlide(getCurrentPlayer());
+  }
 
-          ctx.fillStyle = '#94a3b8';
-          ctx.font = 'bold 20px "JetBrains Mono", monospace';
-          ctx.fillText(tile.label, x + 28, y + 54);
+  function renderStoryChrome() {
+    const player = getCurrentPlayer();
+    renderProgressBars();
 
-          ctx.fillStyle = tile.accent;
-          ctx.font = '800 38px "JetBrains Mono", monospace';
-          ctx.fillText(tile.value.slice(0, 22), x + 28, y + 124);
-        });
+    document.getElementById('headerUsername').textContent = player ? player.username : 'No Player';
+    document.getElementById('headerCardLabel').textContent = CARDS[state.cardIndex].label;
+    document.getElementById('cardIndexDisplay').textContent =
+      `${String(state.cardIndex + 1).padStart(2, '0')} / ${String(CARDS.length).padStart(2, '0')}`;
+    renderSkinFaceToCanvas(document.getElementById('headerSkinCanvas'), player?.skin, true);
+    document.getElementById('prevZoneBtn').disabled = state.cardIndex === 0;
+    document.getElementById('nextZoneBtn').disabled = state.cardIndex === CARDS.length - 1;
+  }
 
-        // Footer note
-        ctx.fillStyle = '#64748b';
-        ctx.font = '20px "JetBrains Mono", monospace';
-        ctx.fillText('Personal SMP Memory Card · No Leaderboards', 96, H - 86);
+  function renderMetaBadge() {
+    const year = state.dataset?.meta?.year || 2026;
+    document.getElementById('metaYearBadge').textContent = String(year);
+  }
 
-        const dataUrl = canvas.toDataURL('image/png');
-        const link = document.createElement('a');
-        link.download = `${(player.username || 'player').toLowerCase()}-smp-wrapped-${year}.png`;
-        link.href = dataUrl;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+  function renderScreenVisibility() {
+    const greetingEl = document.getElementById('greetingScreen');
+    const recapEl = document.getElementById('recapWorkspace');
+    document.body.classList.toggle('recap-active', state.hasChosenPlayer);
+    if (state.hasChosenPlayer) {
+      greetingEl.classList.add('hidden');
+      recapEl.classList.remove('hidden');
+    } else {
+      greetingEl.classList.remove('hidden');
+      recapEl.classList.add('hidden');
+    }
+  }
 
-        showToast(`Downloaded poster PNG for ${player.username}.`, 'success');
-      } catch (err) {
-        showToast(`Could not export PNG: ${err.message || 'Canvas error'}`, 'error');
-      }
+  function renderAll() {
+    renderMetaBadge();
+    renderScreenVisibility();
+    renderGreetingScreen();
+    renderStoryChrome();
+    renderSlide(getCurrentPlayer());
+  }
+
+  function applyDataset(parsed) {
+    if (!parsed || typeof parsed !== 'object' || !parsed.players || typeof parsed.players !== 'object') {
+      throw new Error('Invalid structure: expected top-level object with "players".');
+    }
+    const uuids = Object.keys(parsed.players);
+    if (!uuids.length) {
+      throw new Error('The "players" object is empty.');
     }
 
-    // =========================================================================
-    // 8. NAVIGATION & DATA LOADING
-    // =========================================================================
-    function setCardIndex(nextIdx) {
-      const clamped = Math.max(0, Math.min(CARDS.length - 1, nextIdx));
-      state.cardIndex = clamped;
-      renderStoryChrome();
-      renderSlide(getCurrentPlayer());
-    }
-
-    function renderStoryChrome() {
-      const player = getCurrentPlayer();
-      renderProgressBars();
-
-      document.getElementById('headerUsername').textContent = player ? player.username : 'No Player';
-      document.getElementById('headerCardLabel').textContent = CARDS[state.cardIndex].label;
-      document.getElementById('cardIndexDisplay').textContent =
-        `${String(state.cardIndex + 1).padStart(2, '0')} / ${String(CARDS.length).padStart(2, '0')}`;
-      renderSkinFaceToCanvas(document.getElementById('headerSkinCanvas'), player?.skin, true);
-      document.getElementById('prevZoneBtn').disabled = state.cardIndex === 0;
-      document.getElementById('nextZoneBtn').disabled = state.cardIndex === CARDS.length - 1;
-    }
-
-    function renderMetaBadge() {
-      const year = state.dataset?.meta?.year || 2026;
-      document.getElementById('metaYearBadge').textContent = String(year);
-    }
-
-    function renderScreenVisibility() {
-      const greetingEl = document.getElementById('greetingScreen');
-      const recapEl = document.getElementById('recapWorkspace');
-      document.body.classList.toggle('recap-active', state.hasChosenPlayer);
-      if (state.hasChosenPlayer) {
-        greetingEl.classList.add('hidden');
-        recapEl.classList.remove('hidden');
-      } else {
-        greetingEl.classList.remove('hidden');
-        recapEl.classList.add('hidden');
-      }
-    }
-
-    function renderAll() {
-      renderMetaBadge();
-      renderScreenVisibility();
-      renderGreetingScreen();
-      renderStoryChrome();
-      renderSlide(getCurrentPlayer());
-    }
-
-    function applyDataset(parsed) {
-      if (!parsed || typeof parsed !== 'object' || !parsed.players || typeof parsed.players !== 'object') {
-        throw new Error('Invalid structure: expected top-level object with "players".');
-      }
-      const uuids = Object.keys(parsed.players);
-      if (!uuids.length) {
-        throw new Error('The "players" object is empty.');
-      }
-
-      state.dataset = parsed;
-      state.selectedUuid = parsed.players['e0c70ba2-9e0c-3d78-9466-f3afa0f36afe']
-        ? 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe'
-        : uuids[0];
-      state.cardIndex = 0;
-      renderAll();
-    }
-
-    async function tryLoadPyDistPlayersJson() {
-      const isFileProtocol = window.location.protocol === 'file:';
-      try {
-        const res = await fetch('./py/dist/players.json', { cache: 'no-store' });
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status}`);
-        }
-        const json = await res.json();
-        applyDataset(json);
-      } catch (err) {
-        state.dataset = SAMPLE_DATA;
-        renderAll();
-
-        const reason = isFileProtocol
-          ? 'Open this page from localhost to load the full story. From the project folder, run "python3 -m http.server 8000" and visit http://localhost:8000/. Showing a preview for now.'
-          : `Could not load the story data (${err.message || 'network/missing file'}). Check that the local server is serving the project folder. Showing a preview for now.`;
-        showToast(reason, 'info');
-      }
-    }
-
-    // =========================================================================
-    // 9. EVENT LISTENERS
-    // =========================================================================
-    document.getElementById('toastCloseBtn').addEventListener('click', hideToast);
-
-    document.getElementById('backToGreetingBtn').addEventListener('click', () => {
-      state.hasChosenPlayer = false;
-      renderAll();
-      document.getElementById('greetingUsernameInput')?.focus();
-    });
-
-    document.getElementById('greetingUsernameInput').addEventListener('input', (e) => {
-      state.greetingQuery = e.target.value;
-      renderGreetingScreen();
-    });
-
-    document.getElementById('greetingForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const raw = document.getElementById('greetingUsernameInput').value.trim().toLowerCase();
-      const candidates = getFilteredPlayers();
-
-      if (!raw) {
-        if (candidates[0]) launchPlayerRecap(candidates[0].uuid);
-        return;
-      }
-
-      const exact = candidates.find((p) => p.username.toLowerCase() === raw);
-      const partial = candidates.find((p) => p.username.toLowerCase().includes(raw));
-      const match = exact || partial;
-
-      if (match) {
-        launchPlayerRecap(match.uuid);
-      } else {
-        showToast(`No player matching "${raw}" with at least 1 hour of playtime was found.`, 'error');
-      }
-    });
-
-    document.getElementById('prevZoneBtn').addEventListener('click', () => setCardIndex(state.cardIndex - 1));
-    document.getElementById('nextZoneBtn').addEventListener('click', () => setCardIndex(state.cardIndex + 1));
-
-    // Swipe support on card stage for touchscreens
-    let touchStartX = null;
-    const stageEl = document.getElementById('cardStage');
-    stageEl.addEventListener('touchstart', (e) => {
-      if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
-    }, { passive: true });
-
-    stageEl.addEventListener('touchend', (e) => {
-      if (touchStartX === null) return;
-      const dx = e.changedTouches[0].clientX - touchStartX;
-      touchStartX = null;
-      if (Math.abs(dx) > 45) {
-        if (dx < 0) setCardIndex(state.cardIndex + 1);
-        else setCardIndex(state.cardIndex - 1);
-      }
-    }, { passive: true });
-
-    // Keyboard arrow navigation (only active while viewing recap cards)
-    document.addEventListener('keydown', (e) => {
-      if (!state.hasChosenPlayer) return;
-      const tag = document.activeElement?.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
-      if (e.key === 'ArrowRight') setCardIndex(state.cardIndex + 1);
-      else if (e.key === 'ArrowLeft') setCardIndex(state.cardIndex - 1);
-    });
-
-    // Boot: automatically fetch ./py/dist/players.json on page load
+    state.dataset = parsed;
+    state.selectedUuid = parsed.players['e0c70ba2-9e0c-3d78-9466-f3afa0f36afe']
+      ? 'e0c70ba2-9e0c-3d78-9466-f3afa0f36afe'
+      : uuids[0];
+    state.cardIndex = 0;
     renderAll();
-    tryLoadPyDistPlayersJson();
-  </script>
+  }
+
+  async function tryLoadPyDistPlayersJson() {
+    const isFileProtocol = window.location.protocol === 'file:';
+    try {
+      const res = await fetch('./py/dist/players.json', { cache: 'no-store' });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      const json = await res.json();
+      applyDataset(json);
+    } catch (err) {
+      state.dataset = SAMPLE_DATA;
+      renderAll();
+
+      const reason = isFileProtocol
+        ? 'Open this page from localhost to load the full story. From the project folder, run "python3 -m http.server 8000" and visit http://localhost:8000/. Showing a preview for now.'
+        : `Could not load the story data (${err.message || 'network/missing file'}). Check that the local server is serving the project folder. Showing a preview for now.`;
+      showToast(reason, 'info');
+    }
+  }
+
+  // =========================================================================
+  // 9. EVENT LISTENERS
+  // =========================================================================
+  document.getElementById('toastCloseBtn').addEventListener('click', hideToast);
+
+  document.getElementById('backToGreetingBtn').addEventListener('click', () => {
+    exitToFrontPage();
+  });
+
+  document.getElementById('greetingUsernameInput').addEventListener('input', (e) => {
+    state.greetingQuery = e.target.value;
+    renderGreetingScreen();
+  });
+
+  document.getElementById('greetingForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const raw = document.getElementById('greetingUsernameInput').value.trim().toLowerCase();
+    const candidates = getFilteredPlayers();
+
+    if (!raw) {
+      if (candidates[0]) launchPlayerRecap(candidates[0].uuid);
+      return;
+    }
+
+    const exact = candidates.find((p) => p.username.toLowerCase() === raw);
+    const partial = candidates.find((p) => p.username.toLowerCase().includes(raw));
+    const match = exact || partial;
+
+    if (match) {
+      launchPlayerRecap(match.uuid);
+    } else {
+      showToast(`No player matching "${raw}" with at least 1 hour of playtime was found.`, 'error');
+    }
+  });
+
+  document.getElementById('prevZoneBtn').addEventListener('click', () => setCardIndex(state.cardIndex - 1));
+  document.getElementById('nextZoneBtn').addEventListener('click', () => setCardIndex(state.cardIndex + 1));
+
+  let touchStartX = null;
+  const stageEl = document.getElementById('cardStage');
+  stageEl.addEventListener('touchstart', (e) => {
+    if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+  }, { passive: true });
+
+  stageEl.addEventListener('touchend', (e) => {
+    if (touchStartX === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    touchStartX = null;
+    if (Math.abs(dx) > 45) {
+      if (dx < 0) setCardIndex(state.cardIndex + 1);
+      else setCardIndex(state.cardIndex - 1);
+    }
+  }, { passive: true });
+
+  document.addEventListener('keydown', (e) => {
+    if (!state.hasChosenPlayer) return;
+    const tag = document.activeElement?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowRight') setCardIndex(state.cardIndex + 1);
+    else if (e.key === 'ArrowLeft') setCardIndex(state.cardIndex - 1);
+  });
+
+  renderAll();
+  tryLoadPyDistPlayersJson();
+</script>
 </body>
 </html>
