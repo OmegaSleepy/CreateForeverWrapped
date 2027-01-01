@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T21:20:15.616256+00:00",
+    "generated_at": "2027-01-01T21:23:12.729568+00:00",
     "player_count": 26,
     "detected_crashes": 700
   },
@@ -361,9 +361,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
       }
     },
     "22b452a0-aebb-3b28-b74e-4ff1b6c2b118": {
@@ -771,9 +771,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "toolbreaker",
+        "title": "The Toolbreaker",
+        "tagline": "Wore gear down to splinters and shards in pursuit of progress."
       }
     },
     "501dbbbb-88b7-3afb-80da-9fe99a31cabd": {
@@ -949,9 +949,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
       }
     },
     "6230ae61-bb8c-3b28-99fb-1145a12f49b3": {
@@ -1539,9 +1539,9 @@
         "pictures_taken": 20
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
       }
     },
     "a17dd1eb-bf37-39f3-bb31-1aee100a243e": {
@@ -1673,9 +1673,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "monster_slayer",
+        "title": "The Monster Slayer",
+        "tagline": "Turned hostile nights into personal hunting grounds."
       }
     },
     "a3ccdbb5-6046-3fba-917b-1d570b8384a9": {
@@ -1932,9 +1932,9 @@
         "pictures_taken": 16
       },
       "archetype": {
-        "id": "wayfinder",
-        "title": "The Wayfinder",
-        "tagline": "Mapped distant horizons and pinned trails across the world."
+        "id": "monster_slayer",
+        "title": "The Monster Slayer",
+        "tagline": "Turned hostile nights into personal hunting grounds."
       }
     },
     "bd12669a-bfc0-3ec5-8855-6600450a17ae": {
@@ -2041,9 +2041,9 @@
         "pictures_taken": 12
       },
       "archetype": {
-        "id": "wayfinder",
-        "title": "The Wayfinder",
-        "tagline": "Mapped distant horizons and pinned trails across the world."
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
       }
     },
     "c604b1ef-2322-3eaa-9cf6-b8b5b63e2929": {
@@ -2542,9 +2542,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "monster_slayer",
+        "title": "The Monster Slayer",
+        "tagline": "Turned hostile nights into personal hunting grounds."
       }
     },
     "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe": {
@@ -3029,9 +3029,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "monster_slayer",
+        "title": "The Monster Slayer",
+        "tagline": "Turned hostile nights into personal hunting grounds."
       }
     },
     "66461872-b6f8-3e8c-89e0-b6cff42a7147": {
@@ -3176,9 +3176,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "toolbreaker",
+        "title": "The Toolbreaker",
+        "tagline": "Wore gear down to splinters and shards in pursuit of progress."
       }
     },
     "fdd9a0ac-668d-34ff-b803-44a4a3763c98": {
@@ -3316,9 +3316,9 @@
         "pictures_taken": 20
       },
       "archetype": {
-        "id": "lorehunter",
-        "title": "The Lorehunter",
-        "tagline": "Chased down milestones and claimed rare achievements."
+        "id": "respawn_regular",
+        "title": "The Respawn Regular",
+        "tagline": "Tested gravity, mobs, and luck without backing down."
       }
     },
     "7d6f8e78-487c-3ca0-96ce-fdf385f1d9e1": {

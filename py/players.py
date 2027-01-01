@@ -267,17 +267,10 @@ def pick_archetype(p: dict[str, Any]) -> dict[str, str]:
     travel_blocks = p["travel"]["total_blocks"]
     chats = p["social_and_commands"]["chat_messages"]
     pics = p["social_and_commands"]["pictures_taken"]
-    waypoints_created = p["social_and_commands"]["waypoints_created"]
-    farthest_wp = p["social_and_commands"].get("farthest_waypoint") or {}
-    farthest_dist = float(farthest_wp.get("dist_xz") or 0.0)
     commands_used = sum(int(c.get("count") or 0) for c in p["social_and_commands"].get("top_commands", []))
 
     deaths = p["combat_and_deaths"]["total_deaths"]
     top_mob_kills = int((p["combat_and_deaths"].get("most_killed_mob") or {}).get("count") or 0)
-
-    adv_count = p["advancements"]["count"]
-    rarest_adv = p["advancements"].get("rarest") or {}
-    rarest_holders = rarest_adv.get("holders_on_server")
 
     avg_session_mins = p["time"]["avg_session_minutes"]
     best_streak = p["time"]["best_streak_days"]
@@ -287,18 +280,6 @@ def pick_archetype(p: dict[str, Any]) -> dict[str, str]:
             "id": "shutterbug",
             "title": "The Shutterbug",
             "tagline": "Documented the year through dozens of snapshots.",
-        }
-    if rarest_holders == 1 or adv_count >= 30:
-        return {
-            "id": "lorehunter",
-            "title": "The Lorehunter",
-            "tagline": "Chased down milestones and claimed rare achievements.",
-        }
-    if waypoints_created >= 15 or farthest_dist >= 5000:
-        return {
-            "id": "wayfinder",
-            "title": "The Wayfinder",
-            "tagline": "Mapped distant horizons and pinned trails across the world.",
         }
     if top_mob_kills >= 500 and top_mob_kills > deaths * 10:
         return {
