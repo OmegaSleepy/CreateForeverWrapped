@@ -1,0 +1,3429 @@
+{
+  "meta": {
+    "generated_at": "2027-01-01T19:24:12.438149+00:00",
+    "player_count": 26,
+    "detected_crashes": 700
+  },
+  "players": {
+    "02c60881-68b5-3501-b3b9-7a72af2d7935": {
+      "uuid": "02c60881-68b5-3501-b3b9-7a72af2d7935",
+      "username": "Alex_AAP",
+      "skin": "assets/skins/02c60881-68b5-3501-b3b9-7a72af2d7935.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "0e8e46b0-f318-373b-88fe-58a4fd19e686": {
+      "uuid": "0e8e46b0-f318-373b-88fe-58a4fd19e686",
+      "username": "F1eXer",
+      "skin": null,
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "0f3af826-95f7-399e-9487-f51a74cfe197": {
+      "uuid": "0f3af826-95f7-399e-9487-f51a74cfe197",
+      "username": "BOKATA_J",
+      "skin": "assets/skins/0f3af826-95f7-399e-9487-f51a74cfe197.png",
+      "time": {
+        "playtime_seconds": 392450,
+        "playtime_formatted": "109:00",
+        "days_active": 72,
+        "session_count": 180,
+        "avg_session_minutes": 36.3,
+        "best_streak_days": 10,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-01-23": 11224,
+          "2026-01-24": 10107,
+          "2026-01-25": 13834,
+          "2026-01-27": 3643,
+          "2026-02-02": 13465,
+          "2026-02-03": 534,
+          "2026-03-13": 3673,
+          "2026-03-14": 2738,
+          "2026-03-15": 9806,
+          "2026-03-16": 57,
+          "2026-03-17": 6962,
+          "2026-03-18": 13384,
+          "2026-03-19": 1351,
+          "2026-03-20": 5326,
+          "2026-03-21": 3503,
+          "2026-04-14": 541,
+          "2026-04-15": 8608,
+          "2026-04-16": 9782,
+          "2026-04-17": 11912,
+          "2026-04-20": 4285,
+          "2026-04-21": 4652,
+          "2026-04-25": 5864,
+          "2026-08-07": 2374,
+          "2026-08-08": 5714,
+          "2026-08-09": 7795,
+          "2026-08-10": 3851,
+          "2026-08-11": 9185,
+          "2026-08-12": 6075,
+          "2026-08-13": 11450,
+          "2026-08-14": 8164,
+          "2026-08-15": 6601,
+          "2026-08-16": 1574,
+          "2026-08-20": 2068,
+          "2026-09-27": 8815,
+          "2026-09-28": 7110,
+          "2026-09-29": 1462,
+          "2026-10-01": 4808,
+          "2026-10-13": 5621,
+          "2026-10-14": 1726,
+          "2026-10-18": 8761,
+          "2026-10-24": 1457,
+          "2026-10-31": 2870,
+          "2026-11-06": 9725,
+          "2026-11-07": 2159,
+          "2026-11-08": 334,
+          "2026-11-10": 6739,
+          "2026-11-11": 1781,
+          "2026-11-12": 4906,
+          "2026-11-17": 529,
+          "2026-11-19": 9043,
+          "2026-11-20": 1939,
+          "2026-11-22": 2771,
+          "2026-11-23": 1352,
+          "2026-11-24": 2479,
+          "2026-11-25": 4789,
+          "2026-11-28": 10743,
+          "2026-11-30": 1632,
+          "2026-12-01": 9057,
+          "2026-12-02": 740,
+          "2026-12-03": 15748,
+          "2026-12-04": 8599,
+          "2026-12-05": 3026,
+          "2026-12-06": 8653,
+          "2026-12-07": 3031,
+          "2026-12-09": 7414,
+          "2026-12-10": 6260,
+          "2026-12-15": 5531,
+          "2026-12-16": 5614,
+          "2026-12-17": 7978,
+          "2026-12-18": 2787,
+          "2026-12-23": 3841,
+          "2026-12-31": 826
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 40286,
+        "total_placed": 49028,
+        "most_mined_block": {
+          "id": "minecraft:grass_block",
+          "name": "Grass Block",
+          "count": 8191,
+          "icon": "assets/icons/block_minecraft_grass_block.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_shovel",
+          "name": "Diamond Shovel",
+          "count": 16430,
+          "icon": "assets/icons/item_minecraft_diamond_shovel.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 11548.7,
+        "by_mode_blocks": {
+          "boat": 1544.8,
+          "fly": 1596.6,
+          "walk_on_water": 29.0,
+          "pig": 0.0,
+          "fall": 165.4,
+          "sprint": 2243.1,
+          "walk": 1541.3,
+          "swim": 14.6,
+          "minecart": 1.9,
+          "horse": 601.3,
+          "walk_under_water": 31.9,
+          "aviate": 3691.0,
+          "crouch": 45.0,
+          "climb": 42.8
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 8,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Creeper",
+        "sample_death_messages": [
+          "BOKATA_J hit the ground too hard while trying to escape Ender Dragon",
+          "BOKATA_J hit the ground too hard",
+          "BOKATA_J hit the ground too hard",
+          "BOKATA_J hit the ground too hard",
+          "BOKATA_J was slain by DayDoubloon4007"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:zombie",
+          "name": "Zombie",
+          "count": 43,
+          "icon": "assets/icons/entity_minecraft_zombie.png"
+        }
+      },
+      "advancements": {
+        "count": 29,
+        "first": {
+          "title": "Subspace Bubble",
+          "timestamp": "2026-01-23T19:33:10.679000+00:00"
+        },
+        "rarest": {
+          "title": "Voluntary Exile",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 642,
+        "top_whisper_target": {
+          "username": "preebanapatka",
+          "uuid": "66461872-b6f8-3e8c-89e0-b6cff42a7147",
+          "count": 5
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 3572
+        },
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 12
+          },
+          {
+            "command": "skin",
+            "count": 4
+          }
+        ],
+        "waypoints_created": 7,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Shared Location",
+          "dimension": "Overworld",
+          "x": -6666.0,
+          "y": 80.0,
+          "z": -550.0,
+          "dist_xz": 6688.7
+        },
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
+      }
+    },
+    "22b452a0-aebb-3b28-b74e-4ff1b6c2b118": {
+      "uuid": "22b452a0-aebb-3b28-b74e-4ff1b6c2b118",
+      "username": "_5H4D0WV1P3R_",
+      "skin": "assets/skins/22b452a0-aebb-3b28-b74e-4ff1b6c2b118.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "2aa4674c-8925-393f-8698-e605d555ceb0": {
+      "uuid": "2aa4674c-8925-393f-8698-e605d555ceb0",
+      "username": "Srokx",
+      "skin": null,
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 1,
+        "session_count": 1,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 1,
+        "time_of_day_vibe": "Afternoon Regular",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-01-19": 685
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "gotinia1594",
+          "uuid": "d82abd5a-181b-3fe2-a38c-58910584d6ba",
+          "overlap_minutes": 4
+        },
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "2b6af5fb-f2bb-3a74-b04d-2789f27f6b84": {
+      "uuid": "2b6af5fb-f2bb-3a74-b04d-2789f27f6b84",
+      "username": "Hankhexbg1",
+      "skin": "assets/skins/2b6af5fb-f2bb-3a74-b04d-2789f27f6b84.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "4f94954c-028d-34e3-8a11-6618e6d068db": {
+      "uuid": "4f94954c-028d-34e3-8a11-6618e6d068db",
+      "username": "HERMIONE_BG",
+      "skin": "assets/skins/4f94954c-028d-34e3-8a11-6618e6d068db.png",
+      "time": {
+        "playtime_seconds": 338414,
+        "playtime_formatted": "94:00",
+        "days_active": 44,
+        "session_count": 84,
+        "avg_session_minutes": 67.1,
+        "best_streak_days": 4,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 3,
+        "calendar": {
+          "2026-01-25": 5197,
+          "2026-01-26": 2889,
+          "2026-02-02": 18535,
+          "2026-02-15": 9600,
+          "2026-02-21": 6171,
+          "2026-03-20": 7298,
+          "2026-03-21": 9262,
+          "2026-03-29": 8414,
+          "2026-04-04": 8448,
+          "2026-04-17": 3476,
+          "2026-04-18": 5925,
+          "2026-04-25": 10921,
+          "2026-04-27": 19018,
+          "2026-04-28": 11963,
+          "2026-05-13": 2015,
+          "2026-05-27": 9383,
+          "2026-06-02": 3101,
+          "2026-06-04": 5838,
+          "2026-06-05": 11392,
+          "2026-06-08": 7509,
+          "2026-06-09": 120,
+          "2026-06-11": 4894,
+          "2026-07-11": 3920,
+          "2026-09-01": 10,
+          "2026-09-10": 4906,
+          "2026-09-13": 8028,
+          "2026-09-30": 1224,
+          "2026-10-01": 6862,
+          "2026-10-13": 7012,
+          "2026-10-17": 9275,
+          "2026-10-18": 9713,
+          "2026-10-19": 4192,
+          "2026-10-20": 1515,
+          "2026-10-25": 8180,
+          "2026-10-30": 11666,
+          "2026-11-06": 5184,
+          "2026-11-18": 2686,
+          "2026-11-22": 4007,
+          "2026-12-04": 4330,
+          "2026-12-21": 5448,
+          "2026-12-22": 15575,
+          "2026-12-23": 1676,
+          "2026-12-29": 4463,
+          "2026-12-30": 37522
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 7872,
+        "total_placed": 17216,
+        "most_mined_block": {
+          "id": "minecraft:grass_block",
+          "name": "Grass Block",
+          "count": 779,
+          "icon": "assets/icons/block_minecraft_grass_block.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_axe",
+          "name": "Diamond Axe",
+          "count": 2544,
+          "icon": "assets/icons/item_minecraft_diamond_axe.png"
+        },
+        "tools_broken": 15
+      },
+      "travel": {
+        "total_blocks": 9440.3,
+        "by_mode_blocks": {
+          "boat": 451.6,
+          "fly": 1649.5,
+          "walk_on_water": 42.8,
+          "pig": 0.0,
+          "fall": 141.2,
+          "sprint": 1173.8,
+          "walk": 1012.0,
+          "swim": 36.2,
+          "minecart": 0.0,
+          "horse": 170.7,
+          "walk_under_water": 33.0,
+          "aviate": 4678.8,
+          "crouch": 37.0,
+          "climb": 13.7
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 5,
+        "top_death_cause": "fall",
+        "top_killer_entity": "DayDoubloon4007",
+        "sample_death_messages": [
+          "HERMIONE_BG hit the ground too hard",
+          "HERMIONE_BG hit the ground too hard",
+          "HERMIONE_BG hit the ground too hard",
+          "HERMIONE_BG drowned",
+          "HERMIONE_BG hit the ground too hard"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:chicken",
+          "name": "Chicken",
+          "count": 55,
+          "icon": "assets/icons/entity_minecraft_chicken.png"
+        }
+      },
+      "advancements": {
+        "count": 35,
+        "first": {
+          "title": "Subspace Bubble",
+          "timestamp": "2026-01-25T19:17:29.091000+00:00"
+        },
+        "rarest": {
+          "title": "The Cutest Predator",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 214,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 2892
+        },
+        "top_commands": [],
+        "waypoints_created": 6,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Shared Location",
+          "dimension": "Overworld",
+          "x": -4632.0,
+          "y": 82.0,
+          "z": -5396.0,
+          "dist_xz": 7111.4
+        },
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
+      }
+    },
+    "501dbbbb-88b7-3afb-80da-9fe99a31cabd": {
+      "uuid": "501dbbbb-88b7-3afb-80da-9fe99a31cabd",
+      "username": "Xfors",
+      "skin": "assets/skins/501dbbbb-88b7-3afb-80da-9fe99a31cabd.png",
+      "time": {
+        "playtime_seconds": 489625,
+        "playtime_formatted": "136:00",
+        "days_active": 59,
+        "session_count": 223,
+        "avg_session_minutes": 36.6,
+        "best_streak_days": 11,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 9,
+        "calendar": {
+          "2026-01-19": 6215,
+          "2026-01-21": 8416,
+          "2026-01-23": 17017,
+          "2026-01-24": 1033,
+          "2026-01-25": 16829,
+          "2026-01-27": 8219,
+          "2026-01-28": 15219,
+          "2026-01-29": 8037,
+          "2026-02-13": 4980,
+          "2026-03-15": 24397,
+          "2026-03-17": 5521,
+          "2026-03-18": 1678,
+          "2026-03-19": 3714,
+          "2026-03-20": 1878,
+          "2026-03-21": 120,
+          "2026-03-22": 11550,
+          "2026-03-23": 22117,
+          "2026-03-24": 5624,
+          "2026-03-25": 8290,
+          "2026-03-26": 6315,
+          "2026-03-27": 6330,
+          "2026-03-29": 5001,
+          "2026-03-30": 61471,
+          "2026-03-31": 13319,
+          "2026-04-01": 648,
+          "2026-04-02": 10720,
+          "2026-04-03": 3504,
+          "2026-04-06": 7685,
+          "2026-04-07": 23690,
+          "2026-04-09": 9803,
+          "2026-04-11": 6882,
+          "2026-04-12": 13829,
+          "2026-04-13": 8109,
+          "2026-04-15": 1862,
+          "2026-04-17": 7400,
+          "2026-04-18": 4232,
+          "2026-04-19": 2624,
+          "2026-04-21": 596,
+          "2026-04-23": 364,
+          "2026-04-26": 6261,
+          "2026-04-27": 27371,
+          "2026-04-28": 1509,
+          "2026-04-29": 3042,
+          "2026-04-30": 2786,
+          "2026-05-03": 2517,
+          "2026-05-05": 3002,
+          "2026-05-24": 3891,
+          "2026-06-09": 707,
+          "2026-08-09": 8252,
+          "2026-08-11": 33563,
+          "2026-08-12": 13274,
+          "2026-08-13": 14294,
+          "2026-08-14": 14179,
+          "2026-08-16": 283,
+          "2026-10-07": 4442,
+          "2026-10-10": 5620,
+          "2026-10-13": 4759,
+          "2026-10-17": 1860,
+          "2026-12-09": 6972
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 22848,
+        "total_placed": 18384,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 6630,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:netherite_pickaxe",
+          "name": "Netherite Pickaxe",
+          "count": 10711,
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 12377.0,
+        "by_mode_blocks": {
+          "boat": 439.8,
+          "fly": 1567.3,
+          "walk_on_water": 20.3,
+          "pig": 0.0,
+          "fall": 141.5,
+          "sprint": 1587.1,
+          "walk": 1147.3,
+          "swim": 23.2,
+          "minecart": 0.0,
+          "horse": 1.8,
+          "walk_under_water": 27.6,
+          "aviate": 7217.0,
+          "crouch": 185.5,
+          "climb": 18.6
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "minecraft:silverfish",
+          "name": "Silverfish",
+          "count": 218,
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
+        }
+      },
+      "advancements": {
+        "count": 26,
+        "first": {
+          "title": "Cover Me in Debris",
+          "timestamp": "2026-01-23T17:52:32.917000+00:00"
+        },
+        "rarest": {
+          "title": "On a Roll",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 318,
+        "top_whisper_target": {
+          "username": "DayDoubloon4007",
+          "uuid": "b9ee3b7a-c670-3cc4-af9d-9ebafe6c9bc4",
+          "count": 45
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 3273
+        },
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 48
+          },
+          {
+            "command": "skin",
+            "count": 2
+          },
+          {
+            "command": "sable",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 8,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Mazna",
+          "dimension": "Overworld",
+          "x": -4747.0,
+          "y": 223.0,
+          "z": -5188.0,
+          "dist_xz": 7032.0
+        },
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
+      }
+    },
+    "6230ae61-bb8c-3b28-99fb-1145a12f49b3": {
+      "uuid": "6230ae61-bb8c-3b28-99fb-1145a12f49b3",
+      "username": "KrisLeis",
+      "skin": "assets/skins/6230ae61-bb8c-3b28-99fb-1145a12f49b3.png",
+      "time": {
+        "playtime_seconds": 56,
+        "playtime_formatted": "0:00",
+        "days_active": 1,
+        "session_count": 1,
+        "avg_session_minutes": 0.9,
+        "best_streak_days": 1,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-02-08": 3372
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 12,
+        "total_placed": 19,
+        "most_mined_block": {
+          "id": "minecraft:short_grass",
+          "name": "Short Grass",
+          "count": 7,
+          "icon": "assets/icons/block_minecraft_short_grass.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_axe",
+          "name": "Diamond Axe",
+          "count": 1,
+          "icon": "assets/icons/item_minecraft_diamond_axe.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 16.1,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 4.3,
+          "walk_on_water": 0.1,
+          "pig": 0.0,
+          "fall": 0.5,
+          "sprint": 1.9,
+          "walk": 2.5,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 6.8,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 1,
+        "first": {
+          "title": "Sky's the Limit",
+          "timestamp": "2026-02-08T18:15:14.708000+00:00"
+        },
+        "rarest": {
+          "title": "Sky's the Limit",
+          "holders_on_server": 11
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 1,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 14
+        },
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "711d829c-071e-370e-9bcc-bb00bef42566": {
+      "uuid": "711d829c-071e-370e-9bcc-bb00bef42566",
+      "username": "Gaudy_Border432",
+      "skin": "assets/skins/711d829c-071e-370e-9bcc-bb00bef42566.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "7dd79ee8-2550-39f7-aa38-09df1cf41692": {
+      "uuid": "7dd79ee8-2550-39f7-aa38-09df1cf41692",
+      "username": "Randomness_png",
+      "skin": "assets/skins/7dd79ee8-2550-39f7-aa38-09df1cf41692.png",
+      "time": {
+        "playtime_seconds": 399626,
+        "playtime_formatted": "111:00",
+        "days_active": 4,
+        "session_count": 17,
+        "avg_session_minutes": 391.8,
+        "best_streak_days": 3,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-01-23": 11798,
+          "2026-01-24": 8747,
+          "2026-01-25": 25702,
+          "2026-02-02": 6673
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 27383,
+        "total_placed": 71573,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 4076,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "create:wrench",
+          "name": "Wrench",
+          "count": 30321,
+          "icon": "assets/icons/item_create_wrench.png"
+        },
+        "tools_broken": 69
+      },
+      "travel": {
+        "total_blocks": 10329.1,
+        "by_mode_blocks": {
+          "boat": 2641.6,
+          "fly": 2644.1,
+          "walk_on_water": 158.5,
+          "pig": 0.0,
+          "fall": 272.2,
+          "sprint": 1224.0,
+          "walk": 1656.6,
+          "swim": 441.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 185.1,
+          "aviate": 922.9,
+          "crouch": 177.2,
+          "climb": 5.9
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 2,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Pillager",
+        "sample_death_messages": [
+          "Randomness_png hit the ground too hard",
+          "Randomness_png was shot by Pillager"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:tropical_fish",
+          "name": "Tropical Fish",
+          "count": 266,
+          "icon": "assets/icons/entity_minecraft_tropical_fish.png"
+        }
+      },
+      "advancements": {
+        "count": 9,
+        "first": {
+          "title": "Shutterbug",
+          "timestamp": "2026-01-23T18:52:38.854000+00:00"
+        },
+        "rarest": {
+          "title": "Shutterbug",
+          "holders_on_server": 2
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 35,
+        "top_whisper_target": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "count": 4
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 647
+        },
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 4
+          }
+        ],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 14
+      },
+      "archetype": {
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
+      }
+    },
+    "7fc0a83b-c6dd-4d9f-9aef-21d11cf3d4a1": {
+      "uuid": "7fc0a83b-c6dd-4d9f-9aef-21d11cf3d4a1",
+      "username": "Singleplayer",
+      "skin": null,
+      "time": {
+        "playtime_seconds": 1,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 1.7,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 1.1,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.3,
+          "sprint": 0.3,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "a124d299-2202-375c-a1ce-17e5dd896a31": {
+      "uuid": "a124d299-2202-375c-a1ce-17e5dd896a31",
+      "username": "Neptune4918",
+      "skin": "assets/skins/a124d299-2202-375c-a1ce-17e5dd896a31.png",
+      "time": {
+        "playtime_seconds": 1180836,
+        "playtime_formatted": "328:00",
+        "days_active": 121,
+        "session_count": 426,
+        "avg_session_minutes": 46.2,
+        "best_streak_days": 8,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 13,
+        "calendar": {
+          "2026-01-23": 7922,
+          "2026-01-24": 9117,
+          "2026-01-25": 10354,
+          "2026-01-27": 3613,
+          "2026-01-31": 9961,
+          "2026-02-02": 22626,
+          "2026-02-03": 4892,
+          "2026-02-04": 4695,
+          "2026-02-15": 6619,
+          "2026-02-21": 2087,
+          "2026-02-28": 2795,
+          "2026-03-01": 1416,
+          "2026-03-02": 7846,
+          "2026-03-03": 26503,
+          "2026-03-04": 903,
+          "2026-03-14": 17680,
+          "2026-03-15": 28423,
+          "2026-03-16": 1014,
+          "2026-03-17": 7920,
+          "2026-03-18": 18382,
+          "2026-03-19": 7385,
+          "2026-03-20": 10453,
+          "2026-03-21": 10585,
+          "2026-03-27": 11887,
+          "2026-03-31": 6732,
+          "2026-04-01": 9524,
+          "2026-04-04": 24082,
+          "2026-04-07": 2473,
+          "2026-04-08": 12159,
+          "2026-04-09": 4921,
+          "2026-04-13": 8019,
+          "2026-04-15": 112,
+          "2026-04-16": 13756,
+          "2026-04-17": 4799,
+          "2026-04-18": 1995,
+          "2026-04-20": 6341,
+          "2026-04-21": 12806,
+          "2026-04-23": 30,
+          "2026-04-25": 7431,
+          "2026-04-28": 10210,
+          "2026-04-29": 5424,
+          "2026-05-01": 2470,
+          "2026-05-02": 7430,
+          "2026-05-03": 359,
+          "2026-05-04": 83,
+          "2026-05-05": 5567,
+          "2026-05-10": 6096,
+          "2026-05-29": 1735,
+          "2026-05-31": 1767,
+          "2026-06-05": 11388,
+          "2026-06-09": 6380,
+          "2026-06-11": 5646,
+          "2026-06-12": 3680,
+          "2026-06-13": 7374,
+          "2026-06-14": 23963,
+          "2026-06-16": 10823,
+          "2026-06-17": 3452,
+          "2026-06-19": 12958,
+          "2026-08-03": 5061,
+          "2026-08-08": 3104,
+          "2026-08-09": 6688,
+          "2026-08-10": 5027,
+          "2026-08-11": 7451,
+          "2026-08-12": 2834,
+          "2026-08-23": 871,
+          "2026-09-05": 595,
+          "2026-09-06": 15314,
+          "2026-09-09": 19129,
+          "2026-09-10": 6118,
+          "2026-09-11": 4321,
+          "2026-09-22": 610,
+          "2026-09-24": 3218,
+          "2026-09-27": 4183,
+          "2026-09-28": 8124,
+          "2026-09-29": 5478,
+          "2026-09-30": 10755,
+          "2026-10-01": 10322,
+          "2026-10-03": 31627,
+          "2026-10-05": 4503,
+          "2026-10-07": 10228,
+          "2026-10-08": 17731,
+          "2026-10-09": 20386,
+          "2026-10-11": 697,
+          "2026-10-12": 2620,
+          "2026-10-13": 5821,
+          "2026-10-14": 1424,
+          "2026-10-17": 4544,
+          "2026-10-18": 9570,
+          "2026-10-24": 1881,
+          "2026-10-25": 792,
+          "2026-10-27": 616,
+          "2026-10-28": 4968,
+          "2026-10-29": 8825,
+          "2026-10-30": 13595,
+          "2026-10-31": 38319,
+          "2026-11-01": 20096,
+          "2026-11-06": 15174,
+          "2026-11-07": 19578,
+          "2026-11-09": 4585,
+          "2026-11-20": 14875,
+          "2026-11-21": 20460,
+          "2026-11-22": 12713,
+          "2026-11-23": 22146,
+          "2026-11-24": 12825,
+          "2026-11-28": 330,
+          "2026-12-01": 185,
+          "2026-12-03": 7799,
+          "2026-12-04": 10484,
+          "2026-12-05": 24600,
+          "2026-12-06": 25009,
+          "2026-12-07": 725,
+          "2026-12-09": 9035,
+          "2026-12-16": 25496,
+          "2026-12-17": 12378,
+          "2026-12-18": 3849,
+          "2026-12-19": 29934,
+          "2026-12-20": 29815,
+          "2026-12-23": 6841,
+          "2026-12-27": 8425,
+          "2026-12-28": 15256,
+          "2026-12-30": 14296
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 94108,
+        "total_placed": 63794,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 14454,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_pickaxe",
+          "name": "Diamond Pickaxe",
+          "count": 44435,
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+        },
+        "tools_broken": 10
+      },
+      "travel": {
+        "total_blocks": 51036.3,
+        "by_mode_blocks": {
+          "boat": 400.7,
+          "fly": 12929.7,
+          "walk_on_water": 76.1,
+          "pig": 0.0,
+          "fall": 1191.7,
+          "sprint": 4758.6,
+          "walk": 1985.8,
+          "swim": 44.1,
+          "minecart": 0.0,
+          "horse": 18.9,
+          "walk_under_water": 76.4,
+          "aviate": 28823.6,
+          "crouch": 620.9,
+          "climb": 109.8
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 19,
+        "top_death_cause": "fall",
+        "top_killer_entity": "OmegaSleepy",
+        "sample_death_messages": [
+          "Neptune4918 hit the ground too hard",
+          "Neptune4918 hit the ground too hard",
+          "Neptune4918 hit the ground too hard",
+          "Neptune4918 hit the ground too hard",
+          "Neptune4918 hit the ground too hard"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:slime",
+          "name": "Slime",
+          "count": 310,
+          "icon": "assets/icons/entity_minecraft_slime.png"
+        }
+      },
+      "advancements": {
+        "count": 44,
+        "first": {
+          "title": "Subspace Bubble",
+          "timestamp": "2026-01-23T19:33:04.783000+00:00"
+        },
+        "rarest": {
+          "title": "Don't Cross the Streams!",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 1249,
+        "top_whisper_target": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "count": 19
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 13763
+        },
+        "top_commands": [
+          {
+            "command": "tell",
+            "count": 35
+          },
+          {
+            "command": "skin",
+            "count": 28
+          }
+        ],
+        "waypoints_created": 30,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Shared Location",
+          "dimension": "Overworld",
+          "x": -8804.0,
+          "y": 147.0,
+          "z": -3250.0,
+          "dist_xz": 9384.7
+        },
+        "pictures_taken": 20
+      },
+      "archetype": {
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
+      }
+    },
+    "a17dd1eb-bf37-39f3-bb31-1aee100a243e": {
+      "uuid": "a17dd1eb-bf37-39f3-bb31-1aee100a243e",
+      "username": "Bojka2",
+      "skin": "assets/skins/a17dd1eb-bf37-39f3-bb31-1aee100a243e.png",
+      "time": {
+        "playtime_seconds": 36032,
+        "playtime_formatted": "10:00",
+        "days_active": 8,
+        "session_count": 38,
+        "avg_session_minutes": 15.8,
+        "best_streak_days": 4,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-04-17": 6103,
+          "2026-04-18": 7317,
+          "2026-04-19": 9465,
+          "2026-05-01": 3531,
+          "2026-05-02": 1758,
+          "2026-05-03": 4759,
+          "2026-05-04": 3535,
+          "2026-12-02": 1891
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 4576,
+        "total_placed": 3425,
+        "most_mined_block": {
+          "id": "minecraft:wheat",
+          "name": "Wheat Crops",
+          "count": 1231,
+          "icon": "assets/icons/block_minecraft_wheat.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_pickaxe",
+          "name": "Diamond Pickaxe",
+          "count": 1531,
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+        },
+        "tools_broken": 4
+      },
+      "travel": {
+        "total_blocks": 1388.7,
+        "by_mode_blocks": {
+          "boat": 23.4,
+          "fly": 334.5,
+          "walk_on_water": 11.1,
+          "pig": 0.0,
+          "fall": 32.4,
+          "sprint": 145.6,
+          "walk": 141.5,
+          "swim": 9.5,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 8.7,
+          "aviate": 657.2,
+          "crouch": 19.6,
+          "climb": 5.2
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 5,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Enderman",
+        "sample_death_messages": [
+          "Bojka2 hit the ground too hard",
+          "Bojka2 experienced kinetic energy",
+          "Bojka2 was slain by Enderman",
+          "Bojka2 was shot by Ronzonbread's Potato Cannon",
+          "Bojka2 was blown up by Creeper"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:silverfish",
+          "name": "Silverfish",
+          "count": 1671,
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
+        }
+      },
+      "advancements": {
+        "count": 6,
+        "first": {
+          "title": "Sneak 100",
+          "timestamp": "2026-04-17T19:02:47.647000+00:00"
+        },
+        "rarest": {
+          "title": "Hunt and Gather",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 14,
+        "top_whisper_target": {
+          "username": "Ronzonbread",
+          "uuid": "e725513b-4f4c-3846-8b62-ae925cf1bac7",
+          "count": 2
+        },
+        "top_co_online_player": {
+          "username": "Ronzonbread",
+          "uuid": "e725513b-4f4c-3846-8b62-ae925cf1bac7",
+          "overlap_minutes": 326
+        },
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 2
+          },
+          {
+            "command": "gamode",
+            "count": 1
+          },
+          {
+            "command": "kill",
+            "count": 1
+          },
+          {
+            "command": "t",
+            "count": 1
+          },
+          {
+            "command": "m",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "a3ccdbb5-6046-3fba-917b-1d570b8384a9": {
+      "uuid": "a3ccdbb5-6046-3fba-917b-1d570b8384a9",
+      "username": "Lubo246",
+      "skin": "assets/skins/a3ccdbb5-6046-3fba-917b-1d570b8384a9.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "b9ee3b7a-c670-3cc4-af9d-9ebafe6c9bc4": {
+      "uuid": "b9ee3b7a-c670-3cc4-af9d-9ebafe6c9bc4",
+      "username": "DayDoubloon4007",
+      "skin": "assets/skins/b9ee3b7a-c670-3cc4-af9d-9ebafe6c9bc4.png",
+      "time": {
+        "playtime_seconds": 291609,
+        "playtime_formatted": "81:00",
+        "days_active": 54,
+        "session_count": 215,
+        "avg_session_minutes": 22.6,
+        "best_streak_days": 8,
+        "time_of_day_vibe": "Afternoon Regular",
+        "crashes_survived": 5,
+        "calendar": {
+          "2026-01-23": 6876,
+          "2026-01-24": 1702,
+          "2026-01-25": 12791,
+          "2026-01-26": 2011,
+          "2026-01-31": 4481,
+          "2026-02-02": 8376,
+          "2026-02-15": 5023,
+          "2026-02-21": 2198,
+          "2026-03-15": 11278,
+          "2026-03-18": 5252,
+          "2026-03-19": 11944,
+          "2026-03-20": 11000,
+          "2026-03-21": 11625,
+          "2026-03-22": 1844,
+          "2026-03-23": 2665,
+          "2026-03-24": 3440,
+          "2026-03-25": 398,
+          "2026-03-29": 5212,
+          "2026-03-31": 2243,
+          "2026-04-01": 1834,
+          "2026-04-02": 5259,
+          "2026-04-04": 1906,
+          "2026-04-05": 17350,
+          "2026-04-06": 10461,
+          "2026-04-07": 13708,
+          "2026-04-08": 404,
+          "2026-04-17": 6391,
+          "2026-04-18": 3799,
+          "2026-04-25": 873,
+          "2026-04-26": 16221,
+          "2026-04-27": 12473,
+          "2026-04-29": 1379,
+          "2026-04-30": 4181,
+          "2026-05-01": 6317,
+          "2026-05-05": 2972,
+          "2026-05-10": 2065,
+          "2026-05-16": 5,
+          "2026-06-07": 1746,
+          "2026-06-09": 120,
+          "2026-06-14": 5490,
+          "2026-06-19": 1367,
+          "2026-07-26": 176,
+          "2026-08-09": 14360,
+          "2026-08-11": 19602,
+          "2026-08-12": 10274,
+          "2026-08-15": 1282,
+          "2026-08-24": 3165,
+          "2026-08-25": 2642,
+          "2026-09-09": 674,
+          "2026-10-07": 5425,
+          "2026-10-10": 5889,
+          "2026-10-17": 5076,
+          "2026-11-01": 306,
+          "2026-12-30": 1142
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 22153,
+        "total_placed": 19365,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 5069,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:netherite_pickaxe",
+          "name": "Netherite Pickaxe",
+          "count": 12663,
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 15245.3,
+        "by_mode_blocks": {
+          "boat": 299.1,
+          "fly": 2655.6,
+          "walk_on_water": 33.4,
+          "pig": 0.0,
+          "fall": 350.7,
+          "sprint": 1607.2,
+          "walk": 692.5,
+          "swim": 40.8,
+          "minecart": 0.0,
+          "horse": 0.7,
+          "walk_under_water": 25.5,
+          "aviate": 9430.4,
+          "crouch": 93.2,
+          "climb": 16.2
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 5,
+        "top_death_cause": "void",
+        "top_killer_entity": "Enderman",
+        "sample_death_messages": [
+          "DayDoubloon4007 fell out of the world",
+          "DayDoubloon4007 was slain by Enderman",
+          "DayDoubloon4007 was slain by BestPrograms",
+          "DayDoubloon4007 was slain by Zombie",
+          "DayDoubloon4007 was squished too much"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:enderman",
+          "name": "Enderman",
+          "count": 602,
+          "icon": "assets/icons/entity_minecraft_enderman.png"
+        }
+      },
+      "advancements": {
+        "count": 24,
+        "first": {
+          "title": "Cover Me in Debris",
+          "timestamp": "2026-01-23T17:49:35.037000+00:00"
+        },
+        "rarest": {
+          "title": "Free the End",
+          "holders_on_server": 2
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 82,
+        "top_whisper_target": {
+          "username": "Xfors",
+          "uuid": "501dbbbb-88b7-3afb-80da-9fe99a31cabd",
+          "count": 57
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 3246
+        },
+        "top_commands": [
+          {
+            "command": "w",
+            "count": 84
+          },
+          {
+            "command": "skin",
+            "count": 10
+          }
+        ],
+        "waypoints_created": 3,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Waypoint",
+          "dimension": "Overworld",
+          "x": -5388.0,
+          "y": 80.0,
+          "z": -1093.0,
+          "dist_xz": 5497.7
+        },
+        "pictures_taken": 16
+      },
+      "archetype": {
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
+      }
+    },
+    "bd12669a-bfc0-3ec5-8855-6600450a17ae": {
+      "uuid": "bd12669a-bfc0-3ec5-8855-6600450a17ae",
+      "username": "MAINATA",
+      "skin": "assets/skins/bd12669a-bfc0-3ec5-8855-6600450a17ae.png",
+      "time": {
+        "playtime_seconds": 54049,
+        "playtime_formatted": "15:00",
+        "days_active": 7,
+        "session_count": 34,
+        "avg_session_minutes": 26.5,
+        "best_streak_days": 3,
+        "time_of_day_vibe": "Early Bird",
+        "crashes_survived": 2,
+        "calendar": {
+          "2026-03-18": 6156,
+          "2026-03-19": 29968,
+          "2026-03-20": 20919,
+          "2026-03-26": 706,
+          "2026-04-02": 368,
+          "2026-04-08": 135,
+          "2026-04-23": 630
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 7231,
+        "total_placed": 2667,
+        "most_mined_block": {
+          "id": "minecraft:netherrack",
+          "name": "Netherrack",
+          "count": 3913,
+          "icon": "assets/icons/block_minecraft_netherrack.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_pickaxe",
+          "name": "Diamond Pickaxe",
+          "count": 5742,
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+        },
+        "tools_broken": 1
+      },
+      "travel": {
+        "total_blocks": 4232.6,
+        "by_mode_blocks": {
+          "boat": 69.5,
+          "fly": 284.6,
+          "walk_on_water": 3.5,
+          "pig": 10.2,
+          "fall": 28.3,
+          "sprint": 254.7,
+          "walk": 216.9,
+          "swim": 13.0,
+          "minecart": 0.0,
+          "horse": 3.1,
+          "walk_under_water": 16.7,
+          "aviate": 3329.3,
+          "crouch": 1.6,
+          "climb": 1.2
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "minecraft:creeper",
+          "name": "Creeper",
+          "count": 46,
+          "icon": "assets/icons/entity_minecraft_creeper.png"
+        }
+      },
+      "advancements": {
+        "count": 4,
+        "first": {
+          "title": "Beaconator",
+          "timestamp": "2026-03-18T15:44:58.290000+00:00"
+        },
+        "rarest": {
+          "title": "Enchanter",
+          "holders_on_server": 3
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 52,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 399
+        },
+        "top_commands": [],
+        "waypoints_created": 1,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Mansion",
+          "dimension": "Overworld",
+          "x": -12067.0,
+          "y": 64.0,
+          "z": -1995.0,
+          "dist_xz": 12230.8
+        },
+        "pictures_taken": 12
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "c604b1ef-2322-3eaa-9cf6-b8b5b63e2929": {
+      "uuid": "c604b1ef-2322-3eaa-9cf6-b8b5b63e2929",
+      "username": "masteryobg",
+      "skin": "assets/skins/c604b1ef-2322-3eaa-9cf6-b8b5b63e2929.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "d18826fe-7fb5-3bb6-a4ec-4900f7dd7de5": {
+      "uuid": "d18826fe-7fb5-3bb6-a4ec-4900f7dd7de5",
+      "username": "Matko",
+      "skin": "assets/skins/d18826fe-7fb5-3bb6-a4ec-4900f7dd7de5.png",
+      "time": {
+        "playtime_seconds": 0,
+        "playtime_formatted": "0:00",
+        "days_active": 0,
+        "session_count": 0,
+        "avg_session_minutes": 0.0,
+        "best_streak_days": 0,
+        "time_of_day_vibe": "Explorer",
+        "crashes_survived": 0,
+        "calendar": {}
+      },
+      "crafting_and_blocks": {
+        "total_mined": 0,
+        "total_placed": 0,
+        "most_mined_block": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 0.0,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 0.0,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 0.0,
+          "sprint": 0.0,
+          "walk": 0.0,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.0,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": null,
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    },
+    "d2726a05-c0b7-3380-80ae-1c3db14865ce": {
+      "uuid": "d2726a05-c0b7-3380-80ae-1c3db14865ce",
+      "username": "BestPrograms",
+      "skin": "assets/skins/d2726a05-c0b7-3380-80ae-1c3db14865ce.png",
+      "time": {
+        "playtime_seconds": 982830,
+        "playtime_formatted": "273:00",
+        "days_active": 95,
+        "session_count": 237,
+        "avg_session_minutes": 69.1,
+        "best_streak_days": 10,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 12,
+        "calendar": {
+          "2026-01-23": 11463,
+          "2026-01-24": 28,
+          "2026-01-25": 18474,
+          "2026-01-28": 16175,
+          "2026-01-29": 12909,
+          "2026-01-30": 8223,
+          "2026-01-31": 16134,
+          "2026-02-01": 9912,
+          "2026-02-02": 27960,
+          "2026-02-03": 8610,
+          "2026-02-04": 5936,
+          "2026-02-08": 8434,
+          "2026-02-15": 8606,
+          "2026-02-21": 10858,
+          "2026-03-15": 10664,
+          "2026-03-18": 16645,
+          "2026-03-21": 16728,
+          "2026-03-22": 11968,
+          "2026-03-23": 4781,
+          "2026-03-24": 4809,
+          "2026-03-31": 13094,
+          "2026-04-01": 9511,
+          "2026-04-06": 2185,
+          "2026-04-07": 6675,
+          "2026-04-08": 12388,
+          "2026-04-13": 14320,
+          "2026-04-16": 11112,
+          "2026-04-21": 10115,
+          "2026-04-22": 5009,
+          "2026-04-23": 6077,
+          "2026-04-24": 4254,
+          "2026-04-25": 7569,
+          "2026-04-28": 15672,
+          "2026-04-29": 675,
+          "2026-04-30": 12840,
+          "2026-05-01": 14324,
+          "2026-05-02": 19651,
+          "2026-05-03": 3291,
+          "2026-05-04": 5186,
+          "2026-05-05": 5335,
+          "2026-05-06": 18622,
+          "2026-05-07": 1048,
+          "2026-05-09": 4293,
+          "2026-05-10": 13715,
+          "2026-05-26": 2761,
+          "2026-05-27": 8053,
+          "2026-05-29": 15348,
+          "2026-05-30": 5260,
+          "2026-05-31": 11495,
+          "2026-06-02": 2613,
+          "2026-06-03": 12782,
+          "2026-06-04": 20721,
+          "2026-06-05": 9227,
+          "2026-06-06": 1680,
+          "2026-06-08": 12144,
+          "2026-06-09": 9921,
+          "2026-06-11": 9668,
+          "2026-06-12": 37518,
+          "2026-06-13": 9503,
+          "2026-06-14": 8465,
+          "2026-06-19": 14006,
+          "2026-06-29": 102,
+          "2026-08-03": 5722,
+          "2026-08-15": 4773,
+          "2026-09-02": 240,
+          "2026-09-09": 120,
+          "2026-09-28": 6615,
+          "2026-09-29": 5412,
+          "2026-10-01": 2568,
+          "2026-10-08": 4826,
+          "2026-10-10": 8922,
+          "2026-10-13": 5852,
+          "2026-10-17": 11191,
+          "2026-10-18": 24565,
+          "2026-10-23": 8178,
+          "2026-10-24": 15136,
+          "2026-10-25": 8564,
+          "2026-10-31": 21583,
+          "2026-11-01": 25728,
+          "2026-11-06": 9203,
+          "2026-11-07": 915,
+          "2026-11-21": 8866,
+          "2026-11-22": 10840,
+          "2026-12-01": 11026,
+          "2026-12-02": 11568,
+          "2026-12-03": 12925,
+          "2026-12-04": 6466,
+          "2026-12-11": 8443,
+          "2026-12-19": 222,
+          "2026-12-20": 15409,
+          "2026-12-21": 21357,
+          "2026-12-23": 11301,
+          "2026-12-28": 16164,
+          "2026-12-29": 4100,
+          "2026-12-31": 11417
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 96792,
+        "total_placed": 152740,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 17772,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_pickaxe",
+          "name": "Diamond Pickaxe",
+          "count": 59832,
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 20008.8,
+        "by_mode_blocks": {
+          "boat": 1310.9,
+          "fly": 7251.9,
+          "walk_on_water": 93.1,
+          "pig": 0.0,
+          "fall": 543.6,
+          "sprint": 5918.2,
+          "walk": 2341.0,
+          "swim": 122.4,
+          "minecart": 1.7,
+          "horse": 1345.0,
+          "walk_under_water": 368.7,
+          "aviate": 375.6,
+          "crouch": 255.3,
+          "climb": 81.4
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 11,
+        "top_death_cause": "fall",
+        "top_killer_entity": "DayDoubloon4007",
+        "sample_death_messages": [
+          "BestPrograms fell out of the world",
+          "BestPrograms blew up",
+          "BestPrograms hit the ground too hard",
+          "BestPrograms blew up",
+          "BestPrograms hit the ground too hard"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:silverfish",
+          "name": "Silverfish",
+          "count": 195,
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
+        }
+      },
+      "advancements": {
+        "count": 30,
+        "first": {
+          "title": "Organize-o-Tron",
+          "timestamp": "2026-01-23T19:33:58.895000+00:00"
+        },
+        "rarest": {
+          "title": "Organize-o-Tron",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 532,
+        "top_whisper_target": {
+          "username": "Neptune4918",
+          "uuid": "a124d299-2202-375c-a1ce-17e5dd896a31",
+          "count": 2
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 8433
+        },
+        "top_commands": [
+          {
+            "command": "neoforge",
+            "count": 47
+          },
+          {
+            "command": "skin",
+            "count": 10
+          },
+          {
+            "command": "msg",
+            "count": 2
+          },
+          {
+            "command": "ban",
+            "count": 1
+          },
+          {
+            "command": "tps",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 10,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Паляково",
+          "dimension": "Overworld",
+          "x": 1400.0,
+          "y": 75.0,
+          "z": -6855.0,
+          "dist_xz": 6996.5
+        },
+        "pictures_taken": 63
+      },
+      "archetype": {
+        "id": "shutterbug",
+        "title": "The Shutterbug",
+        "tagline": "Documented the year through dozens of snapshots."
+      }
+    },
+    "d82abd5a-181b-3fe2-a38c-58910584d6ba": {
+      "uuid": "d82abd5a-181b-3fe2-a38c-58910584d6ba",
+      "username": "gotinia1594",
+      "skin": "assets/skins/d82abd5a-181b-3fe2-a38c-58910584d6ba.png",
+      "time": {
+        "playtime_seconds": 46832,
+        "playtime_formatted": "13:00",
+        "days_active": 10,
+        "session_count": 45,
+        "avg_session_minutes": 17.3,
+        "best_streak_days": 3,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 1,
+        "calendar": {
+          "2026-01-19": 6067,
+          "2026-01-21": 7432,
+          "2026-01-23": 8185,
+          "2026-01-24": 90,
+          "2026-01-25": 12460,
+          "2026-01-27": 2481,
+          "2026-01-28": 11467,
+          "2026-03-15": 3738,
+          "2026-04-17": 5682,
+          "2026-04-30": 2221
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 3734,
+        "total_placed": 5050,
+        "most_mined_block": {
+          "id": "minecraft:netherrack",
+          "name": "Netherrack",
+          "count": 1070,
+          "icon": "assets/icons/block_minecraft_netherrack.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:diamond_pickaxe",
+          "name": "Diamond Pickaxe",
+          "count": 2944,
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 2983.6,
+        "by_mode_blocks": {
+          "boat": 52.5,
+          "fly": 461.0,
+          "walk_on_water": 3.5,
+          "pig": 0.0,
+          "fall": 70.8,
+          "sprint": 300.8,
+          "walk": 154.1,
+          "swim": 11.2,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 5.1,
+          "aviate": 1892.3,
+          "crouch": 25.8,
+          "climb": 6.5
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "minecraft:silverfish",
+          "name": "Silverfish",
+          "count": 885,
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
+        }
+      },
+      "advancements": {
+        "count": 13,
+        "first": {
+          "title": "Cover Me in Debris",
+          "timestamp": "2026-01-23T17:52:32.772000+00:00"
+        },
+        "rarest": {
+          "title": "Complex Curiosities",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "Xfors",
+          "uuid": "501dbbbb-88b7-3afb-80da-9fe99a31cabd",
+          "overlap_minutes": 877
+        },
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
+      }
+    },
+    "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe": {
+      "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+      "username": "OmegaSleepy",
+      "skin": "assets/skins/e0c70ba2-9e0c-3d78-9466-f3afa0f36afe.png",
+      "time": {
+        "playtime_seconds": 3456038,
+        "playtime_formatted": "960:00",
+        "days_active": 204,
+        "session_count": 985,
+        "avg_session_minutes": 58.5,
+        "best_streak_days": 16,
+        "time_of_day_vibe": "Afternoon Regular",
+        "crashes_survived": 23,
+        "calendar": {
+          "2026-01-23": 16790,
+          "2026-01-24": 22411,
+          "2026-01-25": 25645,
+          "2026-01-29": 6687,
+          "2026-01-30": 55205,
+          "2026-01-31": 39908,
+          "2026-02-01": 36830,
+          "2026-02-02": 26948,
+          "2026-02-03": 4150,
+          "2026-02-04": 4488,
+          "2026-02-08": 22703,
+          "2026-02-15": 10751,
+          "2026-02-16": 6847,
+          "2026-02-19": 6110,
+          "2026-02-20": 13754,
+          "2026-02-21": 35828,
+          "2026-02-25": 1983,
+          "2026-02-26": 8743,
+          "2026-02-27": 5719,
+          "2026-02-28": 31819,
+          "2026-03-01": 44718,
+          "2026-03-02": 40149,
+          "2026-03-03": 15661,
+          "2026-03-04": 11917,
+          "2026-03-05": 3523,
+          "2026-03-06": 4067,
+          "2026-03-07": 29394,
+          "2026-03-08": 18071,
+          "2026-03-09": 5493,
+          "2026-03-14": 45640,
+          "2026-03-15": 44651,
+          "2026-03-16": 11374,
+          "2026-03-17": 8195,
+          "2026-03-18": 23553,
+          "2026-03-19": 16656,
+          "2026-03-20": 52541,
+          "2026-03-21": 12770,
+          "2026-03-22": 6881,
+          "2026-03-23": 20631,
+          "2026-03-24": 5492,
+          "2026-03-27": 17305,
+          "2026-03-28": 108018,
+          "2026-03-29": 15545,
+          "2026-03-30": 2203,
+          "2026-03-31": 19873,
+          "2026-04-01": 25121,
+          "2026-04-02": 7135,
+          "2026-04-03": 25120,
+          "2026-04-04": 42713,
+          "2026-04-05": 35240,
+          "2026-04-06": 44400,
+          "2026-04-07": 43557,
+          "2026-04-08": 38481,
+          "2026-04-09": 21560,
+          "2026-04-13": 35486,
+          "2026-04-15": 10575,
+          "2026-04-16": 35715,
+          "2026-04-17": 6759,
+          "2026-04-18": 5843,
+          "2026-04-20": 10178,
+          "2026-04-21": 13617,
+          "2026-04-24": 11104,
+          "2026-04-25": 15847,
+          "2026-04-26": 17286,
+          "2026-04-27": 15489,
+          "2026-04-28": 28351,
+          "2026-04-29": 9819,
+          "2026-04-30": 1828,
+          "2026-05-01": 8774,
+          "2026-05-02": 4125,
+          "2026-05-03": 4167,
+          "2026-05-05": 4009,
+          "2026-05-06": 17727,
+          "2026-05-07": 8288,
+          "2026-05-09": 9060,
+          "2026-05-10": 14307,
+          "2026-05-28": 1466,
+          "2026-05-29": 1640,
+          "2026-05-30": 699,
+          "2026-06-03": 5717,
+          "2026-06-05": 19122,
+          "2026-06-07": 12056,
+          "2026-06-09": 120,
+          "2026-06-12": 1206,
+          "2026-06-13": 11488,
+          "2026-06-14": 42942,
+          "2026-06-16": 9070,
+          "2026-06-17": 21937,
+          "2026-06-18": 2469,
+          "2026-06-19": 21592,
+          "2026-06-21": 19536,
+          "2026-06-29": 306,
+          "2026-07-21": 16771,
+          "2026-07-26": 9991,
+          "2026-07-31": 4994,
+          "2026-08-01": 25564,
+          "2026-08-02": 27583,
+          "2026-08-03": 13889,
+          "2026-08-04": 4833,
+          "2026-08-06": 7355,
+          "2026-08-07": 20501,
+          "2026-08-08": 18601,
+          "2026-08-09": 24041,
+          "2026-08-10": 15950,
+          "2026-08-11": 18663,
+          "2026-08-12": 14581,
+          "2026-08-14": 21703,
+          "2026-08-15": 10022,
+          "2026-08-16": 17242,
+          "2026-08-17": 2739,
+          "2026-08-20": 1203,
+          "2026-08-23": 6805,
+          "2026-08-24": 22222,
+          "2026-08-25": 25552,
+          "2026-08-29": 4641,
+          "2026-08-30": 34,
+          "2026-08-31": 14496,
+          "2026-09-01": 16394,
+          "2026-09-02": 1750,
+          "2026-09-03": 20545,
+          "2026-09-04": 9116,
+          "2026-09-05": 16069,
+          "2026-09-06": 29119,
+          "2026-09-07": 13509,
+          "2026-09-08": 14499,
+          "2026-09-09": 35159,
+          "2026-09-10": 30404,
+          "2026-09-11": 20204,
+          "2026-09-12": 22945,
+          "2026-09-13": 7702,
+          "2026-09-19": 6282,
+          "2026-09-22": 556,
+          "2026-09-24": 7879,
+          "2026-09-25": 5863,
+          "2026-09-27": 22621,
+          "2026-09-28": 16117,
+          "2026-09-30": 4774,
+          "2026-10-01": 6850,
+          "2026-10-02": 16468,
+          "2026-10-03": 36923,
+          "2026-10-04": 6644,
+          "2026-10-08": 1860,
+          "2026-10-09": 21235,
+          "2026-10-10": 19288,
+          "2026-10-11": 19265,
+          "2026-10-12": 4802,
+          "2026-10-13": 13008,
+          "2026-10-14": 3636,
+          "2026-10-17": 30432,
+          "2026-10-18": 20060,
+          "2026-10-24": 6583,
+          "2026-10-25": 13712,
+          "2026-10-26": 1352,
+          "2026-10-28": 1261,
+          "2026-10-29": 719,
+          "2026-10-30": 3327,
+          "2026-10-31": 42342,
+          "2026-11-01": 49782,
+          "2026-11-06": 12859,
+          "2026-11-07": 41308,
+          "2026-11-08": 7794,
+          "2026-11-09": 7785,
+          "2026-11-10": 29979,
+          "2026-11-11": 25720,
+          "2026-11-12": 2389,
+          "2026-11-13": 17257,
+          "2026-11-14": 3568,
+          "2026-11-15": 1220,
+          "2026-11-19": 1332,
+          "2026-11-20": 19816,
+          "2026-11-21": 31894,
+          "2026-11-22": 9437,
+          "2026-11-23": 18208,
+          "2026-11-24": 19529,
+          "2026-11-27": 1076,
+          "2026-11-28": 28923,
+          "2026-11-29": 29192,
+          "2026-12-01": 7669,
+          "2026-12-02": 16392,
+          "2026-12-03": 20479,
+          "2026-12-04": 28211,
+          "2026-12-05": 42765,
+          "2026-12-06": 35100,
+          "2026-12-07": 17938,
+          "2026-12-09": 13301,
+          "2026-12-10": 19262,
+          "2026-12-11": 33106,
+          "2026-12-12": 25733,
+          "2026-12-13": 16116,
+          "2026-12-15": 10040,
+          "2026-12-16": 22444,
+          "2026-12-17": 16276,
+          "2026-12-18": 24757,
+          "2026-12-19": 18817,
+          "2026-12-20": 44717,
+          "2026-12-22": 412,
+          "2026-12-23": 12259,
+          "2026-12-24": 4496,
+          "2026-12-26": 10757,
+          "2026-12-27": 35133,
+          "2026-12-28": 36057,
+          "2026-12-29": 22827,
+          "2026-12-30": 42220,
+          "2026-12-31": 23314
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 333944,
+        "total_placed": 319094,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 36814,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:netherite_pickaxe",
+          "name": "Netherite Pickaxe",
+          "count": 230084,
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+        },
+        "tools_broken": 2
+      },
+      "travel": {
+        "total_blocks": 138627.6,
+        "by_mode_blocks": {
+          "boat": 3468.8,
+          "fly": 39643.8,
+          "walk_on_water": 342.1,
+          "pig": 0.4,
+          "fall": 3368.3,
+          "sprint": 17360.7,
+          "walk": 5618.9,
+          "swim": 369.0,
+          "minecart": 2.5,
+          "horse": 162.3,
+          "walk_under_water": 552.4,
+          "aviate": 66127.1,
+          "crouch": 1207.6,
+          "climb": 403.7
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 27,
+        "top_death_cause": "fall",
+        "top_killer_entity": "DayDoubloon4007",
+        "sample_death_messages": [
+          "OmegaSleepy hit the ground too hard",
+          "OmegaSleepy experienced kinetic energy",
+          "OmegaSleepy experienced kinetic energy",
+          "OmegaSleepy hit the ground too hard",
+          "OmegaSleepy hit the ground too hard"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:blaze",
+          "name": "Blaze",
+          "count": 892,
+          "icon": "assets/icons/entity_minecraft_blaze.png"
+        }
+      },
+      "advancements": {
+        "count": 81,
+        "first": {
+          "title": "Smells Interesting",
+          "timestamp": "2026-01-23T20:30:25.834000+00:00"
+        },
+        "rarest": {
+          "title": "You Need a Mint",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 1841,
+        "top_whisper_target": {
+          "username": "Neptune4918",
+          "uuid": "a124d299-2202-375c-a1ce-17e5dd896a31",
+          "count": 13
+        },
+        "top_co_online_player": {
+          "username": "Neptune4918",
+          "uuid": "a124d299-2202-375c-a1ce-17e5dd896a31",
+          "overlap_minutes": 13763
+        },
+        "top_commands": [
+          {
+            "command": "neoforge",
+            "count": 75
+          },
+          {
+            "command": "skin",
+            "count": 37
+          },
+          {
+            "command": "w",
+            "count": 16
+          },
+          {
+            "command": "kick",
+            "count": 1
+          },
+          {
+            "command": "tps",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 76,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "tuk",
+          "dimension": "Overworld",
+          "x": 674206742.0,
+          "y": 674206742.0,
+          "z": 674206742.0,
+          "dist_xz": 953472318.4
+        },
+        "pictures_taken": 173
+      },
+      "archetype": {
+        "id": "shutterbug",
+        "title": "The Shutterbug",
+        "tagline": "Documented the year through dozens of snapshots."
+      }
+    },
+    "e725513b-4f4c-3846-8b62-ae925cf1bac7": {
+      "uuid": "e725513b-4f4c-3846-8b62-ae925cf1bac7",
+      "username": "Ronzonbread",
+      "skin": "assets/skins/e725513b-4f4c-3846-8b62-ae925cf1bac7.png",
+      "time": {
+        "playtime_seconds": 252010,
+        "playtime_formatted": "70:00",
+        "days_active": 35,
+        "session_count": 84,
+        "avg_session_minutes": 50.0,
+        "best_streak_days": 7,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 4,
+        "calendar": {
+          "2026-01-23": 3931,
+          "2026-01-25": 6524,
+          "2026-04-06": 89,
+          "2026-04-12": 3247,
+          "2026-04-17": 4296,
+          "2026-04-18": 18980,
+          "2026-04-19": 3632,
+          "2026-04-23": 11036,
+          "2026-04-27": 9015,
+          "2026-04-28": 12886,
+          "2026-04-29": 1754,
+          "2026-05-01": 42585,
+          "2026-05-02": 4955,
+          "2026-05-03": 14684,
+          "2026-05-04": 6278,
+          "2026-05-05": 4690,
+          "2026-05-06": 25011,
+          "2026-05-07": 17928,
+          "2026-05-09": 6557,
+          "2026-05-10": 9163,
+          "2026-05-17": 478,
+          "2026-05-19": 3501,
+          "2026-05-20": 8850,
+          "2026-05-21": 11755,
+          "2026-05-22": 3183,
+          "2026-05-24": 4654,
+          "2026-06-09": 430,
+          "2026-10-29": 2516,
+          "2026-11-06": 14616,
+          "2026-11-07": 431,
+          "2026-11-18": 4350,
+          "2026-12-01": 6922,
+          "2026-12-02": 5351,
+          "2026-12-07": 3523,
+          "2026-12-09": 11046
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 30627,
+        "total_placed": 14436,
+        "most_mined_block": {
+          "id": "minecraft:netherrack",
+          "name": "Netherrack",
+          "count": 7663,
+          "icon": "assets/icons/block_minecraft_netherrack.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:netherite_pickaxe",
+          "name": "Netherite Pickaxe",
+          "count": 10046,
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+        },
+        "tools_broken": 1
+      },
+      "travel": {
+        "total_blocks": 6207.9,
+        "by_mode_blocks": {
+          "boat": 291.5,
+          "fly": 888.3,
+          "walk_on_water": 17.5,
+          "pig": 0.0,
+          "fall": 128.7,
+          "sprint": 674.2,
+          "walk": 1005.2,
+          "swim": 21.2,
+          "minecart": 0.0,
+          "horse": 0.6,
+          "walk_under_water": 79.9,
+          "aviate": 2973.4,
+          "crouch": 104.4,
+          "climb": 23.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 2,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Zombie",
+        "sample_death_messages": [
+          "Ronzonbread hit the ground too hard",
+          "Ronzonbread was slain by Zombie",
+          "Ronzonbread was slain by Enderman"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:silverfish",
+          "name": "Silverfish",
+          "count": 682,
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
+        }
+      },
+      "advancements": {
+        "count": 56,
+        "first": {
+          "title": "Subspace Bubble",
+          "timestamp": "2026-01-25T19:16:19.660000+00:00"
+        },
+        "rarest": {
+          "title": "Total Beelocation",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 69,
+        "top_whisper_target": {
+          "username": "Xfors",
+          "uuid": "501dbbbb-88b7-3afb-80da-9fe99a31cabd",
+          "count": 1
+        },
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 1375
+        },
+        "top_commands": [
+          {
+            "command": "msg",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 2,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Gunpowder Farm",
+          "dimension": "Overworld",
+          "x": -4731.0,
+          "y": 176.0,
+          "z": 1384.0,
+          "dist_xz": 4929.3
+        },
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "subterranean",
+        "title": "The Subterranean",
+        "tagline": "Carved deep tunnels and cleared out the stone."
+      }
+    },
+    "66461872-b6f8-3e8c-89e0-b6cff42a7147": {
+      "uuid": "66461872-b6f8-3e8c-89e0-b6cff42a7147",
+      "username": "preebanapatka",
+      "skin": "assets/skins/66461872-b6f8-3e8c-89e0-b6cff42a7147.png",
+      "time": {
+        "playtime_seconds": 144035,
+        "playtime_formatted": "40:00",
+        "days_active": 26,
+        "session_count": 56,
+        "avg_session_minutes": 42.9,
+        "best_streak_days": 7,
+        "time_of_day_vibe": "Evening Crew",
+        "crashes_survived": 1,
+        "calendar": {
+          "2026-09-24": 2846,
+          "2026-09-27": 959,
+          "2026-09-28": 12555,
+          "2026-09-29": 5462,
+          "2026-09-30": 7901,
+          "2026-10-01": 3240,
+          "2026-10-02": 1304,
+          "2026-10-03": 8385,
+          "2026-10-07": 7619,
+          "2026-10-08": 2619,
+          "2026-10-09": 172,
+          "2026-10-11": 1951,
+          "2026-10-12": 3742,
+          "2026-10-13": 6400,
+          "2026-10-14": 490,
+          "2026-10-19": 1238,
+          "2026-11-06": 7284,
+          "2026-11-23": 6864,
+          "2026-11-24": 4345,
+          "2026-12-01": 6466,
+          "2026-12-04": 8010,
+          "2026-12-05": 4670,
+          "2026-12-06": 3793,
+          "2026-12-13": 417,
+          "2026-12-21": 735,
+          "2026-12-27": 2211
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 6252,
+        "total_placed": 7926,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 1030,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:iron_pickaxe",
+          "name": "Iron Pickaxe",
+          "count": 2613,
+          "icon": "assets/icons/item_minecraft_iron_pickaxe.png"
+        },
+        "tools_broken": 18
+      },
+      "travel": {
+        "total_blocks": 5211.0,
+        "by_mode_blocks": {
+          "boat": 206.3,
+          "fly": 1474.9,
+          "walk_on_water": 7.1,
+          "pig": 0.0,
+          "fall": 144.3,
+          "sprint": 710.8,
+          "walk": 620.6,
+          "swim": 9.0,
+          "minecart": 0.0,
+          "horse": 169.4,
+          "walk_under_water": 7.2,
+          "aviate": 1827.6,
+          "crouch": 8.8,
+          "climb": 25.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 15,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Creeper",
+        "sample_death_messages": [
+          "preebanapatka hit the ground too hard",
+          "preebanapatka drowned",
+          "preebanapatka hit the ground too hard",
+          "preebanapatka hit the ground too hard",
+          "preebanapatka hit the ground too hard"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:zombie",
+          "name": "Zombie",
+          "count": 18,
+          "icon": "assets/icons/entity_minecraft_zombie.png"
+        }
+      },
+      "advancements": {
+        "count": 28,
+        "first": {
+          "title": "Sweet Dreams",
+          "timestamp": "2026-09-24T20:05:15.814000+00:00"
+        },
+        "rarest": {
+          "title": "Sweet Dreams",
+          "holders_on_server": 1
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 85,
+        "top_whisper_target": {
+          "username": "BOKATA_J",
+          "uuid": "0f3af826-95f7-399e-9487-f51a74cfe197",
+          "count": 3
+        },
+        "top_co_online_player": {
+          "username": "Neptune4918",
+          "uuid": "a124d299-2202-375c-a1ce-17e5dd896a31",
+          "overlap_minutes": 1258
+        },
+        "top_commands": [
+          {
+            "command": "tell",
+            "count": 3
+          },
+          {
+            "command": "msg",
+            "count": 1
+          }
+        ],
+        "waypoints_created": 14,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Shared Location",
+          "dimension": "Overworld",
+          "x": -6720.0,
+          "y": 76.0,
+          "z": 43.0,
+          "dist_xz": 6720.1
+        },
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "architect",
+        "title": "The Architect",
+        "tagline": "Shaped the world one placed block at a time."
+      }
+    },
+    "fdd9a0ac-668d-34ff-b803-44a4a3763c98": {
+      "uuid": "fdd9a0ac-668d-34ff-b803-44a4a3763c98",
+      "username": "AbsoluteTrainiac",
+      "skin": "assets/skins/fdd9a0ac-668d-34ff-b803-44a4a3763c98.png",
+      "time": {
+        "playtime_seconds": 234044,
+        "playtime_formatted": "65:00",
+        "days_active": 19,
+        "session_count": 63,
+        "avg_session_minutes": 61.9,
+        "best_streak_days": 3,
+        "time_of_day_vibe": "Afternoon Regular",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-08-23": 6123,
+          "2026-08-24": 50,
+          "2026-09-11": 29834,
+          "2026-10-31": 26281,
+          "2026-11-01": 19786,
+          "2026-11-06": 15249,
+          "2026-11-07": 6689,
+          "2026-11-13": 5922,
+          "2026-11-14": 2364,
+          "2026-11-15": 884,
+          "2026-11-21": 44,
+          "2026-11-22": 13596,
+          "2026-11-28": 17474,
+          "2026-11-29": 5887,
+          "2026-12-04": 8734,
+          "2026-12-10": 1139,
+          "2026-12-12": 17139,
+          "2026-12-26": 10221,
+          "2026-12-30": 102
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 20812,
+        "total_placed": 22507,
+        "most_mined_block": {
+          "id": "minecraft:stone",
+          "name": "Stone",
+          "count": 7103,
+          "icon": "assets/icons/block_minecraft_stone.png"
+        },
+        "most_used_tool": {
+          "id": "minecraft:netherite_pickaxe",
+          "name": "Netherite Pickaxe",
+          "count": 7901,
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
+        },
+        "tools_broken": 11
+      },
+      "travel": {
+        "total_blocks": 11395.3,
+        "by_mode_blocks": {
+          "boat": 574.3,
+          "fly": 1727.4,
+          "walk_on_water": 36.7,
+          "pig": 0.0,
+          "fall": 152.2,
+          "sprint": 944.0,
+          "walk": 717.0,
+          "swim": 37.9,
+          "minecart": 8.6,
+          "horse": 408.6,
+          "walk_under_water": 27.3,
+          "aviate": 6699.1,
+          "crouch": 56.1,
+          "climb": 6.1
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 32,
+        "top_death_cause": "fall",
+        "top_killer_entity": "Skeleton",
+        "sample_death_messages": [
+          "AbsoluteTrainiac hit the ground too hard",
+          "AbsoluteTrainiac hit the ground too hard",
+          "AbsoluteTrainiac experienced kinetic energy",
+          "AbsoluteTrainiac hit the ground too hard",
+          "AbsoluteTrainiac drowned"
+        ],
+        "most_killed_mob": {
+          "id": "minecraft:salmon",
+          "name": "Salmon",
+          "count": 66,
+          "icon": "assets/icons/entity_minecraft_salmon.png"
+        }
+      },
+      "advancements": {
+        "count": 24,
+        "first": {
+          "title": "Fruits of the Field",
+          "timestamp": "2026-08-23T16:46:45.210000+00:00"
+        },
+        "rarest": {
+          "title": "Light as a Rabbit",
+          "holders_on_server": 2
+        }
+      },
+      "social_and_commands": {
+        "chat_messages": 418,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "OmegaSleepy",
+          "uuid": "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe",
+          "overlap_minutes": 2179
+        },
+        "top_commands": [],
+        "waypoints_created": 2,
+        "favorite_waypoint_dimension": "Overworld",
+        "farthest_waypoint": {
+          "name": "Halloween Zone",
+          "dimension": "Overworld",
+          "x": -4641.0,
+          "y": 81.0,
+          "z": -5617.0,
+          "dist_xz": 7286.3
+        },
+        "pictures_taken": 20
+      },
+      "archetype": {
+        "id": "respawn_regular",
+        "title": "The Respawn Regular",
+        "tagline": "Tested gravity, mobs, and luck without backing down."
+      }
+    },
+    "7d6f8e78-487c-3ca0-96ce-fdf385f1d9e1": {
+      "uuid": "7d6f8e78-487c-3ca0-96ce-fdf385f1d9e1",
+      "username": "def_not_b0r1zz",
+      "skin": "assets/skins/7d6f8e78-487c-3ca0-96ce-fdf385f1d9e1.png",
+      "time": {
+        "playtime_seconds": 5,
+        "playtime_formatted": "0:00",
+        "days_active": 1,
+        "session_count": 1,
+        "avg_session_minutes": 0.1,
+        "best_streak_days": 1,
+        "time_of_day_vibe": "Afternoon Regular",
+        "crashes_survived": 0,
+        "calendar": {
+          "2026-04-02": 332
+        }
+      },
+      "crafting_and_blocks": {
+        "total_mined": 1,
+        "total_placed": 3,
+        "most_mined_block": {
+          "id": "minecraft:torch",
+          "name": "Torch",
+          "count": 1,
+          "icon": "assets/icons/block_minecraft_torch.png"
+        },
+        "most_used_tool": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        },
+        "tools_broken": 0
+      },
+      "travel": {
+        "total_blocks": 15.4,
+        "by_mode_blocks": {
+          "boat": 0.0,
+          "fly": 9.5,
+          "walk_on_water": 0.0,
+          "pig": 0.0,
+          "fall": 1.0,
+          "sprint": 3.7,
+          "walk": 1.1,
+          "swim": 0.0,
+          "minecart": 0.0,
+          "horse": 0.0,
+          "walk_under_water": 0.0,
+          "aviate": 0.0,
+          "crouch": 0.1,
+          "climb": 0.0
+        }
+      },
+      "combat_and_deaths": {
+        "total_deaths": 0,
+        "top_death_cause": null,
+        "top_killer_entity": null,
+        "sample_death_messages": [],
+        "most_killed_mob": {
+          "id": "",
+          "name": "None",
+          "count": 0,
+          "icon": null
+        }
+      },
+      "advancements": {
+        "count": 0,
+        "first": null,
+        "rarest": null
+      },
+      "social_and_commands": {
+        "chat_messages": 0,
+        "top_whisper_target": null,
+        "top_co_online_player": {
+          "username": "Xfors",
+          "uuid": "501dbbbb-88b7-3afb-80da-9fe99a31cabd",
+          "overlap_minutes": 5
+        },
+        "top_commands": [],
+        "waypoints_created": 0,
+        "favorite_waypoint_dimension": null,
+        "farthest_waypoint": null,
+        "pictures_taken": 0
+      },
+      "archetype": {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures."
+      }
+    }
+  }
+}
