@@ -263,24 +263,102 @@ def clean_dimension_label(raw_world: str) -> str:
 def pick_archetype(p: dict[str, Any]) -> dict[str, str]:
     blocks_mined = p["crafting_and_blocks"]["total_mined"]
     blocks_placed = p["crafting_and_blocks"]["total_placed"]
+    tools_broken = p["crafting_and_blocks"]["tools_broken"]
     travel_blocks = p["travel"]["total_blocks"]
     chats = p["social_and_commands"]["chat_messages"]
-    deaths = p["combat_and_deaths"]["total_deaths"]
     pics = p["social_and_commands"]["pictures_taken"]
+    waypoints_created = p["social_and_commands"]["waypoints_created"]
+    farthest_wp = p["social_and_commands"].get("farthest_waypoint") or {}
+    farthest_dist = float(farthest_wp.get("dist_xz") or 0.0)
+    commands_used = sum(int(c.get("count") or 0) for c in p["social_and_commands"].get("top_commands", []))
+
+    deaths = p["combat_and_deaths"]["total_deaths"]
+    top_mob_kills = int((p["combat_and_deaths"].get("most_killed_mob") or {}).get("count") or 0)
+
+    adv_count = p["advancements"]["count"]
+    rarest_adv = p["advancements"].get("rarest") or {}
+    rarest_holders = rarest_adv.get("holders_on_server")
+
+    avg_session_mins = p["time"]["avg_session_minutes"]
+    best_streak = p["time"]["best_streak_days"]
 
     if pics >= 50:
-        return {"id": "shutterbug", "title": "The Shutterbug", "tagline": "Documented the year through dozens of snapshots."}
+        return {
+            "id": "shutterbug",
+            "title": "The Shutterbug",
+            "tagline": "Documented the year through dozens of snapshots.",
+        }
+    if rarest_holders == 1 or adv_count >= 30:
+        return {
+            "id": "lorehunter",
+            "title": "The Lorehunter",
+            "tagline": "Chased down milestones and claimed rare achievements.",
+        }
+    if waypoints_created >= 15 or farthest_dist >= 5000:
+        return {
+            "id": "wayfinder",
+            "title": "The Wayfinder",
+            "tagline": "Mapped distant horizons and pinned trails across the world.",
+        }
+    if top_mob_kills >= 500 and top_mob_kills > deaths * 10:
+        return {
+            "id": "monster_slayer",
+            "title": "The Monster Slayer",
+            "tagline": "Turned hostile nights into personal hunting grounds.",
+        }
+    if tools_broken >= 15:
+        return {
+            "id": "toolbreaker",
+            "title": "The Toolbreaker",
+            "tagline": "Wore gear down to splinters and shards in pursuit of progress.",
+        }
+    if commands_used >= 250:
+        return {
+            "id": "command_tinkerer",
+            "title": "The Command Tinkerer",
+            "tagline": "Lived half the year inside slash commands and shortcuts.",
+        }
+    if avg_session_mins >= 120 or best_streak >= 14:
+        return {
+            "id": "marathoner",
+            "title": "The Marathoner",
+            "tagline": "Built serious momentum with long sittings and steady streaks.",
+        }
     if blocks_placed > blocks_mined * 1.15 and blocks_placed > 5000:
-        return {"id": "architect", "title": "The Architect", "tagline": "Shaped the world one placed block at a time."}
+        return {
+            "id": "architect",
+            "title": "The Architect",
+            "tagline": "Shaped the world one placed block at a time.",
+        }
     if blocks_mined >= blocks_placed and blocks_mined > 8000:
-        return {"id": "subterranean", "title": "The Subterranean", "tagline": "Carved deep tunnels and cleared out the stone."}
+        return {
+            "id": "subterranean",
+            "title": "The Subterranean",
+            "tagline": "Carved deep tunnels and cleared out the stone.",
+        }
     if travel_blocks > 150000:
-        return {"id": "nomad", "title": "The Nomad", "tagline": "Always on the move across chunks and dimensions."}
+        return {
+            "id": "nomad",
+            "title": "The Nomad",
+            "tagline": "Always on the move across chunks and dimensions.",
+        }
     if chats > 500:
-        return {"id": "chronicler", "title": "The Chronicler", "tagline": "Kept the server chat alive all year."}
+        return {
+            "id": "chronicler",
+            "title": "The Chronicler",
+            "tagline": "Kept the server chat alive all year.",
+        }
     if deaths >= 20:
-        return {"id": "respawn_regular", "title": "The Respawn Regular", "tagline": "Tested gravity, mobs, and luck without backing down."}
-    return {"id": "steady_hand", "title": "The Steady Hand", "tagline": "A reliable presence across the year's adventures."}
+        return {
+            "id": "respawn_regular",
+            "title": "The Respawn Regular",
+            "tagline": "Tested gravity, mobs, and luck without backing down.",
+        }
+    return {
+        "id": "steady_hand",
+        "title": "The Steady Hand",
+        "tagline": "A reliable presence across the year's adventures.",
+    }
 
 
 def build(sources_dir: Path, assets_dir: Path | None, out_dir: Path) -> None:

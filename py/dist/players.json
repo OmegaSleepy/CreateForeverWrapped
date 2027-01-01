@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T20:21:59.466069+00:00",
+    "generated_at": "2027-01-01T21:20:15.616256+00:00",
     "player_count": 26,
     "detected_crashes": 700
   },
@@ -268,13 +268,13 @@
           "id": "minecraft:grass_block",
           "name": "Grass Block",
           "count": 8191,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_grass_block.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_shovel",
           "name": "Diamond Shovel",
           "count": 16430,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_shovel.png"
         },
         "tools_broken": 0
       },
@@ -312,7 +312,7 @@
           "id": "minecraft:zombie",
           "name": "Zombie",
           "count": 43,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_zombie.png"
         }
       },
       "advancements": {
@@ -361,9 +361,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "architect",
-        "title": "The Architect",
-        "tagline": "Shaped the world one placed block at a time."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "22b452a0-aebb-3b28-b74e-4ff1b6c2b118": {
@@ -691,13 +691,13 @@
           "id": "minecraft:grass_block",
           "name": "Grass Block",
           "count": 779,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_grass_block.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_axe",
           "name": "Diamond Axe",
           "count": 2544,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_axe.png"
         },
         "tools_broken": 15
       },
@@ -735,7 +735,7 @@
           "id": "minecraft:chicken",
           "name": "Chicken",
           "count": 55,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_chicken.png"
         }
       },
       "advancements": {
@@ -771,9 +771,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "architect",
-        "title": "The Architect",
-        "tagline": "Shaped the world one placed block at a time."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "501dbbbb-88b7-3afb-80da-9fe99a31cabd": {
@@ -858,13 +858,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 6630,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 10711,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
         },
         "tools_broken": 0
       },
@@ -896,7 +896,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 218,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
         }
       },
       "advancements": {
@@ -949,9 +949,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "subterranean",
-        "title": "The Subterranean",
-        "tagline": "Carved deep tunnels and cleared out the stone."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "6230ae61-bb8c-3b28-99fb-1145a12f49b3": {
@@ -978,13 +978,13 @@
           "id": "minecraft:short_grass",
           "name": "Short Grass",
           "count": 7,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_short_grass.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_axe",
           "name": "Diamond Axe",
           "count": 1,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_axe.png"
         },
         "tools_broken": 0
       },
@@ -1156,13 +1156,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 4076,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "create:wrench",
           "name": "Wrench",
           "count": 30321,
-          "icon": null
+          "icon": "assets/icons/item_create_wrench.png"
         },
         "tools_broken": 69
       },
@@ -1194,7 +1194,7 @@
           "id": "minecraft:tropical_fish",
           "name": "Tropical Fish",
           "count": 266,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_tropical_fish.png"
         }
       },
       "advancements": {
@@ -1213,9 +1213,9 @@
         "pictures_taken": 14
       },
       "archetype": {
-        "id": "architect",
-        "title": "The Architect",
-        "tagline": "Shaped the world one placed block at a time."
+        "id": "toolbreaker",
+        "title": "The Toolbreaker",
+        "tagline": "Wore gear down to splinters and shards in pursuit of progress."
       }
     },
     "7fc0a83b-c6dd-4d9f-9aef-21d11cf3d4a1": {
@@ -1446,13 +1446,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 14454,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 44435,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
         },
         "tools_broken": 10
       },
@@ -1490,7 +1490,7 @@
           "id": "minecraft:slime",
           "name": "Slime",
           "count": 310,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_slime.png"
         }
       },
       "advancements": {
@@ -1539,9 +1539,9 @@
         "pictures_taken": 20
       },
       "archetype": {
-        "id": "subterranean",
-        "title": "The Subterranean",
-        "tagline": "Carved deep tunnels and cleared out the stone."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "a17dd1eb-bf37-39f3-bb31-1aee100a243e": {
@@ -1575,13 +1575,13 @@
           "id": "minecraft:wheat",
           "name": "Wheat",
           "count": 1231,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_wheat.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 1531,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
         },
         "tools_broken": 4
       },
@@ -1619,7 +1619,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 1671,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
         }
       },
       "advancements": {
@@ -1673,9 +1673,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "steady_hand",
-        "title": "The Steady Hand",
-        "tagline": "A reliable presence across the year's adventures."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "a3ccdbb5-6046-3fba-917b-1d570b8384a9": {
@@ -1839,13 +1839,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 5069,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 12663,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
         },
         "tools_broken": 0
       },
@@ -1883,7 +1883,7 @@
           "id": "minecraft:enderman",
           "name": "Enderman",
           "count": 602,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_enderman.png"
         }
       },
       "advancements": {
@@ -1932,9 +1932,9 @@
         "pictures_taken": 16
       },
       "archetype": {
-        "id": "subterranean",
-        "title": "The Subterranean",
-        "tagline": "Carved deep tunnels and cleared out the stone."
+        "id": "wayfinder",
+        "title": "The Wayfinder",
+        "tagline": "Mapped distant horizons and pinned trails across the world."
       }
     },
     "bd12669a-bfc0-3ec5-8855-6600450a17ae": {
@@ -1967,13 +1967,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 3913,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_netherrack.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 5742,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
         },
         "tools_broken": 1
       },
@@ -2005,7 +2005,7 @@
           "id": "minecraft:creeper",
           "name": "Creeper",
           "count": 46,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_creeper.png"
         }
       },
       "advancements": {
@@ -2041,9 +2041,9 @@
         "pictures_taken": 12
       },
       "archetype": {
-        "id": "steady_hand",
-        "title": "The Steady Hand",
-        "tagline": "A reliable presence across the year's adventures."
+        "id": "wayfinder",
+        "title": "The Wayfinder",
+        "tagline": "Mapped distant horizons and pinned trails across the world."
       }
     },
     "c604b1ef-2322-3eaa-9cf6-b8b5b63e2929": {
@@ -2332,13 +2332,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 17772,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 59832,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
         },
         "tools_broken": 0
       },
@@ -2376,7 +2376,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 195,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
         }
       },
       "advancements": {
@@ -2475,13 +2475,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 1070,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_netherrack.png"
         },
         "most_used_tool": {
           "id": "minecraft:diamond_pickaxe",
           "name": "Diamond Pickaxe",
           "count": 2944,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_diamond_pickaxe.png"
         },
         "tools_broken": 0
       },
@@ -2513,7 +2513,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 885,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
         }
       },
       "advancements": {
@@ -2542,9 +2542,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "architect",
-        "title": "The Architect",
-        "tagline": "Shaped the world one placed block at a time."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "e0c70ba2-9e0c-3d78-9466-f3afa0f36afe": {
@@ -2774,13 +2774,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 36814,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 230084,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
         },
         "tools_broken": 2
       },
@@ -2818,7 +2818,7 @@
           "id": "minecraft:blaze",
           "name": "Blaze",
           "count": 892,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_blaze.png"
         }
       },
       "advancements": {
@@ -2942,13 +2942,13 @@
           "id": "minecraft:netherrack",
           "name": "Netherrack",
           "count": 7663,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_netherrack.png"
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 10046,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
         },
         "tools_broken": 1
       },
@@ -2984,7 +2984,7 @@
           "id": "minecraft:silverfish",
           "name": "Silverfish",
           "count": 682,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_silverfish.png"
         }
       },
       "advancements": {
@@ -3029,9 +3029,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "subterranean",
-        "title": "The Subterranean",
-        "tagline": "Carved deep tunnels and cleared out the stone."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "66461872-b6f8-3e8c-89e0-b6cff42a7147": {
@@ -3083,13 +3083,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 1030,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:iron_pickaxe",
           "name": "Iron Pickaxe",
           "count": 2613,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_iron_pickaxe.png"
         },
         "tools_broken": 18
       },
@@ -3127,7 +3127,7 @@
           "id": "minecraft:zombie",
           "name": "Zombie",
           "count": 18,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_zombie.png"
         }
       },
       "advancements": {
@@ -3176,9 +3176,9 @@
         "pictures_taken": 0
       },
       "archetype": {
-        "id": "architect",
-        "title": "The Architect",
-        "tagline": "Shaped the world one placed block at a time."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "fdd9a0ac-668d-34ff-b803-44a4a3763c98": {
@@ -3227,13 +3227,13 @@
           "id": "minecraft:stone",
           "name": "Stone",
           "count": 7103,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_stone.png"
         },
         "most_used_tool": {
           "id": "minecraft:netherite_pickaxe",
           "name": "Netherite Pickaxe",
           "count": 7901,
-          "icon": null
+          "icon": "assets/icons/item_minecraft_netherite_pickaxe.png"
         },
         "tools_broken": 11
       },
@@ -3271,7 +3271,7 @@
           "id": "minecraft:salmon",
           "name": "Salmon",
           "count": 66,
-          "icon": null
+          "icon": "assets/icons/entity_minecraft_salmon.png"
         }
       },
       "advancements": {
@@ -3316,9 +3316,9 @@
         "pictures_taken": 20
       },
       "archetype": {
-        "id": "respawn_regular",
-        "title": "The Respawn Regular",
-        "tagline": "Tested gravity, mobs, and luck without backing down."
+        "id": "lorehunter",
+        "title": "The Lorehunter",
+        "tagline": "Chased down milestones and claimed rare achievements."
       }
     },
     "7d6f8e78-487c-3ca0-96ce-fdf385f1d9e1": {
@@ -3345,7 +3345,7 @@
           "id": "minecraft:torch",
           "name": "Torch",
           "count": 1,
-          "icon": null
+          "icon": "assets/icons/block_minecraft_torch.png"
         },
         "most_used_tool": {
           "id": "",
