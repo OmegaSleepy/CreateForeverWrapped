@@ -1,0 +1,10 @@
+{
+  "provider": "web",
+  "argument": "https://i.imgur.com/Qb9CGJn.png",
+  "variant": "classic",
+  "value": {
+    "name": "textures",
+    "value": "ewogICJ0aW1lc3RhbXAiIDogMTYzNDAyMTE1NjQ3OSwKICAicHJvZmlsZUlkIiA6ICIwM2E5NjQ5NDA0NzI0MmE2YTQxYjljNGJhM2QwY2E5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJlcmljZXBwcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NmQ0NDg4OGQwYTcxOTI1ZGY5ZWU5NjliODU5YjMzZmYzNzc4ZTZkY2Q0OTUzZWYxN2IwOTUxOGYwYmQ4ZjU3IgogICAgfQogIH0KfQ\u003d\u003d",
+    "signature": "TZFAMoB7WhrVue0mo1k9lWFsHW5T+fbM90SsmF7egMFYeF66a7JiwlQLIeJaCWgt7fNZye0PuwHMWux2tHV+QXu2Mcu6GWKad3eO/aiif23hKhDklwHjdthYnrykXAvTn9Jxya5e7gV9oeZy3tJ5/EJ3+Be5tOXcHayEzEC6Z8s5OiqeCPhTpjkEkRbyl8UNeAVckVbRWV42tjqaYRzssE7xYGaxlKpVhsWRuxZ/wYbrOyNmlBR+ZiZ65ZDFJFgvfqJhHuZFlPJxeksAqU28wbMaCitEafHqMp3KqJVoQbGc37RP3IBDJNHTq5MWorRclN2qXHGpz3VI3cWC8CldkKMwq8Bs9gfUKZG4fwDO9Yw2U5cWd+7uz/QsoJt7C1NA12A6jLs23eXt8YzNtXg0CWW/hu1PE5patisAiQH7a4NHzN/Jxkx66jAsHe+4eln+qDBDOqJp22Xh1gbGo5TodverjpezVgTDiDW9Lr0PzaR3zq2mjNCx4ybGoiaJToLMc/lVHXEyurU5OrChtqTZFnakfX8YmRLey9EgFuMdhNaWvF+3+jM3PEXIWiw074yErQvFrIcmwVpNtpoCYM5kmiFjfsihIFJBg2MzEm2h/2ax9JP8nh7cq4w1i7bXEB0nAD4MLrOJRzxKDveXz7qh+Sf83tAQ/Kanduag445wusI\u003d"
+  }
+}

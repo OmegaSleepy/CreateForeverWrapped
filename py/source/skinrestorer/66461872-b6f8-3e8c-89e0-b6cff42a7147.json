@@ -1,0 +1,11 @@
+{
+  "provider": "web",
+  "argument": "https://www.minecraftskins.com/uploads/skins/2026/08/18/purple-hair-cat-onesie-girl--credit-to-artist-from-namemc--24281708.png?v973",
+  "variant": "slim",
+  "value": {
+    "name": "textures",
+    "value": "ewogICJ0aW1lc3RhbXAiIDogMTc0OTUxMzEyOTAwMywKICAicHJvZmlsZUlkIiA6ICJhNzdkNmQ2YmFjOWE0NzY3YTFhNzU1NjYxOTllYmY5MiIsCiAgInByb2ZpbGVOYW1lIiA6ICIwOEJFRDUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQwMzhiNmJmYzE1MWRjMDMyMWNjNTY4OWM2YTk2NjJiMGY5NTIxMDY1OGFhMzhiNjk2NzIyYWMzZDRlMGJkYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+    "signature": "GMjMx0qAfiewN6Lxb9o8TWl3io+CGEh9ZKY6wmoZVGC+kaHXUiDAabGBGmroWQOKTLvN72zqk30JrXnFxiQSvdnh4rI/4rxlFgjg7qOQhBmZQkn8jUBtvvpMkiZ3Mw7oQElo4kKK5mXpvnC8dg2BpWZVldnFQaaAVverEBdT4v+ctYPXvtBnKFXG3J4Ikh5ztUY52hFZkhInD9B+WKmYfPoFZqOKUG5VoJNTf+lE4fQXAlZnWPSDTZ0Dnt+Wwt7ogEpobBSpIz8H5rHlQa/q/+/QVjWRr8kwfj8RA/Z4vERB+79nklYiJ6HDJk9Ky7vFex7qfwlvQ2L0wpdxv1OVBYEyJbkN5yXtX8e2zMYun22hsNySHYthdcFJ1R1BHPs/Rpgvj99WjJ1nUCbaJFXn1cKrhthFSHnW3gahONNX+kFY3RswnMUwc88HB90+bJDxpBbxlu5FRGESIAGUCuWBjNInb1vcgPIKuUAZxMpuOH4fbLDq49VoLAcQCbtoWcJHcPNyGgOGQ3TH/pM7eXM69JyDeI4eDnkalNFxhETYhNAMz5OQOcL9vE/1sGWfaUaWxsCy5ItxWjW3mLiPPem97L+N4UBqG5cGm/2wYeXdzonqcaxam6SCbU28WH/UyeE2nCzz4HJ3MmqP0cXtT5d5koTn53BK4e+G2P1URjigVZw\u003d"
+  },
+  "version": 1
+}
